@@ -195,7 +195,7 @@
       color: var(--neon-magenta);
     }
 
-   .nav-cta {
+    .nav-cta {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -404,6 +404,9 @@
     }
 
     .f-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       font-size: 0.76rem;
       font-weight: 600;
       padding: 5px 10px;
@@ -584,13 +587,58 @@
       font-weight: 800;
     }
 
-    /* Services Panel */
+    /* Services Panel & Infinite Loop Reel */
     .services-panel {
-      background: linear-gradient(135deg, rgba(20, 16, 42, 0.8) 0%, rgba(10, 8, 22, 0.9) 100%);
+      background: linear-gradient(135deg, rgba(20, 16, 42, 0.82) 0%, rgba(10, 8, 22, 0.92) 100%);
       border: 1px solid var(--card-border);
-      border-radius: 22px;
-      padding: 34px 24px;
+      border-radius: 24px;
+      padding: 34px 26px;
       backdrop-filter: blur(20px);
+    }
+
+    .services-video-wrap {
+      max-width: 860px;
+      margin: 0 auto 30px;
+      background: linear-gradient(145deg, rgba(16, 12, 34, 0.95), rgba(6, 5, 12, 0.98));
+      border: 1px solid rgba(56, 189, 248, 0.36);
+      border-radius: 20px;
+      padding: 12px;
+      box-shadow: 0 20px 52px rgba(0, 0, 0, 0.55), 0 0 32px rgba(56, 189, 248, 0.14);
+    }
+
+    .services-video-stage {
+      position: relative;
+      border-radius: 13px;
+      overflow: hidden;
+      background: #06050C;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .services-video-stage video {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .services-video-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 4;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(10, 8, 22, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(232, 121, 249, 0.38);
+      color: #F5D0FE;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 600;
+      pointer-events: none;
     }
 
     .services-tags {
@@ -664,7 +712,8 @@
         grid-template-columns: 1fr;
       }
     }
-@media (max-width: 640px) {
+
+    @media (max-width: 640px) {
       body {
         background-attachment: scroll;
       }
@@ -708,7 +757,7 @@
       .cta-group .btn {
         width: 100%;
         padding: 13px 12px;
-        font-size: 0.84rem;
+        font-size: 0.86rem;
         white-space: nowrap;
       }
       section {
@@ -721,13 +770,29 @@
       .feature-pills {
         justify-content: center;
       }
-      .f-pill {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-      }
       .services-panel {
-        padding: 24px 16px;
+        padding: 22px 14px;
+        border-radius: 20px;
+      }
+      .services-video-wrap {
+        padding: 7px;
+        border-radius: 14px;
+        margin-bottom: 22px;
+      }
+      .services-video-stage {
+        border-radius: 9px;
+      }
+      .services-video-badge {
+        top: 8px;
+        left: 8px;
+        font-size: 0.62rem;
+        padding: 3px 8px;
+      }
+      .video-expand-btn {
+        bottom: 8px;
+        right: 8px;
+        font-size: 0.68rem;
+        padding: 5px 9px;
       }
       .srv-chip {
         font-size: 0.76rem;
@@ -809,9 +874,9 @@
           </div>
 
           <div class="cta-group" style="justify-content: flex-start;">
-           <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo" class="btn btn-primary">
-  Start Live Demo &rarr;
-</a>
+            <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo" class="btn btn-primary">
+              Start Live Demo &rarr;
+            </a>
             <a href="https://sandeepsingh-tech.github.io/echomate.html" class="btn btn-glass">
               Full Product Overview
             </a>
@@ -920,7 +985,7 @@
             </ul>
           </div>
           <a href="https://sandeepsingh-tech.github.io/echomate-living-stories.html" class="btn btn-glass" style="width: 100%; border-color: rgba(232, 121, 249, 0.45); color: #F5D0FE;">
-            Explore Living Stories &rarr;
+            Launch Living Stories &rarr;
           </a>
         </article>
       </div>
@@ -934,6 +999,34 @@
       </div>
 
       <div class="services-panel">
+        <!-- Infinite Loop Services Showcase Video -->
+        <div class="services-video-wrap">
+          <div class="services-video-stage">
+            <span class="services-video-badge">
+              <span class="pulse-dot" style="width:6px;height:6px;"></span>
+              Capabilities Reel
+            </span>
+            <video
+              id="servicesLoopVideo"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="metadata"
+            >
+              <source src="Services.mp4" type="video/mp4" />
+            </video>
+            <button
+              type="button"
+              class="video-expand-btn"
+              aria-label="Expand Services Video Fullscreen"
+              onclick="const v=document.getElementById('servicesLoopVideo'); if(v.webkitEnterFullscreen){v.webkitEnterFullscreen();}else if(v.requestFullscreen){v.requestFullscreen();}"
+            >
+              ⛶ Expand
+            </button>
+          </div>
+        </div>
+
         <div class="services-tags">
           <span class="srv-chip">Android Development</span>
           <span class="srv-chip">iOS Development</span>
