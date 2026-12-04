@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Owned E-Commerce OS &amp; Voice Commerce Solutions — EchoMate Labs</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://sandeepsingh-tech.github.io/Echomate_Transparent_1024.png" />
+
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Owned E-Commerce OS &amp; Voice Commerce Solutions — EchoMate Labs" />
+  <meta name="description" content="Replace ₹2.5L–₹8L/year in recurring Shopify SaaS subscriptions with an Owned 5-Pillar E-Commerce OS: 7,000+ SKU GraphQL sync in <30s, HMAC Seller Portal, Zoho Books FinOps, Cross-Platform Loyalty, WhatsApp Cloud API, and EchoMate Voice Commerce." />
+  <meta name="keywords" content="Owned E-Commerce OS, EchoMate Labs Commerce, Shopify GraphQL Inventory Sync, Supabase Seller Portal, Zoho Books Shopify GST Integration, Meta WhatsApp Cloud API India, Voice Commerce AI, Sandeep Singh" />
+  <meta name="author" content="Sandeep Singh — EchoMate Labs" />
+  <link rel="canonical" href="https://echomatelabs.github.io/ecommerce/" />
+
+  <!-- Open Graph / LinkedIn / WhatsApp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="EchoMate Labs" />
+  <meta property="og:url" content="https://echomatelabs.github.io/ecommerce/" />
+  <meta property="og:title" content="Owned E-Commerce OS — Replace ₹2.5L–₹8L/Yr in SaaS Subscriptions" />
+  <meta property="og:description" content="5-Pillar Full-Stack Commerce &amp; AI Architecture: High-Throughput SKU Sync, HMAC Seller Portal, Zoho Books FinOps, Unified Rewards, WhatsApp Cloud API, and Project EchoMate Voice Commerce." />
+  <meta property="og:image" content="https://sandeepsingh-tech.github.io/whatsapp-preview.jpg" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Owned E-Commerce OS — EchoMate Labs" />
+  <meta name="twitter:description" content="Production-proven Shopify + Supabase + FlutterFlow + Voice AI architecture for D2C brands and marketplaces." />
+  <meta name="twitter:image" content="https://sandeepsingh-tech.github.io/whatsapp-preview.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-deep: #06050C;
+      --card-bg: rgba(22, 17, 43, 0.68);
+      --card-border: rgba(255, 255, 255, 0.11);
+      --neon-cyan: #38BDF8;
+      --neon-magenta: #E879F9;
+      --emerald: #34D399;
+      --amber: #FBBF24;
+      --text: #F8FAFC;
+      --text-muted: #CBD5E1;
+      --text-dim: #94A3B8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      background-image:
+        linear-gradient(to bottom, rgba(6, 5, 12, 0.72) 0%, rgba(6, 5, 12, 0.95) 55%, var(--bg-deep) 100%),
+        url('https://sandeepsingh-tech.github.io/Echomate_backgorund.png');
+      background-size: cover;
+      background-position: top center;
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10, 8, 22, 0.92);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(52, 211, 153, 0.25);
+    }
+
+    .nav-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 68px;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #fff;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-link:hover {
+      color: #fff;
+      border-color: var(--emerald);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 42px;
+      text-align: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.38);
+      color: #A7F3D0;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2rem, 4.8vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.15;
+      max-width: 880px;
+      margin: 0 auto 18px;
+    }
+
+    .gradient-eco {
+      background: linear-gradient(135deg, #FFFFFF 10%, #34D399 55%, #38BDF8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 740px;
+      margin: 0 auto 30px;
+      color: var(--text-muted);
+      font-size: 1.06rem;
+    }
+
+    /* Benchmarks Strip */
+    .bench-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin: 28px 0 54px;
+    }
+
+    .bench-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 20px 16px;
+      text-align: center;
+      backdrop-filter: blur(18px);
+    }
+
+    .bench-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--emerald);
+    }
+
+    .bench-lbl {
+      font-size: 0.78rem;
+      color: var(--text-dim);
+      margin-top: 4px;
+      font-weight: 600;
+    }
+
+    /* Pillars */
+    section {
+      padding: 46px 0;
+    }
+
+    .sec-head {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 36px;
+    }
+
+    .sec-head h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.7rem, 3.5vw, 2.35rem);
+      margin-bottom: 10px;
+    }
+
+    .sec-head p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .pillar-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .pillar-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      padding: 28px;
+      backdrop-filter: blur(20px);
+    }
+
+    .pillar-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .pillar-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 99px;
+      background: rgba(52, 211, 153, 0.15);
+      color: var(--emerald);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+
+    .pillar-status {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--neon-cyan);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 3px 10px;
+      border-radius: 8px;
+    }
+
+    .pillar-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.38rem;
+      margin-bottom: 10px;
+    }
+
+    .pillar-card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 14px;
+    }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+
+    .spec-item {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .spec-item strong {
+      display: block;
+      color: #fff;
+      margin-bottom: 3px;
+    }
+
+    /* Voice Commerce Dual-Mode Box */
+    .voice-commerce-box {
+      background: linear-gradient(135deg, rgba(28, 20, 58, 0.85) 0%, rgba(12, 10, 26, 0.94) 100%);
+      border: 1px solid rgba(232, 121, 249, 0.42);
+      border-radius: 24px;
+      padding: 34px;
+      margin-top: 20px;
+    }
+
+    .dual-modes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 720px) {
+      .dual-modes {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .mode-card {
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(232, 121, 249, 0.28);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .mode-card h4 {
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--neon-magenta);
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+    }
+
+    .mode-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Proof & Assets */
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .proof-box {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 22px;
+    }
+
+    .proof-box h4 {
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--neon-cyan);
+      margin-bottom: 8px;
+    }
+
+    .proof-box p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 13px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      background: linear-gradient(135deg, #059669, #0284C7);
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(52, 211, 153, 0.28);
+    }
+
+    footer {
+      border-top: 1px solid var(--card-border);
+      padding: 32px 20px;
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 0.86rem;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: var(--neon-cyan);
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="/" class="brand">
+        <img src="https://sandeepsingh-tech.github.io/Echomate_Transparent_1024.png" alt="EchoMate Labs" />
+        <span>EchoMate Labs</span>
+      </a>
+      <div class="nav-actions">
+        <a href="/" class="nav-link">&larr; Lab Home</a>
+        <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo" class="nav-link" style="color: var(--neon-cyan); border-color: rgba(56, 189, 248, 0.4);">Project EchoMate</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="pill">🛒 Full-Stack Commerce &amp; AI Systems Architecture</div>
+      <h1>
+        The Owned <span class="gradient-eco">5-Pillar E-Commerce OS</span>
+      </h1>
+      <p>
+        Replace ₹2.5L–₹8L/year in recurring Shopify SaaS subscriptions with a single owned Supabase, GraphQL, FlutterFlow, and Project EchoMate Voice AI backbone—battle-tested in live Indian marketplace production.
+      </p>
+      <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener" class="btn">
+        Inspect Open-Source Repositories &amp; Architecture &rarr;
+      </a>
+    </section>
+
+    <!-- Verified Benchmarks -->
+    <div class="bench-grid">
+      <div class="bench-card">
+        <div class="bench-val">₹2.5L–₹8L</div>
+        <div class="bench-lbl">Annual SaaS Subscriptions Replaced</div>
+      </div>
+      <div class="bench-card">
+        <div class="bench-val">7,000+ SKUs</div>
+        <div class="bench-lbl">Synced via GraphQL in &lt;30 Secs</div>
+      </div>
+      <div class="bench-card">
+        <div class="bench-val">Live App</div>
+        <div class="bench-lbl">FlutterFlow + PKCE on Google Play</div>
+      </div>
+      <div class="bench-card">
+        <div class="bench-val">Audit-Ready</div>
+        <div class="bench-lbl">Zoho Books GST, RTO &amp; Wallets</div>
+      </div>
+    </div>
+
+    <!-- 5 Pillars -->
+    <section>
+      <div class="sec-head">
+        <h2>5-Pillar Owned Commerce Architecture</h2>
+        <p>Every operational layer unified under one PostgreSQL + Edge Function brain.</p>
+      </div>
+
+      <div class="pillar-stack">
+
+        <!-- Pillar 1 -->
+        <div class="pillar-card">
+          <div class="pillar-top">
+            <span class="pillar-num">Pillar 1 &bull; Vendor Operations &amp; FinOps</span>
+            <span class="pillar-status">Shipped V2 + Zoho Books API Rollout</span>
+          </div>
+          <h3>HMAC-Signed Seller Portal &amp; Automated Zoho Books Accounting</h3>
+          <p>
+            Custom Shopify storefront portal (<code>vendor-portal-v2</code>) backed by Supabase Edge Functions with HMAC-SHA256 request signing, vendor tag gating, volumetric slab protection, and FShip dispatch automation.
+          </p>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <strong>Real-Time Seller Payout Ledger</strong>
+              Read-only Zoho Books v3 API integration with cached Supabase tokens displaying pending payouts, weekly consolidated bills, and UTR numbers.
+            </div>
+            <div class="spec-item">
+              <strong>Indian GST &amp; RTO FinOps Blueprint</strong>
+              Buy-Sell GST flow (GSTR-1, 2B, 3B audit-ready), Razorpay/COD clearing accounts, virtual logistics wallets, and RTO credit note automation.
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="pillar-card">
+          <div class="pillar-top">
+            <span class="pillar-num">Pillar 2 &bull; Catalog &amp; Inventory Engine</span>
+            <span class="pillar-status">Production Benchmarked (&lt;30s)</span>
+          </div>
+          <h3>High-Throughput Python + Admin GraphQL Inventory Toolkit</h3>
+          <p>
+            Engineered to synchronize inventory, multi-slab Indian GST rules, and product statuses across 7,000+ SKUs in under 30 seconds across multi-supplier dropshipping pipelines (DeoDap, Baapstore, eKomn, FShip).
+          </p>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <strong>Smart Duplicate SKU Resolver</strong>
+              Automated catalog hygiene detecting handle collisions and duplicate vendor SKUs before storefront publishing.
+            </div>
+            <div class="spec-item">
+              <strong>Time-Range Batch Cleanup &amp; Rollback</strong>
+              Deterministic mutation logging enabling safe point-in-time inventory and pricing rollbacks.
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="pillar-card">
+          <div class="pillar-top">
+            <span class="pillar-num">Pillar 3 &bull; Retention &amp; Mobile Ecosystem</span>
+            <span class="pillar-status">Play Store Live + Unified Ledger</span>
+          </div>
+          <h3>Native FlutterFlow Mobile App &amp; Cross-Platform Rewards</h3>
+          <p>
+            Cross-platform Android &amp; iOS application connected directly to Shopify Storefront and Customer Account APIs via native OAuth 2.0 PKCE—eliminating ₹6.5k–₹16k/month recurring loyalty apps.
+          </p>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <strong>Unified Supabase Coin Ledger</strong>
+              Syncs Shopify Liquid storefront mini-game rewards and mobile app coins through <code>reward_wallets</code> and <code>reward_transactions</code>.
+            </div>
+            <div class="spec-item">
+              <strong>Single-Use Discount Redemption</strong>
+              Instant on-demand Shopify discount code minting and mobile vendor stock-update workflows.
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="pillar-card">
+          <div class="pillar-top">
+            <span class="pillar-num">Pillar 4 &bull; Direct Messaging Automation</span>
+            <span class="pillar-status">Meta WhatsApp Cloud API</span>
+          </div>
+          <h3>Zero-Middleman WhatsApp Commerce Engine</h3>
+          <p>
+            Built directly on the Meta WhatsApp Cloud API via Supabase Edge Functions triggered by Shopify webhooks (<code>orders/create</code>, <code>orders/fulfilled</code>)—eliminating third-party BSP markups.
+          </p>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <strong>COD Verification &amp; Seller Dispatch Alerts</strong>
+              Automated utility templates (₹0.115/msg) and 1,000 free monthly service replies for 2-way order tracking and RTO reduction.
+            </div>
+            <div class="spec-item">
+              <strong>Segmented Rate-Card Optimization</strong>
+              Strict audience segmentation under India's INR billing framework to maximize ROI on promotional broadcasts.
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 5 -->
+        <div class="voice-commerce-box">
+          <div class="pillar-top">
+            <span class="pillar-num" style="background: rgba(232, 121, 249, 0.16); color: var(--neon-magenta); border-color: rgba(232, 121, 249, 0.4);">Pillar 5 &bull; Project EchoMate Commerce Layer</span>
+            <span class="pillar-status" style="color: #F5D0FE; background: rgba(232, 121, 249, 0.14);">Flagship AI Engine</span>
+          </div>
+          <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.5rem; margin-bottom: 10px;">
+            Stateful Voice AI Plugged Directly Into Store Operations
+          </h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">
+            Layers Project EchoMate's sub-second voice orchestration, multi-LLM fallback cascade, and dual-tier memory distillation directly onto live e-commerce databases in two specialized modes:
+          </p>
+
+          <div class="dual-modes">
+            <div class="mode-card">
+              <h4>🛍️ Customer Voice Concierge Mode</h4>
+              <p>Hands-free spoken product discovery, real-time order tracking, and persistent memory-based recommendations grounded in live catalog stock.</p>
+            </div>
+            <div class="mode-card">
+              <h4>📦 Seller Voice Operations Mode</h4>
+              <p>Authenticated voice commands routed through <code>vendor-portal-api</code> for instant SKU stock updates, dispatch confirmations, and Zoho payout checks.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Verifiable Production Proof -->
+    <section>
+      <div class="sec-head">
+        <h2>Shipped &amp; Verifiable Production Proof</h2>
+        <p>Backed by live deployments, MIT-licensed open-source tooling, and documented FinOps blueprints.</p>
+      </div>
+
+      <div class="proof-grid">
+        <div class="proof-box">
+          <h4>Live Marketplace &amp; Mobile App</h4>
+          <p>Full Odoo-to-Shopify migration for Hivemart (<code>hivemart.in</code>) paired with a Google Play Store-approved FlutterFlow + OAuth 2.0 PKCE mobile application.</p>
+        </div>
+        <div class="proof-box">
+          <h4>13 Open-Source Repositories</h4>
+          <p>MIT-licensed Shopify Online Store 2.0, Liquid, GraphQL migration, native WhatsApp returns, and FlutterFlow OAuth integration guides on GitHub.</p>
+        </div>
+        <div class="proof-box">
+          <h4>10+ Years 24x7 Ops Leadership</h4>
+          <p>Systems architected from real operational trenches—scaling teams up to 45 members and owning European DSA platform integrity compliance.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>EchoMate Labs</strong> &bull; Owned E-Commerce OS &amp; Project EchoMate &bull; Architected by <a href="https://sandeepsingh-tech.github.io/" target="_blank" rel="noopener">Sandeep Singh</a></p>
+      <p style="margin-top: 6px; font-size: 0.8rem;">
+        <a href="/">EchoMate Labs Home</a> &nbsp;|&nbsp;
+        <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo">Project EchoMate Live Demo</a> &nbsp;|&nbsp;
+        <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">GitHub Portfolio</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
