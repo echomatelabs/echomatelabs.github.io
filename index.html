@@ -215,8 +215,32 @@
 
     /* Hero */
     .hero {
-      padding: 58px 0 44px;
+      padding: 36px 0 44px;
       text-align: center;
+    }
+
+    /* Animated Infinity Symbol Video Emblem */
+    .hero-symbol-wrap {
+      width: 220px;
+      margin: 0 auto 18px;
+      border-radius: 28px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      filter: drop-shadow(0 0 26px rgba(56, 189, 248, 0.45)) drop-shadow(0 0 42px rgba(232, 121, 249, 0.28));
+      -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 58%, transparent 100%);
+      mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 58%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .hero-symbol-wrap video {
+      width: 100%;
+      height: auto;
+      display: block;
+      mix-blend-mode: screen;
+      object-fit: cover;
     }
 
     .flagship-pill {
@@ -742,7 +766,11 @@
         font-size: 0.76rem;
       }
       .hero {
-        padding: 36px 0 32px;
+        padding: 22px 0 32px;
+      }
+      .hero-symbol-wrap {
+        width: 170px;
+        margin-bottom: 14px;
       }
       .hero-sub {
         font-size: 0.95rem;
@@ -830,6 +858,19 @@
   <main class="container">
 
     <section class="hero">
+      <!-- Animated Infinity Symbol Loop -->
+      <div class="hero-symbol-wrap" aria-hidden="true">
+        <video
+          autoplay
+          loop
+          muted
+          playsinline
+          preload="auto"
+        >
+          <source src="infinity%20symbol%20video.mp4" type="video/mp4" />
+        </video>
+      </div>
+
       <div class="flagship-pill">
         <span class="pulse-dot"></span>
         Applied Voice AI &amp; Full-Stack Systems Studio
@@ -1070,7 +1111,8 @@
       </p>
     </div>
   </footer>
-<script>
+
+  <script>
     const servicesVideo = document.getElementById('servicesLoopVideo');
     if (servicesVideo) {
       servicesVideo.playbackRate = 0.72;
@@ -1079,6 +1121,6 @@
       });
     }
   </script>
-</body>
+
 </body>
 </html>
