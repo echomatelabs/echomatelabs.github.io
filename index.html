@@ -1070,6 +1070,15 @@
       </p>
     </div>
   </footer>
-
+<script>
+    const servicesVideo = document.getElementById('servicesLoopVideo');
+    if (servicesVideo) {
+      servicesVideo.playbackRate = 0.72;
+      servicesVideo.addEventListener('loadedmetadata', () => {
+        servicesVideo.playbackRate = 0.72;
+      });
+    }
+  </script>
+</body>
 </body>
 </html>
