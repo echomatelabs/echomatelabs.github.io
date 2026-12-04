@@ -23,16 +23,6 @@
   <meta property="og:title" content="Full E-Commerce Solutions — Shopify Liquid, FlutterFlow Apps &amp; Voice AI" />
   <meta property="og:description" content="Replace ₹2.5L–₹8L/year in recurring SaaS apps with custom Shopify Liquid storefronts, FlutterFlow mobile apps, 7,000+ SKU GraphQL sync, and Project EchoMate Voice Commerce." />
   <meta property="og:image" content="https://sandeepsingh-tech.github.io/whatsapp-preview.jpg" />
-  <meta property="og:image:secure_url" content="https://sandeepsingh-tech.github.io/whatsapp-preview.jpg" />
-  <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-
-  <!-- Twitter / X -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Full E-Commerce Solutions — EchoMate Labs" />
-  <meta name="twitter:description" content="Custom Shopify Online Store 2.0 Liquid, native FlutterFlow mobile apps, Python GraphQL automation, and Project EchoMate Voice Commerce." />
-  <meta name="twitter:image" content="https://sandeepsingh-tech.github.io/whatsapp-preview.jpg" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -48,7 +38,6 @@
       --neon-magenta: #E879F9;
       --emerald: #34D399;
       --amber: #FBBF24;
-      --indigo: #818CF8;
       --text: #F8FAFC;
       --text-muted: #CBD5E1;
       --text-dim: #94A3B8;
@@ -62,7 +51,7 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 78px;
+      scroll-padding-top: 72px;
     }
 
     body {
@@ -91,7 +80,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(10, 8, 22, 0.92);
+      background: rgba(10, 8, 22, 0.94);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
       border-bottom: 1px solid rgba(52, 211, 153, 0.25);
@@ -101,43 +90,49 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      height: 68px;
-      gap: 12px;
+      min-height: 64px;
+      padding: 10px 0;
+      gap: 10px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       text-decoration: none;
       color: #fff;
       font-family: 'Space Grotesk', sans-serif;
       font-weight: 800;
-      font-size: 1.15rem;
+      font-size: 1.12rem;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .brand img {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      flex-shrink: 0;
     }
 
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
+      gap: 8px;
+      flex-wrap: nowrap;
+      flex-shrink: 0;
     }
 
     .nav-link {
       color: var(--text-muted);
       text-decoration: none;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 600;
-      padding: 7px 13px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 7px 12px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      white-space: nowrap;
       transition: all 0.2s ease;
     }
 
@@ -147,39 +142,36 @@
       background: rgba(52, 211, 153, 0.12);
     }
 
-    @media (max-width: 720px) {
-      .hide-mobile {
-        display: none;
-      }
-    }
-
     /* Hero */
     .hero {
-      padding: 64px 0 40px;
+      padding: 54px 0 34px;
       text-align: center;
     }
 
     .pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 6px 16px;
+      justify-content: center;
+      gap: 6px;
+      padding: 6px 14px;
       border-radius: 999px;
       background: rgba(52, 211, 153, 0.14);
       border: 1px solid rgba(52, 211, 153, 0.38);
       color: #A7F3D0;
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
+      max-width: 100%;
     }
 
     h1 {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(2.1rem, 5vw, 3.6rem);
+      font-size: clamp(2rem, 5vw, 3.5rem);
       font-weight: 800;
       line-height: 1.14;
-      max-width: 880px;
-      margin: 0 auto 18px;
+      max-width: 860px;
+      margin: 0 auto 16px;
+      text-wrap: balance;
     }
 
     .gradient-eco {
@@ -189,10 +181,10 @@
     }
 
     .hero p {
-      max-width: 760px;
-      margin: 0 auto 30px;
+      max-width: 740px;
+      margin: 0 auto 28px;
       color: var(--text-muted);
-      font-size: 1.06rem;
+      font-size: 1.02rem;
     }
 
     .hero-btns {
@@ -205,12 +197,14 @@
     .btn {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
-      padding: 13px 24px;
+      padding: 13px 22px;
       border-radius: 13px;
       font-weight: 700;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       text-decoration: none;
+      text-align: center;
       background: linear-gradient(135deg, #059669, #0284C7);
       color: #fff;
       box-shadow: 0 8px 24px rgba(52, 211, 153, 0.28);
@@ -227,57 +221,54 @@
       box-shadow: none;
     }
 
-    .btn-outline:hover {
-      border-color: var(--neon-cyan);
-      background: rgba(56, 189, 248, 0.14);
-    }
-
     /* Benchmarks Strip */
     .bench-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 14px;
-      margin: 30px 0 54px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 26px 0 46px;
     }
 
     .bench-card {
       background: var(--card-bg);
       border: 1px solid var(--card-border);
-      border-radius: 18px;
-      padding: 20px 16px;
+      border-radius: 16px;
+      padding: 18px 12px;
       text-align: center;
       backdrop-filter: blur(18px);
     }
 
     .bench-val {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.65rem;
+      font-size: 1.45rem;
       font-weight: 800;
       color: var(--emerald);
+      line-height: 1.2;
     }
 
     .bench-lbl {
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       color: var(--text-dim);
-      margin-top: 4px;
+      margin-top: 5px;
       font-weight: 600;
+      line-height: 1.3;
     }
 
-    /* Section Headings */
+    /* Sections */
     section {
-      padding: 50px 0;
+      padding: 44px 0;
     }
 
     .sec-head {
       text-align: center;
-      max-width: 740px;
-      margin: 0 auto 34px;
+      max-width: 720px;
+      margin: 0 auto 28px;
     }
 
     .sec-tag {
       display: inline-block;
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
@@ -291,72 +282,64 @@
 
     .sec-head h2 {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(1.75rem, 3.6vw, 2.4rem);
+      font-size: clamp(1.65rem, 3.6vw, 2.35rem);
       margin-bottom: 10px;
+      text-wrap: balance;
     }
 
     .sec-head p {
       color: var(--text-muted);
-      font-size: 0.96rem;
+      font-size: 0.94rem;
     }
 
-    /* Interactive Filter Tabs */
+    /* Filter Bar (Horizontal Scroll on Mobile) */
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 10px;
-      margin-bottom: 30px;
+      gap: 9px;
+      margin-bottom: 26px;
     }
 
     .filter-btn {
-      padding: 9px 18px;
+      padding: 8px 16px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.12);
       color: var(--text-muted);
       font-family: inherit;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       font-weight: 700;
+      white-space: nowrap;
       cursor: pointer;
       transition: all 0.2s ease;
-    }
-
-    .filter-btn:hover {
-      color: #fff;
-      border-color: var(--emerald);
     }
 
     .filter-btn.active {
       background: linear-gradient(135deg, rgba(52, 211, 153, 0.22), rgba(56, 189, 248, 0.22));
       border-color: var(--emerald);
       color: #fff;
-      box-shadow: 0 0 18px rgba(52, 211, 153, 0.25);
+      box-shadow: 0 0 16px rgba(52, 211, 153, 0.22);
     }
 
     /* Solutions Matrix Grid */
     .sol-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
     }
 
     .sol-item {
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 20px;
-      padding: 26px;
+      padding: 24px 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 16px;
+      text-align: left;
       backdrop-filter: blur(20px);
-      transition: transform 0.22s ease, border-color 0.22s ease;
-    }
-
-    .sol-item:hover {
-      transform: translateY(-3px);
-      border-color: rgba(52, 211, 153, 0.45);
     }
 
     .sol-item.hidden {
@@ -366,47 +349,28 @@
     .sol-cat {
       display: inline-block;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       text-transform: uppercase;
-      padding: 3px 10px;
-      border-radius: 7px;
+      padding: 3px 9px;
+      border-radius: 6px;
       margin-bottom: 10px;
     }
 
-    .cat-shopify {
-      background: rgba(52, 211, 153, 0.15);
-      color: var(--emerald);
-      border: 1px solid rgba(52, 211, 153, 0.35);
-    }
-
-    .cat-flutter {
-      background: rgba(56, 189, 248, 0.15);
-      color: var(--neon-cyan);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-    }
-
-    .cat-ops {
-      background: rgba(251, 191, 36, 0.15);
-      color: var(--amber);
-      border: 1px solid rgba(251, 191, 36, 0.35);
-    }
-
-    .cat-ai {
-      background: rgba(232, 121, 249, 0.15);
-      color: var(--neon-magenta);
-      border: 1px solid rgba(232, 121, 249, 0.35);
-    }
+    .cat-shopify { background: rgba(52, 211, 153, 0.15); color: var(--emerald); border: 1px solid rgba(52, 211, 153, 0.35); }
+    .cat-flutter { background: rgba(56, 189, 248, 0.15); color: var(--neon-cyan); border: 1px solid rgba(56, 189, 248, 0.35); }
+    .cat-ops { background: rgba(251, 191, 36, 0.15); color: var(--amber); border: 1px solid rgba(251, 191, 36, 0.35); }
+    .cat-ai { background: rgba(232, 121, 249, 0.15); color: var(--neon-magenta); border: 1px solid rgba(232, 121, 249, 0.35); }
 
     .sol-item h3 {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.24rem;
+      font-size: 1.2rem;
       margin-bottom: 8px;
-      color: #fff;
+      line-height: 1.28;
     }
 
     .sol-item p {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
     }
 
@@ -416,7 +380,7 @@
       display: flex;
       flex-direction: column;
       gap: 6px;
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       color: var(--text-muted);
     }
 
@@ -430,10 +394,11 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       padding-top: 12px;
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       color: var(--text-dim);
     }
 
@@ -441,57 +406,48 @@
       color: var(--neon-cyan);
       text-decoration: none;
       font-weight: 700;
+      white-space: nowrap;
     }
 
-    .sol-footer a:hover {
-      text-decoration: underline;
-    }
-
-    /* Deep Dive Split Panels: Shopify Liquid vs FlutterFlow Mobile */
+    /* Deep Dive Split */
     .deep-split {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 22px;
-    }
-
-    @media (max-width: 820px) {
-      .deep-split {
-        grid-template-columns: 1fr;
-      }
+      gap: 20px;
     }
 
     .deep-panel {
       background: linear-gradient(145deg, rgba(24, 18, 48, 0.82) 0%, rgba(11, 9, 24, 0.92) 100%);
       border: 1px solid var(--card-border);
-      border-radius: 22px;
-      padding: 30px;
-      backdrop-filter: blur(20px);
+      border-radius: 20px;
+      padding: 26px 20px;
+      text-align: left;
     }
 
     .deep-panel h3 {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.45rem;
-      margin-bottom: 12px;
+      font-size: 1.38rem;
+      margin-bottom: 10px;
     }
 
     .deep-panel p {
       color: var(--text-muted);
-      font-size: 0.93rem;
-      margin-bottom: 18px;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
     }
 
     .feature-list {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
     }
 
     .f-row {
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 12px;
-      padding: 13px 15px;
-      font-size: 0.86rem;
+      padding: 12px 14px;
+      font-size: 0.84rem;
       color: var(--text-muted);
     }
 
@@ -501,59 +457,133 @@
       margin-bottom: 2px;
     }
 
-    /* Voice Commerce Dual-Mode Box */
+    /* Voice Commerce Box */
     .voice-commerce-box {
       background: linear-gradient(135deg, rgba(28, 20, 58, 0.86) 0%, rgba(12, 10, 26, 0.94) 100%);
       border: 1px solid rgba(232, 121, 249, 0.42);
-      border-radius: 24px;
-      padding: 34px;
+      border-radius: 22px;
+      padding: 28px 22px;
+      text-align: left;
     }
 
     .dual-modes {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 18px;
-      margin-top: 20px;
-    }
-
-    @media (max-width: 720px) {
-      .dual-modes {
-        grid-template-columns: 1fr;
-      }
+      gap: 16px;
+      margin-top: 18px;
     }
 
     .mode-card {
       background: rgba(255, 255, 255, 0.045);
       border: 1px solid rgba(232, 121, 249, 0.28);
-      border-radius: 16px;
-      padding: 20px;
+      border-radius: 14px;
+      padding: 18px;
     }
 
     .mode-card h4 {
       font-family: 'Space Grotesk', sans-serif;
       color: var(--neon-magenta);
-      font-size: 1.12rem;
-      margin-bottom: 8px;
+      font-size: 1.06rem;
+      margin-bottom: 6px;
     }
 
     .mode-card p {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--text-muted);
     }
 
     footer {
       border-top: 1px solid var(--card-border);
-      padding: 32px 20px;
+      padding: 30px 20px;
       text-align: center;
       color: var(--text-dim);
-      font-size: 0.86rem;
-      margin-top: 40px;
+      font-size: 0.84rem;
+      margin-top: 32px;
     }
 
     footer a {
       color: var(--neon-cyan);
       text-decoration: none;
       font-weight: 600;
+    }
+
+    /* Mobile Optimization */
+    @media (max-width: 820px) {
+      .hide-mobile { display: none; }
+      .sol-grid,
+      .deep-split,
+      .dual-modes {
+        grid-template-columns: 1fr;
+      }
+      .bench-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      body {
+        background-attachment: scroll;
+      }
+      .container {
+        padding: 0 16px;
+      }
+      .nav-wrap {
+        min-height: 58px;
+        padding: 8px 0;
+      }
+      .brand {
+        font-size: 0.96rem;
+        gap: 7px;
+      }
+      .brand img {
+        width: 28px;
+        height: 28px;
+      }
+      .nav-link {
+        font-size: 0.74rem;
+        padding: 6px 9px;
+      }
+      .hero {
+        padding: 32px 0 26px;
+      }
+      .hero p {
+        font-size: 0.94rem;
+        margin-bottom: 22px;
+      }
+      .hero-btns {
+        flex-direction: column;
+        width: 100%;
+      }
+      .hero-btns .btn {
+        width: 100%;
+        padding: 13px 16px;
+        font-size: 0.88rem;
+      }
+      .bench-val {
+        font-size: 1.25rem;
+      }
+      /* Swipeable horizontal filter strip on mobile */
+      .filter-bar {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding: 2px 2px 6px;
+        margin-left: -4px;
+        margin-right: -4px;
+      }
+      .filter-bar::-webkit-scrollbar {
+        display: none;
+      }
+      .filter-btn {
+        flex-shrink: 0;
+        font-size: 0.78rem;
+        padding: 7px 14px;
+      }
+      section {
+        padding: 34px 0;
+      }
     }
   </style>
 </head>
@@ -566,115 +596,108 @@
         <span>EchoMate Labs</span>
       </a>
       <div class="nav-actions">
-        <a href="/" class="nav-link">&larr; Lab Home</a>
-        <a href="#catalog" class="nav-link hide-mobile">Solutions Catalog</a>
-        <a href="#shopify-flutterflow" class="nav-link hide-mobile">Shopify &amp; FlutterFlow</a>
-        <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo" class="nav-link" style="color: var(--neon-cyan); border-color: rgba(56, 189, 248, 0.4);">Project EchoMate</a>
+        <a href="/" class="nav-link">&larr; Home</a>
+        <a href="#catalog" class="nav-link hide-mobile">Solutions</a>
+        <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo" class="nav-link" style="color: var(--neon-cyan); border-color: rgba(56, 189, 248, 0.4);">EchoMate AI</a>
       </div>
     </div>
   </header>
 
   <main class="container">
 
-    <!-- Hero -->
     <section class="hero">
-      <div class="pill">🛒 End-to-End Commerce &amp; AI Systems Engineering</div>
+      <div class="pill">🛒 End-to-End Commerce &amp; AI Engineering</div>
       <h1>
         Full <span class="gradient-eco">E-Commerce Solutions</span>
       </h1>
       <p>
-        From custom Shopify Online Store 2.0 Liquid architectures and native FlutterFlow mobile apps to 7,000+ SKU GraphQL automation, Zoho Books FinOps, and Project EchoMate Voice Commerce—built to replace ₹2.5L–₹8L/year in recurring SaaS subscriptions with owned infrastructure.
+        Custom Shopify Online Store 2.0 Liquid storefronts, native FlutterFlow mobile apps, 7,000+ SKU GraphQL automation, Zoho Books FinOps, and Project EchoMate Voice Commerce—built to replace ₹2.5L–₹8L/year in recurring SaaS fees.
       </p>
       <div class="hero-btns">
         <a href="#catalog" class="btn">
-          Explore All E-Commerce Solutions &darr;
+          Explore E-Commerce Solutions &darr;
         </a>
         <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener" class="btn btn-outline">
-          Inspect Open-Source Repos &amp; Devlogs &rarr;
+          View Open-Source Repos &rarr;
         </a>
       </div>
     </section>
 
-    <!-- Verified Production Benchmarks -->
     <div class="bench-grid">
       <div class="bench-card">
         <div class="bench-val">₹2.5L–₹8L</div>
-        <div class="bench-lbl">Annual SaaS Fees Replaced</div>
+        <div class="bench-lbl">Annual SaaS Replaced</div>
       </div>
       <div class="bench-card">
         <div class="bench-val">7,000+ SKUs</div>
-        <div class="bench-lbl">GraphQL Sync in &lt;30 Secs</div>
+        <div class="bench-lbl">Synced in &lt;30 Secs</div>
       </div>
       <div class="bench-card">
         <div class="bench-val">Play Store</div>
-        <div class="bench-lbl">Live FlutterFlow + PKCE App</div>
+        <div class="bench-lbl">Live FlutterFlow App</div>
       </div>
       <div class="bench-card">
         <div class="bench-val">13+ Repos</div>
-        <div class="bench-lbl">MIT-Licensed Commerce Tools</div>
+        <div class="bench-lbl">Open-Source Tools</div>
       </div>
     </div>
 
-    <!-- Interactive Solutions Catalog (Synced with showcase.html) -->
     <section id="catalog">
       <div class="sec-head">
         <span class="sec-tag">Production Solutions Catalog</span>
         <h2>Modular E-Commerce &amp; Mobile Architecture</h2>
-        <p>Filter across our shipped Shopify Liquid modules, FlutterFlow mobile engineering, backend automation, and voice commerce integrations.</p>
+        <p>Swipe or tap a category to inspect our Shopify Liquid modules, FlutterFlow apps, backend automation, and voice AI.</p>
       </div>
 
       <div class="filter-bar" id="filterBar">
-        <button class="filter-btn active" data-filter="all">All Solutions (8)</button>
-        <button class="filter-btn" data-filter="shopify">Custom Shopify Liquid</button>
-        <button class="filter-btn" data-filter="flutter">FlutterFlow Mobile App</button>
-        <button class="filter-btn" data-filter="ops">Automation, FinOps &amp; WhatsApp</button>
-        <button class="filter-btn" data-filter="ai">Voice AI Commerce</button>
+        <button class="filter-btn active" data-filter="all">All (8)</button>
+        <button class="filter-btn" data-filter="shopify">Shopify Liquid</button>
+        <button class="filter-btn" data-filter="flutter">FlutterFlow App</button>
+        <button class="filter-btn" data-filter="ops">Automation &amp; FinOps</button>
+        <button class="filter-btn" data-filter="ai">Voice AI</button>
       </div>
 
       <div class="sol-grid" id="solGrid">
 
-        <!-- 1. Custom Shopify Storefront & Liquid Engineering -->
         <article class="sol-item" data-category="shopify">
           <div>
             <span class="sol-cat cat-shopify">Shopify Custom Liquid</span>
-            <h3>Online Store 2.0 Custom Liquid &amp; Theme Engineering</h3>
-            <p>Zero-bloat custom Liquid sections, Metafield schemas, and multi-slab Indian GST checkout logic engineered for high-speed conversion without heavy third-party page builders.</p>
+            <h3>Online Store 2.0 Custom Liquid Engineering</h3>
+            <p>Zero-bloat custom Liquid sections, Metafield schemas, and multi-slab Indian GST checkout logic built without heavy page builders.</p>
             <ul class="sol-bullets">
               <li>Custom Liquid sections &amp; dynamic Metafield templates</li>
-              <li>Multi-slab Indian GST &amp; volumetric shipping slab protection</li>
+              <li>Multi-slab Indian GST &amp; volumetric shipping protection</li>
               <li>Full Odoo-to-Shopify legacy catalog &amp; order migration</li>
             </ul>
           </div>
           <div class="sol-footer">
-            <span>Liquid &bull; Online Store 2.0</span>
-            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">View Showcase &rarr;</a>
+            <span>Liquid &bull; OS 2.0</span>
+            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">Showcase &rarr;</a>
           </div>
         </article>
 
-        <!-- 2. Self-Serve Returns & WhatsApp Portal -->
         <article class="sol-item" data-category="shopify">
           <div>
             <span class="sol-cat cat-shopify">Shopify Custom Liquid</span>
-            <h3>Native Self-Serve Returns &amp; WhatsApp Workflow</h3>
-            <p>Zero-dependency Liquid customer return and exchange portal that validates order eligibility natively and dispatches instant structured WhatsApp return tickets.</p>
+            <h3>Native Self-Serve Returns &amp; WhatsApp Portal</h3>
+            <p>Zero-dependency Liquid return and exchange portal validating order eligibility natively and dispatching structured WhatsApp tickets.</p>
             <ul class="sol-bullets">
-              <li>Eliminates ₹5k–₹15k/month third-party returns SaaS apps</li>
-              <li>Automated item-level return reason &amp; photo capture flow</li>
+              <li>Eliminates ₹5k–₹15k/month third-party returns apps</li>
+              <li>Automated item-level return reason &amp; photo capture</li>
               <li>Direct WhatsApp escalation &amp; RTO credit note tracking</li>
             </ul>
           </div>
           <div class="sol-footer">
-            <span>shopify-native-returns-whatsapp</span>
-            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">Open Repo &rarr;</a>
+            <span>native-returns-whatsapp</span>
+            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">Repo &rarr;</a>
           </div>
         </article>
 
-        <!-- 3. HMAC-Signed Seller Portal -->
         <article class="sol-item" data-category="shopify">
           <div>
             <span class="sol-cat cat-shopify">Shopify + Supabase</span>
             <h3>Multi-Vendor Seller Portal &amp; FShip Dispatch</h3>
-            <p>Embedded Shopify Liquid seller dashboard (<code>vendor-portal-v2</code>) secured by HMAC-SHA256 request signing and vendor tag gating for multi-supplier dropshipping.</p>
+            <p>Embedded Shopify Liquid seller dashboard secured by HMAC-SHA256 request signing and vendor tag gating for multi-supplier operations.</p>
             <ul class="sol-bullets">
               <li>Automated HSN/SKU generation &amp; volumetric pricing</li>
               <li>Direct Admin GraphQL product/inventory publishing</li>
@@ -683,16 +706,15 @@
           </div>
           <div class="sol-footer">
             <span>HMAC-SHA256 &bull; Edge API</span>
-            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">Architecture &rarr;</a>
+            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">Details &rarr;</a>
           </div>
         </article>
 
-        <!-- 4. FlutterFlow Native Storefront & OAuth 2.0 PKCE -->
         <article class="sol-item" data-category="flutter">
           <div>
             <span class="sol-cat cat-flutter">FlutterFlow Mobile App</span>
-            <h3>Native Android &amp; iOS App with Shopify OAuth 2.0 PKCE</h3>
-            <p>Production FlutterFlow + custom Dart mobile storefront connected directly to Shopify Storefront and Customer Account APIs with passwordless PKCE authentication.</p>
+            <h3>Native Android &amp; iOS App (OAuth 2.0 PKCE)</h3>
+            <p>Production FlutterFlow + custom Dart mobile storefront connected directly to Shopify Storefront and Customer Account APIs.</p>
             <ul class="sol-bullets">
               <li>Approved &amp; live on the Google Play Store</li>
               <li>Custom Dart variant selector for multi-option products</li>
@@ -700,53 +722,50 @@
             </ul>
           </div>
           <div class="sol-footer">
-            <span>shopify-flutterflow-oauth-guide</span>
-            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">View Guide &rarr;</a>
+            <span>flutterflow-oauth-guide</span>
+            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">Guide &rarr;</a>
           </div>
         </article>
 
-        <!-- 5. Mobile Vendor App & Cross-Platform Rewards -->
         <article class="sol-item" data-category="flutter">
           <div>
             <span class="sol-cat cat-flutter">FlutterFlow Mobile App</span>
-            <h3>Mobile Vendor Stock App &amp; Unified Loyalty Wallet</h3>
-            <p>Empowers store vendors to update stock on the go while syncing gamified loyalty coins across your Shopify Liquid storefront and FlutterFlow mobile app.</p>
+            <h3>Mobile Vendor Stock App &amp; Loyalty Wallet</h3>
+            <p>Empowers vendors to update stock on mobile while syncing gamified loyalty coins across your Shopify storefront and FlutterFlow app.</p>
             <ul class="sol-bullets">
-              <li>Shared Supabase <code>reward_wallets</code> &amp; <code>reward_transactions</code> ledger</li>
-              <li>Single-use Shopify discount code minting on redemption</li>
-              <li>Replaces ₹6.5k–₹16k/month recurring loyalty SaaS apps</li>
+              <li>Shared Supabase <code>reward_wallets</code> ledger</li>
+              <li>Single-use Shopify discount code minting</li>
+              <li>Replaces ₹6.5k–₹16k/month loyalty SaaS apps</li>
             </ul>
           </div>
           <div class="sol-footer">
-            <span>FlutterFlow &bull; Dart &bull; Supabase</span>
+            <span>FlutterFlow &bull; Supabase</span>
             <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">Details &rarr;</a>
           </div>
         </article>
 
-        <!-- 6. High-Throughput Python & GraphQL Inventory Engine -->
         <article class="sol-item" data-category="ops">
           <div>
             <span class="sol-cat cat-ops">Catalog &amp; GraphQL Engine</span>
-            <h3>7,000+ SKU Python + Admin GraphQL Sync Toolkit</h3>
-            <p>High-throughput batch automation synchronizing multi-supplier inventory (DeoDap, Baapstore, eKomn), SEO handle migrations, and point-in-time rollbacks in under 30 seconds.</p>
+            <h3>7,000+ SKU Python + GraphQL Sync Toolkit</h3>
+            <p>High-throughput batch automation synchronizing multi-supplier inventory (DeoDap, Baapstore, eKomn) and SEO redirects in under 30 seconds.</p>
             <ul class="sol-bullets">
               <li>Automated SEO handle &amp; 301 redirect migrator</li>
-              <li>Smart Duplicate SKU Resolver &amp; time-range rollback logs</li>
+              <li>Smart Duplicate SKU Resolver &amp; rollback logs</li>
               <li>Zero-downtime bulk price &amp; stock reconciliation</li>
             </ul>
           </div>
           <div class="sol-footer">
             <span>shopify-handle-migrator</span>
-            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">View Toolkit &rarr;</a>
+            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">Toolkit &rarr;</a>
           </div>
         </article>
 
-        <!-- 7. Zoho Books FinOps & Meta WhatsApp Cloud API -->
         <article class="sol-item" data-category="ops">
           <div>
             <span class="sol-cat cat-ops">FinOps &amp; WhatsApp API</span>
-            <h3>Zoho Books GST Accounting &amp; WhatsApp Cloud API</h3>
-            <p>Audit-ready Indian GST accounting blueprint paired with direct Meta WhatsApp Cloud API webhooks for COD confirmation and seller dispatch alerts.</p>
+            <h3>Zoho Books GST &amp; WhatsApp Cloud API</h3>
+            <p>Audit-ready Indian GST accounting blueprint paired with direct Meta WhatsApp Cloud API webhooks for COD confirmation and dispatch alerts.</p>
             <ul class="sol-bullets">
               <li>Zoho Books v3 API live seller payout &amp; UTR ledger</li>
               <li>GSTR-1/2B/3B, Razorpay clearing &amp; RTO credit notes</li>
@@ -754,104 +773,99 @@
             </ul>
           </div>
           <div class="sol-footer">
-            <span>Zoho Books &bull; Meta Cloud API</span>
-            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">FinOps Specs &rarr;</a>
+            <span>Zoho &bull; Meta Cloud API</span>
+            <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">Specs &rarr;</a>
           </div>
         </article>
 
-        <!-- 8. Project EchoMate Voice Commerce -->
         <article class="sol-item" data-category="ai">
           <div>
             <span class="sol-cat cat-ai">Voice AI Commerce</span>
-            <h3>Project EchoMate Voice Commerce Integration</h3>
-            <p>Plugs EchoMate Labs' flagship stateful voice AI and dual-tier memory engine directly into your live Shopify &amp; Supabase catalog for hands-free shopping and vendor ops.</p>
+            <h3>Project EchoMate Voice Commerce</h3>
+            <p>Plugs EchoMate Labs' flagship stateful voice AI and dual-tier memory engine directly into your live Shopify &amp; Supabase catalog.</p>
             <ul class="sol-bullets">
-              <li>Customer Mode: Voice product discovery &amp; order tracking</li>
-              <li>Seller Mode: Voice stock updates &amp; payout status checks</li>
-              <li>Multi-LLM fallback cascade with &lt;800ms response latency</li>
+              <li>Customer Mode: Voice discovery &amp; order tracking</li>
+              <li>Seller Mode: Voice stock updates &amp; payout checks</li>
+              <li>Multi-LLM cascade with &lt;800ms response latency</li>
             </ul>
           </div>
           <div class="sol-footer">
-            <span>Powered by Project EchoMate</span>
-            <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo">Try Voice AI &rarr;</a>
+            <span>Project EchoMate</span>
+            <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo">Try AI &rarr;</a>
           </div>
         </article>
 
       </div>
     </section>
 
-    <!-- Deep-Dive Comparison: Custom Shopify Liquid vs. FlutterFlow Mobile App -->
     <section id="shopify-flutterflow">
       <div class="sec-head">
         <span class="sec-tag">Core Platforms</span>
-        <h2>Custom Shopify Liquid &amp; FlutterFlow App Architecture</h2>
+        <h2>Custom Shopify Liquid &amp; FlutterFlow Architecture</h2>
         <p>Engineered to work independently or together over a single shared Supabase + GraphQL backend.</p>
       </div>
 
       <div class="deep-split">
-        <!-- Shopify Custom Liquid Column -->
         <div class="deep-panel">
           <span class="sol-cat cat-shopify">Web Storefront Layer</span>
           <h3>Custom Shopify Liquid Solutions</h3>
-          <p>We replace fragile, slow third-party Shopify apps with lightweight, custom-coded Liquid sections and serverless webhooks tailored to Indian and global D2C unit economics.</p>
+          <p>Replace slow third-party Shopify apps with lightweight, custom-coded Liquid sections and serverless webhooks tailored to D2C unit economics.</p>
           <div class="feature-list">
             <div class="f-row">
-              <strong>Custom Liquid Sections &amp; Metafield Architecture</strong>
-              Bespoke product configurators, dynamic size/variant matrices, and conversion-focused landing templates built natively on Online Store 2.0.
+              <strong>Custom Liquid Sections &amp; Metafields</strong>
+              Bespoke product configurators, dynamic variant matrices, and conversion-focused templates built natively on Online Store 2.0.
             </div>
             <div class="f-row">
-              <strong>Native Returns, COD &amp; Gamified Storefront Widgets</strong>
-              Self-serve return/exchange portals and interactive storefront reward mini-games connected directly to your customer database.
+              <strong>Native Returns, COD &amp; Gamification</strong>
+              Self-serve return portals and storefront reward mini-games connected directly to your customer database.
             </div>
             <div class="f-row">
               <strong>Multi-Vendor &amp; Multi-Warehouse Logic</strong>
-              Vendor-gated portals with automated HSN/SKU creation, volumetric shipping protection, and FShip courier integration.
+              Vendor-gated portals with automated HSN/SKU creation, volumetric shipping protection, and FShip integration.
             </div>
           </div>
         </div>
 
-        <!-- FlutterFlow App Solution Column -->
         <div class="deep-panel" style="border-color: rgba(56, 189, 248, 0.35);">
           <span class="sol-cat cat-flutter">Mobile Commerce Layer</span>
           <h3>FlutterFlow Mobile App Solutions</h3>
-          <p>Turn your Shopify or WooCommerce store into a high-retention Android &amp; iOS mobile app with native authentication, real-time inventory sync, and custom Dart components.</p>
+          <p>Turn your Shopify or WooCommerce store into a high-retention Android &amp; iOS mobile app with native auth and custom Dart components.</p>
           <div class="feature-list">
             <div class="f-row">
-              <strong>Native Shopify Customer Account API (OAuth 2.0 PKCE)</strong>
-              Seamless, secure single-sign-on inside FlutterFlow without clunky WebView login wrappers—proven in live Google Play production.
+              <strong>Native Shopify Customer Account API (PKCE)</strong>
+              Seamless single-sign-on inside FlutterFlow without clunky WebView wrappers—proven in live Google Play production.
             </div>
             <div class="f-row">
               <strong>Custom Dart Variant Selectors &amp; Cart Sync</strong>
-              Zero-lag multi-attribute variant pickers (Size, Color, Material) with instant Storefront GraphQL cart and checkout synchronization.
+              Zero-lag multi-attribute variant pickers with instant Storefront GraphQL cart and checkout synchronization.
             </div>
             <div class="f-row">
               <strong>Dual Consumer + Vendor Mobile Workflows</strong>
-              One unified codebase supporting consumer shopping/loyalty coins alongside authenticated vendor barcode/stock updates.
+              One unified codebase supporting consumer shopping/loyalty coins alongside authenticated vendor stock updates.
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Project EchoMate Voice Commerce Section -->
     <section>
       <div class="voice-commerce-box">
         <span class="sol-cat cat-ai">Flagship AI Integration</span>
-        <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.6rem, 3.2vw, 2.2rem); margin-bottom: 10px;">
+        <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.45rem, 3.2vw, 2.1rem); margin-bottom: 10px;">
           Project EchoMate: Stateful Voice AI for E-Commerce
         </h2>
-        <p style="color: var(--text-muted); font-size: 0.96rem;">
-          Layer EchoMate Labs' flagship voice and dual-tier memory architecture directly onto your storefront and seller operations—grounded in live inventory and order data rather than generic chatbot scripts.
+        <p style="color: var(--text-muted); font-size: 0.92rem;">
+          Layer EchoMate Labs' flagship voice and dual-tier memory architecture directly onto your storefront and seller operations—grounded in live inventory and order data.
         </p>
 
         <div class="dual-modes">
           <div class="mode-card">
-            <h4>🛍️ Customer Voice Concierge Mode</h4>
-            <p>Natural spoken product discovery, size/fit guidance, real-time order tracking, and persistent memory-based recommendations across repeat visits.</p>
+            <h4>🛍️ Customer Voice Concierge</h4>
+            <p>Natural spoken product discovery, size/fit guidance, real-time order tracking, and persistent memory-based recommendations.</p>
           </div>
           <div class="mode-card">
-            <h4>📦 Seller Voice Operations Mode</h4>
-            <p>Authenticated voice commands routed through <code>vendor-portal-api</code> for instant SKU stock updates, dispatch confirmations, and Zoho payout checks.</p>
+            <h4>📦 Seller Voice Operations</h4>
+            <p>Authenticated voice commands routed through <code>vendor-portal-api</code> for instant SKU stock updates, dispatch alerts, and Zoho payout checks.</p>
           </div>
         </div>
       </div>
@@ -861,16 +875,15 @@
 
   <footer>
     <div class="container">
-      <p><strong>EchoMate Labs</strong> &bull; Full E-Commerce Solutions &amp; Project EchoMate &bull; Architected by <a href="https://sandeepsingh-tech.github.io/" target="_blank" rel="noopener">Sandeep Singh</a></p>
-      <p style="margin-top: 6px; font-size: 0.8rem;">
+      <p><strong>EchoMate Labs</strong> &bull; Full E-Commerce Solutions &bull; Architected by <a href="https://sandeepsingh-tech.github.io/" target="_blank" rel="noopener">Sandeep Singh</a></p>
+      <p style="margin-top: 8px; font-size: 0.8rem; line-height: 1.8;">
         <a href="/">EchoMate Labs Home</a> &nbsp;|&nbsp;
-        <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo">Project EchoMate Live Demo</a> &nbsp;|&nbsp;
+        <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo">Project EchoMate Demo</a> &nbsp;|&nbsp;
         <a href="https://sandeepsingh-tech.github.io/showcase.html" target="_blank" rel="noopener">Open-Source Showcase</a>
       </p>
     </div>
   </footer>
 
-  <!-- Interactive Category Filter Script -->
   <script>
     document.addEventListener("DOMContentLoaded", () => {
       const buttons = document.querySelectorAll(".filter-btn");
