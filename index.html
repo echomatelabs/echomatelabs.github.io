@@ -392,7 +392,7 @@
       font-size: 0.96rem;
     }
 
-    /* Flagship Card */
+    /* Flagship Card (Desktop Side-by-Side) */
     .flagship-card {
       background: linear-gradient(135deg, rgba(28, 20, 58, 0.85) 0%, rgba(12, 10, 26, 0.94) 100%);
       border: 1px solid rgba(232, 121, 249, 0.42);
@@ -626,28 +626,20 @@
       font-weight: 800;
     }
 
-    /* Services Panel & Infinite Loop Reel */
-    .services-panel {
-      background: linear-gradient(135deg, rgba(20, 16, 42, 0.82) 0%, rgba(10, 8, 22, 0.92) 100%);
-      border: 1px solid var(--card-border);
-      border-radius: 24px;
-      padding: 34px 26px;
-      backdrop-filter: blur(20px);
-    }
-
+    /* Independent Services Video Showcase */
     .services-video-wrap {
-      max-width: 860px;
-      margin: 0 auto 30px;
+      max-width: 920px;
+      margin: 0 auto 26px;
       background: linear-gradient(145deg, rgba(16, 12, 34, 0.95), rgba(6, 5, 12, 0.98));
       border: 1px solid rgba(56, 189, 248, 0.36);
-      border-radius: 20px;
+      border-radius: 22px;
       padding: 12px;
       box-shadow: 0 20px 52px rgba(0, 0, 0, 0.55), 0 0 32px rgba(56, 189, 248, 0.14);
     }
 
     .services-video-stage {
       position: relative;
-      border-radius: 13px;
+      border-radius: 14px;
       overflow: hidden;
       background: #06050C;
       border: 1px solid rgba(255, 255, 255, 0.09);
@@ -678,6 +670,15 @@
       font-size: 0.68rem;
       font-weight: 600;
       pointer-events: none;
+    }
+
+    /* Services Panel */
+    .services-panel {
+      background: linear-gradient(135deg, rgba(20, 16, 42, 0.82) 0%, rgba(10, 8, 22, 0.92) 100%);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 34px 26px;
+      backdrop-filter: blur(20px);
     }
 
     .services-tags {
@@ -807,26 +808,45 @@
         padding: 38px 0;
       }
 
-      /* Edge-to-Edge Full-Width Mobile Video Presentation */
+      /* Detach Flagship Card Background so Video Section is Completely Independent */
       .flagship-card {
-        padding: 22px 16px 20px;
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        box-shadow: none;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        gap: 20px;
+      }
+      .flagship-copy {
+        background: linear-gradient(135deg, rgba(28, 20, 58, 0.88) 0%, rgba(12, 10, 26, 0.95) 100%);
+        border: 1px solid rgba(232, 121, 249, 0.42);
+        border-radius: 22px;
+        padding: 24px 16px;
         text-align: center;
+        box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(22px);
       }
       .feature-pills {
         justify-content: center;
       }
+
+      /* Independent Full-Width Flagship Video Section */
       .flagship-visual {
-        width: calc(100% + 64px);
+        width: calc(100% + 32px);
         max-width: none;
-        margin-left: -32px;
-        margin-right: -32px;
+        margin-left: -16px;
+        margin-right: -16px;
         padding: 10px 0 12px;
         border-radius: 0;
         border-left: none;
         border-right: none;
+        background: rgba(6, 5, 12, 0.95);
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
       }
       .video-window-bar {
-        padding: 0 14px 8px;
+        padding: 0 16px 8px;
       }
       .video-stage {
         width: 100%;
@@ -839,21 +859,20 @@
         height: auto;
       }
       .mini-stats {
-        padding: 0 14px;
+        padding: 0 16px;
       }
 
-      .services-panel {
-        padding: 20px 14px 24px;
-        border-radius: 20px;
-      }
+      /* Independent Full-Width Services Video Section */
       .services-video-wrap {
-        width: calc(100% + 60px);
+        width: calc(100% + 32px);
         max-width: none;
-        margin: -6px -30px 22px;
+        margin: 0 -16px 20px;
         padding: 0;
         border-radius: 0;
         border-left: none;
         border-right: none;
+        background: #06050C;
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
       }
       .services-video-stage {
         width: 100%;
@@ -866,13 +885,18 @@
       }
       .services-video-badge {
         top: 8px;
-        left: 10px;
+        left: 12px;
         font-size: 0.62rem;
         padding: 3px 8px;
       }
+
+      .services-panel {
+        padding: 24px 16px;
+        border-radius: 22px;
+      }
       .video-expand-btn {
         bottom: 8px;
-        right: 10px;
+        right: 12px;
         font-size: 0.68rem;
         padding: 5px 9px;
       }
@@ -954,7 +978,7 @@
       </div>
 
       <div class="flagship-card">
-        <div>
+        <div class="flagship-copy">
           <span class="flagship-label">★ Main Product of EchoMate Labs</span>
           <h3>Project EchoMate — AI Spoken English &amp; Scenario Coach</h3>
           <p>
@@ -978,7 +1002,7 @@
           </div>
         </div>
 
-        <!-- Looping Video Preview Frame -->
+        <!-- Independent Looping Video Preview Frame -->
         <div class="flagship-visual">
           <div class="video-window-bar">
             <div class="win-dots" aria-hidden="true">
@@ -1093,35 +1117,35 @@
         <p>Full-lifecycle product engineering—from database architecture and custom AI pipelines to Play Store &amp; App Store deployments.</p>
       </div>
 
-      <div class="services-panel">
-        <!-- Infinite Loop Services Showcase Video -->
-        <div class="services-video-wrap">
-          <div class="services-video-stage">
-            <span class="services-video-badge">
-              <span class="pulse-dot" style="width:6px;height:6px;"></span>
-              Capabilities Reel
-            </span>
-            <video
-              id="servicesLoopVideo"
-              autoplay
-              loop
-              muted
-              playsinline
-              preload="metadata"
-            >
-              <source src="Services.mp4" type="video/mp4" />
-            </video>
-            <button
-              type="button"
-              class="video-expand-btn"
-              aria-label="Expand Services Video Fullscreen"
-              onclick="const v=document.getElementById('servicesLoopVideo'); if(v.webkitEnterFullscreen){v.webkitEnterFullscreen();}else if(v.requestFullscreen){v.requestFullscreen();}"
-            >
-              ⛶ Expand
-            </button>
-          </div>
+      <!-- Independent Infinite Loop Services Showcase Video -->
+      <div class="services-video-wrap">
+        <div class="services-video-stage">
+          <span class="services-video-badge">
+            <span class="pulse-dot" style="width:6px;height:6px;"></span>
+            Capabilities Reel
+          </span>
+          <video
+            id="servicesLoopVideo"
+            autoplay
+            loop
+            muted
+            playsinline
+            preload="metadata"
+          >
+            <source src="Services.mp4" type="video/mp4" />
+          </video>
+          <button
+            type="button"
+            class="video-expand-btn"
+            aria-label="Expand Services Video Fullscreen"
+            onclick="const v=document.getElementById('servicesLoopVideo'); if(v.webkitEnterFullscreen){v.webkitEnterFullscreen();}else if(v.requestFullscreen){v.requestFullscreen();}"
+          >
+            ⛶ Expand
+          </button>
         </div>
+      </div>
 
+      <div class="services-panel">
         <div class="services-tags">
           <span class="srv-chip">Android Development</span>
           <span class="srv-chip">iOS Development</span>
