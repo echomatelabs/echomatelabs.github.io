@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>EchoMate Labs — Flagship Voice AI (Project EchoMate) &amp; Full E-Commerce Solutions</title>
 
-  <!-- Favicon / Tab Icon -->
-  <link rel="icon" type="image/png" href="https://sandeepsingh-tech.github.io/Echomate_Transparent_1024.png" />
-  <link rel="apple-touch-icon" href="https://sandeepsingh-tech.github.io/Echomate_Transparent_1024.png" />
+  <!-- Favicon / Tab Icon (Hosted on echomatelabs.github.io for Google Search) -->
+  <link rel="icon" type="image/png" sizes="48x48" href="https://echomatelabs.github.io/Icon%20Square.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://echomatelabs.github.io/Icon%20Square.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://echomatelabs.github.io/Icon%20Square.png" />
 
   <!-- Primary Meta Tags -->
   <meta name="title" content="EchoMate Labs — Flagship Voice AI (Project EchoMate) &amp; Full E-Commerce Solutions" />
@@ -35,6 +36,42 @@
   <meta name="twitter:title" content="EchoMate Labs — Flagship Voice AI &amp; Full E-Commerce Solutions" />
   <meta name="twitter:description" content="Explore Project EchoMate (flagship voice AI), Living Stories, and Full E-Commerce Solutions." />
   <meta name="twitter:image" content="https://sandeepsingh-tech.github.io/whatsapp-preview.jpg" />
+
+  <!-- Organization Structured Data (JSON-LD for Google Search Logo & Entity) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "EchoMate Labs",
+    "url": "https://echomatelabs.github.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://echomatelabs.github.io/Icon%20Square.png"
+    },
+    "image": "https://echomatelabs.github.io/Icon%20Square.png",
+    "description": "EchoMate Labs is an applied AI and full-stack software studio building Project EchoMate (stateful voice AI platform), Living Stories, and Full E-Commerce Solutions.",
+    "email": "echomatelabs@gmail.com",
+    "founder": {
+      "@type": "Person",
+      "name": "Sandeep Singh",
+      "url": "https://sandeepsingh-tech.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/sandeepsingh-vision",
+        "https://github.com/sandeepsingh-tech"
+      ]
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Surat",
+      "addressRegion": "Gujarat",
+      "addressCountry": "India"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/echomate-labs",
+      "https://github.com/echomatelabs"
+    ]
+  }
+  </script>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -131,7 +168,7 @@
       border-radius: 10px;
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid rgba(56, 189, 248, 0.35);
-      padding: 3px;
+      overflow: hidden;
       box-shadow: 0 0 18px rgba(56, 189, 248, 0.3);
       flex-shrink: 0;
     }
@@ -139,7 +176,8 @@
     .brand-logo-wrap img {
       width: 100%;
       height: 100%;
-      object-fit: contain;
+      object-fit: cover;
+      display: block;
     }
 
     .brand-name {
@@ -725,6 +763,66 @@
       color: var(--text-muted);
     }
 
+    /* Contact & Official Channels Card */
+    .contact-panel {
+      background: linear-gradient(135deg, rgba(28, 20, 58, 0.86) 0%, rgba(10, 8, 22, 0.95) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 24px;
+      padding: 34px 26px;
+      text-align: center;
+      backdrop-filter: blur(20px);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 18px 16px;
+      text-decoration: none;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .contact-card:hover {
+      border-color: var(--neon-cyan);
+      background: rgba(56, 189, 248, 0.1);
+      transform: translateY(-2px);
+    }
+
+    .contact-card-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--neon-cyan);
+      font-weight: 700;
+    }
+
+    .contact-card-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #fff;
+      word-break: break-word;
+    }
+
+    .contact-card-sub {
+      font-size: 0.76rem;
+      color: var(--text-dim);
+    }
+
     /* Footer */
     footer {
       border-top: 1px solid var(--card-border);
@@ -741,11 +839,16 @@
       font-weight: 600;
     }
 
+    footer a:hover {
+      text-decoration: underline;
+    }
+
     /* Responsive Breakpoints */
     @media (max-width: 960px) {
       .nav-menu { display: none; }
       .solutions-grid,
-      .service-pillars {
+      .service-pillars,
+      .contact-grid {
         grid-template-columns: 1fr;
       }
       .flagship-card {
@@ -890,7 +993,8 @@
         padding: 3px 8px;
       }
 
-      .services-panel {
+      .services-panel,
+      .contact-panel {
         padding: 24px 16px;
         border-radius: 22px;
       }
@@ -913,7 +1017,7 @@
     <div class="container nav-wrap">
       <a href="/" class="brand">
         <div class="brand-logo-wrap">
-          <img src="https://sandeepsingh-tech.github.io/Echomate_Transparent_1024.png" alt="EchoMate Labs Logo" />
+          <img src="https://echomatelabs.github.io/Icon%20Square.png" alt="EchoMate Labs Logo" />
         </div>
         <span class="brand-name">EchoMate Labs</span>
         <span class="brand-badge">AI &amp; Systems Studio</span>
@@ -924,6 +1028,7 @@
         <li><a href="#solutions" class="nav-link">Solutions</a></li>
         <li><a href="/ecommerce/" class="nav-link">E-Commerce</a></li>
         <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
 
       <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo" class="nav-cta">
@@ -1176,16 +1281,58 @@
       </div>
     </section>
 
+    <!-- Contact & Official Channels -->
+    <section id="contact">
+      <div class="contact-panel">
+        <span class="section-tag">Connect &amp; Inquiries</span>
+        <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.55rem, 3.4vw, 2.15rem); margin-bottom: 10px;">
+          Build With EchoMate Labs
+        </h2>
+        <p style="color: var(--text-muted); max-width: 640px; margin: 0 auto; font-size: 0.94rem;">
+          Reach out for custom AI voice agents, Shopify Online Store 2.0 engineering, FlutterFlow mobile apps, or product collaborations.
+        </p>
+
+        <div class="contact-grid">
+          <a href="mailto:echomatelabs@gmail.com" class="contact-card">
+            <span class="contact-card-label">Direct Email</span>
+            <span class="contact-card-val">echomatelabs@gmail.com</span>
+            <span class="contact-card-sub">Project &amp; Studio Inquiries &rarr;</span>
+          </a>
+
+          <a href="https://www.linkedin.com/company/echomate-labs" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-card-label">Company Page</span>
+            <span class="contact-card-val">EchoMate Labs on LinkedIn</span>
+            <span class="contact-card-sub">Product Updates &amp; Releases &rarr;</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/sandeepsingh-vision" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-card-label">Founder &amp; Architect</span>
+            <span class="contact-card-val">Sandeep Singh</span>
+            <span class="contact-card-sub">linkedin.com/in/sandeepsingh-vision &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer>
     <div class="container">
-      <p><strong>EchoMate Labs</strong> &bull; Home of Project EchoMate &bull; Architected by <a href="https://sandeepsingh-tech.github.io/" target="_blank" rel="noopener">Sandeep Singh</a></p>
-      <p style="margin-top: 8px; font-size: 0.8rem; line-height: 1.8;">
+      <p>
+        <strong>EchoMate Labs</strong> &bull; Home of Project EchoMate &bull; Architected by
+        <a href="https://sandeepsingh-tech.github.io/" target="_blank" rel="noopener noreferrer">Sandeep Singh</a>
+      </p>
+      <p style="margin-top: 8px; font-size: 0.8rem; line-height: 1.9;">
         <a href="https://sandeepsingh-tech.github.io/echomate.html">Project EchoMate</a> &nbsp;|&nbsp;
         <a href="/ecommerce/">Full E-Commerce Solutions</a> &nbsp;|&nbsp;
         <a href="https://sandeepsingh-tech.github.io/echomate-living-stories.html">Living Stories</a> &nbsp;|&nbsp;
-        <a href="https://github.com/echomatelabs" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://sandeepsingh-tech.github.io/" target="_blank" rel="noopener noreferrer">Sandeep Singh Portfolio</a>
+      </p>
+      <p style="margin-top: 4px; font-size: 0.8rem; line-height: 1.9;">
+        <a href="https://www.linkedin.com/company/echomate-labs" target="_blank" rel="noopener noreferrer">EchoMate Labs LinkedIn</a> &nbsp;|&nbsp;
+        <a href="https://www.linkedin.com/in/sandeepsingh-vision" target="_blank" rel="noopener noreferrer">Founder LinkedIn</a> &nbsp;|&nbsp;
+        <a href="https://github.com/echomatelabs" target="_blank" rel="noopener noreferrer">GitHub</a> &nbsp;|&nbsp;
+        <a href="mailto:echomatelabs@gmail.com">echomatelabs@gmail.com</a>
       </p>
     </div>
   </footer>
