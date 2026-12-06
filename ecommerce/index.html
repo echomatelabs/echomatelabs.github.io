@@ -756,7 +756,7 @@
       position: fixed;
       inset: 0;
       z-index: 999;
-      background: rgba(4, 3, 10, 0.92);
+      background: rgba(4, 3, 10, 0.94);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       display: none;
@@ -914,15 +914,20 @@
         padding: 13px 16px;
         font-size: 0.88rem;
       }
+      /* Full-width edge-to-edge hero video on mobile */
       .hero-stage {
-        padding: 6px;
-        border-radius: 16px;
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        padding: 0;
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
       }
       .stage-frame {
-        border-radius: 11px;
+        border-radius: 0;
       }
       .stage-overlay {
-        padding: 10px;
+        padding: 10px 14px;
       }
       .stage-badge {
         font-size: 0.62rem;
@@ -973,12 +978,22 @@
       .sol-footer {
         padding: 11px 16px;
       }
+      /* Full-width edge-to-edge modal on mobile */
       .modal-backdrop {
-        padding: 12px;
+        padding: 0;
+      }
+      .modal-box {
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
       }
       .modal-top {
-        font-size: 0.84rem;
-        padding: 10px 14px;
+        font-size: 0.86rem;
+        padding: 12px 14px;
+      }
+      .modal-content img,
+      .modal-content video {
+        max-height: 85dvh;
       }
       section {
         padding: 30px 0;
@@ -1042,7 +1057,7 @@
               <div class="stage-badge">&#9679; OMNICHANNEL ARCHITECTURE</div>
               <div class="stage-caption">
                 <div>Shopify Web &bull; Mobile App &bull; Voice AI</div>
-                <span>EXPAND VIDEO &rarr;</span>
+                <span>EXPAND &rarr;</span>
               </div>
             </div>
           </div>
@@ -1463,7 +1478,7 @@
         });
       });
 
-      // Lightbox & Looping Video Modal Logic
+      // Lightbox & Silent Chromeless Looping Video Modal Logic
       const modal = document.getElementById("mediaModal");
       const modalTitle = document.getElementById("modalTitle");
       const modalContent = document.getElementById("modalContent");
@@ -1479,7 +1494,7 @@
 
       function openVideoModal(src, title) {
         modalTitle.textContent = title || "Our Services";
-        modalContent.innerHTML = `<video src="${src}" controls autoplay loop playsinline></video>`;
+        modalContent.innerHTML = `<video src="${src}" autoplay muted loop playsinline></video>`;
         modal.classList.add("open");
         modal.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
