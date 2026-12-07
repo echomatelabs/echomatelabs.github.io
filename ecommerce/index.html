@@ -10,8 +10,8 @@
 
   <!-- Primary Meta Tags -->
   <meta name="title" content="Full E-Commerce Solutions — Custom Shopify Liquid, FlutterFlow Apps &amp; Voice AI | EchoMate Labs" />
-  <meta name="description" content="Turnkey end-to-end e-commerce engineering by EchoMate Labs: Custom Shopify Liquid storefronts, native FlutterFlow Android/iOS apps with OAuth 2.0 PKCE, 7,000+ SKU GraphQL automation, Zoho Books FinOps, and Project EchoMate Voice Commerce." />
-  <meta name="keywords" content="Full E-Commerce Solutions, Custom Shopify Liquid Development, FlutterFlow E-Commerce App, Shopify OAuth 2.0 PKCE, Shopify GraphQL Inventory Sync, Supabase Seller Portal, Zoho Books Shopify GST, WhatsApp Cloud API Commerce, Project EchoMate Voice Commerce, EchoMate Labs" />
+  <meta name="description" content="Turnkey end-to-end e-commerce engineering by EchoMate Labs: Custom Shopify Liquid storefronts, custom seller dashboards, native FlutterFlow Android/iOS apps with unified Shopify login, 7,000+ SKU GraphQL automation, Zoho Books FinOps, and Project EchoMate Voice Commerce." />
+  <meta name="keywords" content="Full E-Commerce Solutions, Custom Shopify Liquid Development, Custom Seller Dashboard, FlutterFlow E-Commerce App, Shopify GraphQL Inventory Sync, Supabase Seller Portal, Zoho Books Shopify GST, WhatsApp Cloud API Commerce, Project EchoMate Voice Commerce, EchoMate Labs" />
   <meta name="author" content="Sandeep Singh — EchoMate Labs" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://echomatelabs.github.io/ecommerce/" />
@@ -21,7 +21,7 @@
   <meta property="og:site_name" content="EchoMate Labs" />
   <meta property="og:url" content="https://echomatelabs.github.io/ecommerce/" />
   <meta property="og:title" content="Full E-Commerce Solutions — Shopify Liquid, FlutterFlow Apps &amp; Voice AI" />
-  <meta property="og:description" content="Replace ₹2.5L–₹8L/year in recurring SaaS fees with custom Shopify Liquid storefronts, native FlutterFlow mobile apps, 7,000+ SKU GraphQL sync, and Project EchoMate Voice Commerce." />
+  <meta property="og:description" content="Replace ₹2.5L–₹8L/year in recurring SaaS fees with custom Shopify Liquid storefronts, custom seller dashboards, native FlutterFlow mobile apps, 7,000+ SKU GraphQL sync, and Project EchoMate Voice Commerce." />
   <meta property="og:image" content="https://echomatelabs.github.io/ecommerce/Neon%20AI%20Shopping%20Ecosystem.png" />
 
   <!-- Fonts -->
@@ -725,7 +725,7 @@
       color: var(--text-muted);
     }
 
-    /* Consultation CTA Banner */
+    /* Consultation CTA Banner & Contact Grid */
     .cta-banner {
       background: linear-gradient(135deg, rgba(5, 150, 105, 0.18) 0%, rgba(2, 132, 199, 0.2) 50%, rgba(24, 18, 48, 0.92) 100%);
       border: 1px solid rgba(52, 211, 153, 0.38);
@@ -749,6 +749,57 @@
 
     .cta-banner .hero-btns {
       justify-content: center;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 26px;
+      text-align: left;
+    }
+
+    .contact-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(10, 8, 22, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      text-decoration: none;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--emerald);
+      background: rgba(16, 13, 34, 0.88);
+    }
+
+    .contact-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-dim);
+      font-weight: 600;
+    }
+
+    .contact-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+      word-break: break-word;
+    }
+
+    .contact-sub {
+      font-size: 0.8rem;
+      color: var(--neon-cyan);
+      font-weight: 600;
+      margin-top: 2px;
     }
 
     /* Lightbox & Video Theater Modal */
@@ -822,7 +873,7 @@
 
     footer {
       border-top: 1px solid var(--card-border);
-      padding: 30px 20px;
+      padding: 34px 20px;
       text-align: center;
       color: var(--text-dim);
       font-size: 0.84rem;
@@ -832,6 +883,52 @@
     footer a {
       color: var(--neon-cyan);
       text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      max-width: 900px;
+      margin: 0 auto 22px;
+      text-align: left;
+    }
+
+    .footer-contact-item {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: rgba(19, 15, 38, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      text-decoration: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .footer-contact-item:hover {
+      border-color: rgba(52, 211, 153, 0.45);
+    }
+
+    .footer-contact-item .fc-lbl {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    .footer-contact-item .fc-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #fff;
+      word-break: break-word;
+    }
+
+    .footer-contact-item .fc-cta {
+      font-size: 0.76rem;
+      color: var(--neon-cyan);
       font-weight: 600;
     }
 
@@ -859,7 +956,9 @@
       .sol-grid,
       .media-grid,
       .deep-split,
-      .dual-modes {
+      .dual-modes,
+      .contact-grid,
+      .footer-contact-grid {
         grid-template-columns: 1fr;
       }
       .bench-grid {
@@ -1029,7 +1128,7 @@
             Full <span class="gradient-eco">E-Commerce Solutions</span> Built for Ownership
           </h1>
           <p>
-            Custom Shopify Online Store 2.0 Liquid storefronts, native FlutterFlow Android &amp; iOS apps, 7,000+ SKU GraphQL automation, Zoho Books FinOps, and Project EchoMate Voice Commerce—engineered to replace ₹2.5L–₹8L/year in recurring SaaS fees.
+            Custom Shopify Online Store 2.0 Liquid storefronts, custom seller dashboards, native FlutterFlow Android &amp; iOS apps, 7,000+ SKU GraphQL automation, Zoho Books FinOps, and Project EchoMate Voice Commerce—engineered to replace ₹2.5L–₹8L/year in recurring SaaS fees.
           </p>
           <div class="hero-btns">
             <a href="#catalog" class="btn">
@@ -1106,18 +1205,18 @@
         <!-- 1. Custom Shopify Liquid -->
         <article class="sol-item" data-category="shopify">
           <div>
-            <div class="sol-media" data-lightbox-src="ShopNest%20Wireless%20Earbuds%20GST%20Checkout.png" data-lightbox-title="Online Store 2.0 Custom Liquid & Indian GST Checkout">
+            <div class="sol-media" data-lightbox-src="ShopNest%20Wireless%20Earbuds%20GST%20Checkout.png" data-lightbox-title="Online Store 2.0 Custom Liquid & Theme Sections">
               <img src="ShopNest%20Wireless%20Earbuds%20GST%20Checkout.png" alt="Custom Shopify Online Store 2.0 Liquid Product Configurator and GST Checkout" loading="lazy" />
               <span class="zoom-hint">&#128269; Expand UI</span>
             </div>
             <div class="sol-body">
               <span class="sol-cat cat-shopify">Shopify Custom Liquid</span>
-              <h3>Online Store 2.0 Custom Liquid Engineering</h3>
-              <p>Zero-bloat custom Liquid sections, Metafield schemas, and multi-slab Indian GST checkout logic built without heavy page builders.</p>
+              <h3>Online Store 2.0 Custom Liquid &amp; Theme Sections</h3>
+              <p>Zero-dependency Online Store 2.0 sections, Metafield schemas, and multi-slab Indian GST checkout logic—built without heavy page builders or monthly app fees.</p>
               <ul class="sol-bullets">
-                <li>Custom Liquid sections &amp; dynamic Metafield templates</li>
-                <li>Multi-slab Indian GST &amp; volumetric shipping protection</li>
-                <li>Full Odoo-to-Shopify legacy catalog &amp; order migration</li>
+                <li>Custom Liquid sections, dynamic Metafield templates &amp; multi-slab Indian GST logic</li>
+                <li>Shoppable 9:16 Reels, tabbed sliders, ScrollSpy grids &amp; recently-viewed carousels</li>
+                <li>HTML5 Canvas arcade mini-games, tilt-physics showcases &amp; festive SVG/glass banners</li>
               </ul>
             </div>
           </div>
@@ -1154,18 +1253,18 @@
         <!-- 3. Multi-Vendor Seller Portal -->
         <article class="sol-item" data-category="shopify">
           <div>
-            <div class="sol-media" data-lightbox-src="Neon%20Merchant%20Dashboard%20UI.png" data-lightbox-title="Multi-Vendor Seller Portal & FShip Dispatch Workflow">
+            <div class="sol-media" data-lightbox-src="Neon%20Merchant%20Dashboard%20UI.png" data-lightbox-title="Multi-Vendor Seller Portal & Courier Dispatch Workflow">
               <img src="Neon%20Merchant%20Dashboard%20UI.png" alt="Multi-Vendor Seller Portal Dashboard with HSN SKU and Shipping Labels" loading="lazy" />
               <span class="zoom-hint">&#128269; Expand UI</span>
             </div>
             <div class="sol-body">
               <span class="sol-cat cat-shopify">Shopify + Supabase</span>
-              <h3>Multi-Vendor Seller Portal &amp; FShip Dispatch</h3>
+              <h3>Multi-Vendor Seller Portal &amp; Courier Dispatch</h3>
               <p>Embedded Shopify Liquid seller dashboard secured by HMAC-SHA256 request signing and vendor tag gating for multi-supplier operations.</p>
               <ul class="sol-bullets">
                 <li>Automated HSN/SKU generation &amp; volumetric pricing</li>
-                <li>Direct Admin GraphQL product/inventory publishing</li>
-                <li>Integrated FShip label &amp; manifest dispatch workflow</li>
+                <li>Direct Admin GraphQL product &amp; inventory publishing</li>
+                <li>Integrated courier aggregator label &amp; manifest dispatch workflow</li>
               </ul>
             </div>
           </div>
@@ -1178,18 +1277,18 @@
         <!-- 4. Native Android & iOS App -->
         <article class="sol-item" data-category="flutter">
           <div>
-            <div class="sol-media" data-lightbox-src="Neon%20ShopNest%20Shopping%20Experience.png" data-lightbox-title="Native FlutterFlow Android & iOS Storefront (OAuth 2.0 PKCE)">
+            <div class="sol-media" data-lightbox-src="Neon%20ShopNest%20Shopping%20Experience.png" data-lightbox-title="Native FlutterFlow Android & iOS Storefront App">
               <img src="Neon%20ShopNest%20Shopping%20Experience.png" alt="Native FlutterFlow Mobile Storefront App with Variant Selector and Cart" loading="lazy" />
               <span class="zoom-hint">&#128269; Expand UI</span>
             </div>
             <div class="sol-body">
               <span class="sol-cat cat-flutter">FlutterFlow Mobile App</span>
-              <h3>Native Android &amp; iOS App (OAuth 2.0 PKCE)</h3>
-              <p>Production FlutterFlow + custom Dart mobile storefront connected directly to Shopify Storefront and Customer Account APIs.</p>
+              <h3>Native Android &amp; iOS Storefront App</h3>
+              <p>Production FlutterFlow + custom Dart mobile storefront connected directly to Shopify Storefront and Customer Account APIs—letting customers sign in seamlessly with their existing Shopify login.</p>
               <ul class="sol-bullets">
                 <li>Approved &amp; live on the Google Play Store</li>
-                <li>Custom Dart variant selector for multi-option products</li>
-                <li>Real-time order history, wishlist &amp; push notifications</li>
+                <li>Unified Shopify customer login, real-time order history &amp; wishlist</li>
+                <li>Custom Dart variant selector for multi-option products &amp; push notifications</li>
               </ul>
             </div>
           </div>
@@ -1309,12 +1408,12 @@
       <div class="media-grid">
         <div class="media-card">
           <div class="media-thumb" data-video-src="../Services.mp4" data-video-title="EchoMate Labs — Our Services">
-            <img src="Neon%20E-Commerce%20Dashboard%20Analytics.png" alt="E-Commerce Operations & Analytics Dashboard Walkthrough" loading="lazy" />
+            <img src="End-to-End%20Commerce%20Voice%20AI%20Ecosystem.png" alt="End-to-End Commerce & Voice AI Ecosystem Architecture Diagram" loading="lazy" />
             <div class="media-play-pill">&#9654; Play Our Services</div>
           </div>
           <div class="media-info">
             <h3>End-to-End Commerce &amp; FinOps Architecture</h3>
-            <p>Walk through how custom Shopify Liquid, multi-vendor dispatch, automated GST accounting, and WhatsApp webhooks eliminate recurring app bloat.</p>
+            <p>See how custom Shopify Liquid, FlutterFlow apps, our seller dashboard, Supabase, Zoho Books GST FinOps, WhatsApp webhooks, and Voice AI connect as one owned system.</p>
           </div>
         </div>
 
@@ -1355,7 +1454,7 @@
             </div>
             <div class="f-row">
               <strong>Multi-Vendor &amp; Multi-Warehouse Logic</strong>
-              Vendor-gated portals with automated HSN/SKU creation, volumetric shipping protection, and FShip integration.
+              Vendor-gated portals with automated HSN/SKU creation, volumetric shipping protection, and courier aggregator integration.
             </div>
           </div>
         </div>
@@ -1366,8 +1465,8 @@
           <p>Turn your Shopify or WooCommerce store into a high-retention Android &amp; iOS mobile app with native auth and custom Dart components.</p>
           <div class="feature-list">
             <div class="f-row">
-              <strong>Native Shopify Customer Account API (PKCE)</strong>
-              Seamless single-sign-on inside FlutterFlow without clunky WebView wrappers—proven in live Google Play production.
+              <strong>Unified Shopify Customer Account Login</strong>
+              Seamless single-sign-on inside FlutterFlow using customers' existing Shopify accounts—proven in live Google Play production.
             </div>
             <div class="f-row">
               <strong>Custom Dart Variant Selectors &amp; Cart Sync</strong>
@@ -1422,11 +1521,29 @@
           Whether you need a custom Shopify Online Store 2.0 build, a Play Store &amp; App Store FlutterFlow mobile app, or a full multi-vendor + Voice AI ecosystem, let's architect a system you own 100%.
         </p>
         <div class="hero-btns">
-          <a href="https://www.linkedin.com/in/sandeepsingh-tech/" target="_blank" rel="noopener" class="btn">
-            Connect on LinkedIn &rarr;
+          <a href="mailto:echomatelabs@gmail.com" class="btn">
+            Email EchoMate Labs &rarr;
           </a>
           <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo" class="btn btn-outline">
             Experience Project EchoMate Live
+          </a>
+        </div>
+
+        <div class="contact-grid">
+          <a href="mailto:echomatelabs@gmail.com" class="contact-card">
+            <span class="contact-label">Direct Email</span>
+            <span class="contact-title">echomatelabs@gmail.com</span>
+            <span class="contact-sub">Project &amp; Studio Inquiries &rarr;</span>
+          </a>
+          <a href="https://www.linkedin.com/company/echomate-labs/" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-label">Company Page</span>
+            <span class="contact-title">EchoMate Labs on LinkedIn</span>
+            <span class="contact-sub">Product Updates &amp; Releases &rarr;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/sandeepsingh-vision/" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-label">Founder &amp; Architect</span>
+            <span class="contact-title">Sandeep Singh</span>
+            <span class="contact-sub">linkedin.com/in/sandeepsingh-vision &rarr;</span>
           </a>
         </div>
       </div>
@@ -1436,7 +1553,25 @@
 
   <footer>
     <div class="container">
-      <p><strong>EchoMate Labs</strong> &bull; Full E-Commerce Solutions &bull; Architected by <a href="https://sandeepsingh-tech.github.io/" target="_blank" rel="noopener">Sandeep Singh</a></p>
+      <div class="footer-contact-grid">
+        <a href="mailto:echomatelabs@gmail.com" class="footer-contact-item">
+          <span class="fc-lbl">Direct Email</span>
+          <span class="fc-val">echomatelabs@gmail.com</span>
+          <span class="fc-cta">Project &amp; Studio Inquiries &rarr;</span>
+        </a>
+        <a href="https://www.linkedin.com/company/echomate-labs/" target="_blank" rel="noopener" class="footer-contact-item">
+          <span class="fc-lbl">Company Page</span>
+          <span class="fc-val">EchoMate Labs on LinkedIn</span>
+          <span class="fc-cta">Product Updates &amp; Releases &rarr;</span>
+        </a>
+        <a href="https://www.linkedin.com/in/sandeepsingh-vision/" target="_blank" rel="noopener" class="footer-contact-item">
+          <span class="fc-lbl">Founder &amp; Architect</span>
+          <span class="fc-val">Sandeep Singh</span>
+          <span class="fc-cta">linkedin.com/in/sandeepsingh-vision &rarr;</span>
+        </a>
+      </div>
+
+      <p><strong>EchoMate Labs</strong> &bull; Full E-Commerce Solutions &bull; Architected by <a href="https://www.linkedin.com/in/sandeepsingh-vision/" target="_blank" rel="noopener">Sandeep Singh</a></p>
       <p style="margin-top: 8px; font-size: 0.8rem; line-height: 1.8;">
         <a href="/">EchoMate Labs Home</a> &nbsp;|&nbsp;
         <a href="#catalog">Solutions Suite</a> &nbsp;|&nbsp;
