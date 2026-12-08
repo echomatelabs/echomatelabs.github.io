@@ -576,7 +576,8 @@
       cursor: zoom-in;
     }
 
-    .media-thumb img {
+    .media-thumb img,
+    .media-thumb video {
       width: 100%;
       height: 100%;
       object-fit: cover;
@@ -584,7 +585,8 @@
       transition: transform 0.4s ease;
     }
 
-    .media-card:hover .media-thumb img {
+    .media-card:hover .media-thumb img,
+    .media-card:hover .media-thumb video {
       transform: scale(1.03);
     }
 
@@ -603,6 +605,33 @@
       color: #fff;
       font-size: 0.78rem;
       font-weight: 700;
+    }
+
+    .media-sound-btn {
+      position: absolute;
+      bottom: 14px;
+      right: 14px;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      background: rgba(6, 5, 12, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(232, 121, 249, 0.55);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .media-sound-btn:hover,
+    .media-sound-btn.unmuted {
+      background: rgba(232, 121, 249, 0.24);
+      border-color: var(--neon-magenta);
     }
 
     .media-info {
@@ -843,6 +872,38 @@
       font-weight: 700;
     }
 
+    .modal-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .modal-sound-btn {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      height: 34px;
+      padding: 0 12px;
+      border-radius: 8px;
+      background: rgba(232, 121, 249, 0.16);
+      border: 1px solid rgba(232, 121, 249, 0.45);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .modal-sound-btn.visible {
+      display: inline-flex;
+    }
+
+    .modal-sound-btn.unmuted {
+      background: rgba(52, 211, 153, 0.22);
+      border-color: var(--emerald);
+    }
+
     .modal-close {
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.14);
@@ -1076,6 +1137,18 @@
       }
       .sol-footer {
         padding: 11px 16px;
+      }
+      .media-play-pill,
+      .media-sound-btn {
+        bottom: 10px;
+        padding: 6px 11px;
+        font-size: 0.72rem;
+      }
+      .media-play-pill {
+        left: 10px;
+      }
+      .media-sound-btn {
+        right: 10px;
       }
       /* Full-width edge-to-edge modal on mobile */
       .modal-backdrop {
@@ -1406,10 +1479,20 @@
       </div>
 
       <div class="media-grid">
+        <!-- Silent Loop + Expand -->
         <div class="media-card">
-          <div class="media-thumb" data-lightbox-src="End-to-End%20Commerce%20Voice%20AI%20Ecosystem.png" data-lightbox-title="End-to-End Commerce & Voice AI Ecosystem Architecture">
-            <img src="End-to-End%20Commerce%20Voice%20AI%20Ecosystem.png" alt="End-to-End Commerce & Voice AI Ecosystem Architecture Diagram" loading="lazy" />
-            <div class="media-play-pill">&#128269; Explore Architecture</div>
+          <div class="media-thumb" data-video-src="Architect.mp4" data-video-title="End-to-End Commerce & FinOps Architecture">
+            <video
+              class="deferred-video"
+              data-src="Architect.mp4"
+              poster="End-to-End%20Commerce%20Voice%20AI%20Ecosystem.png"
+              muted
+              loop
+              playsinline
+              preload="none"
+              aria-label="End-to-End Commerce and FinOps Architecture Video"
+            ></video>
+            <div class="media-play-pill">&#128269; Expand Architecture</div>
           </div>
           <div class="media-info">
             <h3>End-to-End Commerce &amp; FinOps Architecture</h3>
@@ -1417,10 +1500,24 @@
           </div>
         </div>
 
+        <!-- Muted Start + Voice Toggle + Expand with Voice -->
         <div class="media-card">
-          <div class="media-thumb" data-lightbox-src="Neon%20AI%20Shopping%20Assistant%20Dashboard.png" data-lightbox-title="Project EchoMate — Conversational Shopping & Seller Assistant">
-            <img src="Neon%20AI%20Shopping%20Assistant%20Dashboard.png" alt="Project EchoMate AI Shopping Assistant Interface" loading="lazy" />
-            <div class="media-play-pill" style="border-color: rgba(232, 121, 249, 0.55);">&#128269; Inspect AI Interface</div>
+          <div class="media-thumb" data-video-src="Voice%20commerce%20ai.mp4" data-video-title="Project EchoMate — Conversational Voice Commerce" data-video-audio="true">
+            <video
+              id="voiceCommerceVideo"
+              class="deferred-video"
+              data-src="Voice%20commerce%20ai.mp4"
+              poster="Neon%20AI%20Shopping%20Assistant%20Dashboard.png"
+              muted
+              loop
+              playsinline
+              preload="none"
+              aria-label="Conversational Voice Commerce Layer Video"
+            ></video>
+            <div class="media-play-pill" style="border-color: rgba(232, 121, 249, 0.55);">&#128269; Expand AI Video</div>
+            <button type="button" class="media-sound-btn" data-sound-toggle="voiceCommerceVideo" aria-label="Enable voice">
+              &#128263; Enable Voice
+            </button>
           </div>
           <div class="media-info">
             <h3>Conversational Voice Commerce Layer</h3>
@@ -1569,7 +1666,10 @@
     <div class="modal-box">
       <div class="modal-top">
         <span id="modalTitle">Preview</span>
-        <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+        <div class="modal-actions">
+          <button type="button" class="modal-sound-btn" id="modalSoundBtn" aria-label="Toggle video voice">&#128263; Enable Voice</button>
+          <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+        </div>
       </div>
       <div class="modal-content" id="modalContent"></div>
     </div>
@@ -1597,13 +1697,65 @@
         });
       });
 
-      // Lightbox & Silent Chromeless Looping Video Modal Logic
+      // Helper to load a deferred video on demand or after delay
+      function hydrateVideo(video) {
+        if (!video || video.dataset.loaded === "true") return;
+        video.src = video.dataset.src;
+        video.dataset.loaded = "true";
+        video.load();
+        video.play().catch(() => {});
+      }
+
+      // Inline Sound Toggle for Voice Commerce Card
+      document.querySelectorAll("[data-sound-toggle]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const video = document.getElementById(btn.dataset.soundToggle);
+          if (!video) return;
+
+          hydrateVideo(video);
+          video.muted = !video.muted;
+          if (!video.muted) {
+            video.play().catch(() => {});
+            btn.innerHTML = "&#128266; Mute";
+            btn.classList.add("unmuted");
+            btn.setAttribute("aria-label", "Mute voice");
+          } else {
+            btn.innerHTML = "&#128263; Enable Voice";
+            btn.classList.remove("unmuted");
+            btn.setAttribute("aria-label", "Enable voice");
+          }
+        });
+      });
+
+      // Lightbox & Video Theater Modal Logic
       const modal = document.getElementById("mediaModal");
       const modalTitle = document.getElementById("modalTitle");
       const modalContent = document.getElementById("modalContent");
       const modalClose = document.getElementById("modalClose");
+      const modalSoundBtn = document.getElementById("modalSoundBtn");
+
+      function resetModalSoundBtn() {
+        modalSoundBtn.classList.remove("visible", "unmuted");
+        modalSoundBtn.innerHTML = "&#128263; Enable Voice";
+        modalSoundBtn.setAttribute("aria-label", "Enable voice");
+      }
+
+      function pauseBackgroundVideos() {
+        document.querySelectorAll("main video").forEach((v) => v.pause());
+      }
+
+      function resumeBackgroundVideos() {
+        document.querySelectorAll("main video").forEach((v) => {
+          if (v.src || v.dataset.loaded === "true") {
+            v.play().catch(() => {});
+          }
+        });
+      }
 
       function openImageModal(src, title) {
+        resetModalSoundBtn();
+        pauseBackgroundVideos();
         modalTitle.textContent = title || "Solution Interface Preview";
         modalContent.innerHTML = `<img src="${src}" alt="${title || 'Preview'}" />`;
         modal.classList.add("open");
@@ -1611,19 +1763,42 @@
         document.body.style.overflow = "hidden";
       }
 
-      function openVideoModal(src, title) {
+      function openVideoModal(src, title, allowAudio = false) {
+        resetModalSoundBtn();
+        pauseBackgroundVideos();
         modalTitle.textContent = title || "Our Services";
-        modalContent.innerHTML = `<video src="${src}" autoplay muted loop playsinline></video>`;
+        modalContent.innerHTML = `<video id="modalVideoPlayer" src="${src}" autoplay muted loop playsinline></video>`;
+        if (allowAudio) {
+          modalSoundBtn.classList.add("visible");
+        }
         modal.classList.add("open");
         modal.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
       }
 
+      modalSoundBtn.addEventListener("click", () => {
+        const video = document.getElementById("modalVideoPlayer");
+        if (!video) return;
+        video.muted = !video.muted;
+        if (!video.muted) {
+          video.play().catch(() => {});
+          modalSoundBtn.innerHTML = "&#128266; Mute Voice";
+          modalSoundBtn.classList.add("unmuted");
+          modalSoundBtn.setAttribute("aria-label", "Mute voice");
+        } else {
+          modalSoundBtn.innerHTML = "&#128263; Enable Voice";
+          modalSoundBtn.classList.remove("unmuted");
+          modalSoundBtn.setAttribute("aria-label", "Enable voice");
+        }
+      });
+
       function closeModal() {
         modal.classList.remove("open");
         modal.setAttribute("aria-hidden", "true");
         modalContent.innerHTML = "";
+        resetModalSoundBtn();
         document.body.style.overflow = "";
+        resumeBackgroundVideos();
       }
 
       document.querySelectorAll("[data-lightbox-src]").forEach((el) => {
@@ -1634,7 +1809,8 @@
 
       document.querySelectorAll("[data-video-src]").forEach((el) => {
         el.addEventListener("click", () => {
-          openVideoModal(el.dataset.videoSrc, el.dataset.videoTitle);
+          const allowAudio = el.dataset.videoAudio === "true";
+          openVideoModal(el.dataset.videoSrc, el.dataset.videoTitle, allowAudio);
         });
       });
 
@@ -1644,6 +1820,13 @@
       });
       document.addEventListener("keydown", (e) => {
         if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+      });
+
+      // Delayed Video Loading after full page load for smooth initial render
+      window.addEventListener("load", () => {
+        setTimeout(() => {
+          document.querySelectorAll(".deferred-video").forEach(hydrateVideo);
+        }, 1200);
       });
     });
   </script>
