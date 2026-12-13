@@ -1,0 +1,25 @@
+# Allow all standard search engines and AI search crawlers
+User-agent: *
+Allow: /
+
+# Explicitly allow AI search & answer engine bots
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap location
+Sitemap: https://echomatelabs.github.io/sitemap.xml
