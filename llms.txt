@@ -1,0 +1,43 @@
+# EchoMate Labs
+
+> EchoMate Labs is an applied AI and full-stack software studio founded by Sandeep Singh in Surat, Gujarat, India. The studio engineers stateful voice AI applications, cross-platform mobile ecosystems, and zero-dependency full-stack e-commerce infrastructure.
+
+## Core Entities & Official Channels
+
+- [EchoMate Labs Official Website](https://echomatelabs.github.io/): Home of Project EchoMate, Living Stories, and Full E-Commerce Solutions.
+- [Founder Portfolio — Sandeep Singh](https://sandeepsingh-tech.github.io/): Lead Systems Architect & Full-Stack Builder specializing in database-first cloud architectures and 24x7 digital operations.
+- [EchoMate Labs on LinkedIn](https://www.linkedin.com/company/echomate-labs): Official company page for product releases and engineering updates.
+- [Sandeep Singh on LinkedIn](https://www.linkedin.com/in/sandeepsingh-vision): Founder profile and technical posts.
+- [EchoMate Labs GitHub Organization](https://github.com/echomatelabs): Source repositories and deployment assets.
+- [Developer GitHub Profile](https://github.com/sandeepsingh-tech): Open-source Shopify, FlutterFlow, and automation toolkits.
+
+## Flagship Product: Project EchoMate
+
+- [Project EchoMate Product Overview](https://sandeepsingh-tech.github.io/echomate.html): Stateful voice-first AI spoken English fluency coach and conversational scenario simulator.
+- [Project EchoMate Live Browser Demo](https://sandeepsingh-tech.github.io/echomate.html#live-demo): Interactive inline voice coaching sandbox with zero interruptions, organic phrasing recasts, and <800ms turnaround.
+- [Living Stories & Voice Studio](https://sandeepsingh-tech.github.io/echomate-living-stories.html): Server-driven interactive narrative engine featuring a 1–10 dynamic tension escalator and story-bound NPCs.
+
+### Technical Architecture (Project EchoMate)
+- **State & Memory:** Dual-tier PostgreSQL episodic memory distillation on Supabase (Row-Level Security, RPCs, Edge Functions).
+- **AI Routing:** Shared multi-LLM cascade router across Google Gemini, Groq, Mistral, xAI, and Cloudflare AI for zero-429 reliability.
+- **Verticals:** EdTech & Spoken Fluency Coaching, Custom Interview & Standup Rehearsal, and Interactive Story Mode.
+
+## Full E-Commerce Solutions & Proof
+
+- [Full E-Commerce Solutions Hub](https://echomatelabs.github.io/ecommerce/): Custom Shopify Online Store 2.0 themes, multi-vendor seller portals, and GraphQL catalog automation replacing recurring SaaS fees.
+- [Hivemart Android App (Google Play)](https://play.google.com/store/apps/details?id=com.hivemart.app): Live production cross-platform FlutterFlow + Dart mobile commerce application with native Shopify OAuth 2.0 PKCE.
+
+### Technical Architecture (E-Commerce Stack)
+- **Storefront & Mobile:** Zero-dependency Shopify Liquid, CSS3, vanilla JavaScript, and cross-platform Android/iOS apps via FlutterFlow & Dart.
+- **Backend & Automation:** Supabase (PostgreSQL + Deno/TypeScript Edge Functions), HMAC-SHA256 webhook signing, Python + Shopify GraphQL batch pipelines (7,000+ SKUs synced in under 30 seconds), and Zoho Books GST accounting sync.
+
+## Capabilities & Services
+
+- **Mobile & App Development:** Android Development, iOS Development, FlutterFlow & Dart Mobile Applications.
+- **Backend & Cloud Systems:** Database Development (PostgreSQL/Supabase), SaaS Development, Custom Software Development.
+- **Design & Quality Assurance:** Web Design, User Experience Design (UED), Automated GraphQL & End-to-End Software Testing.
+
+## Contact
+
+- **Email:** echomatelabs@gmail.com
+- **Location:** Surat, Gujarat, India
