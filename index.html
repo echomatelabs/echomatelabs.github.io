@@ -437,7 +437,7 @@
       border-radius: 24px;
       padding: 34px;
       display: grid;
-      grid-template-columns: 1.15fr 1fr;
+      grid-template-columns: 1fr 1.2fr;
       gap: 28px;
       align-items: center;
       box-shadow: 0 22px 54px rgba(0, 0, 0, 0.55);
@@ -499,6 +499,8 @@
       border: 1px solid rgba(56, 189, 248, 0.34);
       border-radius: 18px;
       padding: 14px;
+      display: flex;
+      flex-direction: column;
       box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45), 0 0 24px rgba(56, 189, 248, 0.12);
     }
 
@@ -544,6 +546,7 @@
       overflow: hidden;
       border: 1px solid rgba(255, 255, 255, 0.1);
       background: #05070d;
+      width: 100%;
     }
 
     .video-stage video {
@@ -592,33 +595,6 @@
     .video-sound-btn:hover {
       background: rgba(56, 189, 248, 0.25);
       border-color: var(--neon-cyan);
-    }
-
-    .mini-stats {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-top: 12px;
-      text-align: center;
-    }
-
-    .mini-stat {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 12px;
-      padding: 10px 8px;
-    }
-
-    .mini-stat strong {
-      display: block;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.12rem;
-      color: var(--neon-cyan);
-    }
-
-    .mini-stat span {
-      font-size: 0.72rem;
-      color: var(--text-dim);
     }
 
     /* Solutions Grid */
@@ -956,7 +932,7 @@
         max-width: none;
         margin-left: -16px;
         margin-right: -16px;
-        padding: 10px 0 12px;
+        padding: 10px 0;
         border-radius: 0;
         border-left: none;
         border-right: none;
@@ -975,9 +951,6 @@
       .video-stage video {
         width: 100%;
         height: auto;
-      }
-      .mini-stats {
-        padding: 0 16px;
       }
 
       /* Independent Full-Width Services Video Section */
@@ -1170,17 +1143,6 @@
               >
                 ⛶ Expand
               </button>
-            </div>
-          </div>
-
-          <div class="mini-stats">
-            <div class="mini-stat">
-              <strong>&lt;800ms</strong>
-              <span>Voice Turnaround</span>
-            </div>
-            <div class="mini-stat">
-              <strong>5 LLMs</strong>
-              <span>Zero-429 Cascade</span>
             </div>
           </div>
         </div>
