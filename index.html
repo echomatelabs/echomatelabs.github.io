@@ -552,11 +552,18 @@
       display: block;
     }
 
-    .video-expand-btn {
+    .video-controls-bar {
       position: absolute;
       bottom: 10px;
       right: 10px;
       z-index: 4;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .video-expand-btn,
+    .video-sound-btn {
       display: inline-flex;
       align-items: center;
       gap: 5px;
@@ -572,9 +579,17 @@
       font-weight: 700;
       cursor: pointer;
       transition: all 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
     }
 
-    .video-expand-btn:hover {
+    .video-sound-btn.is-unmuted {
+      background: rgba(52, 211, 153, 0.22);
+      border-color: rgba(52, 211, 153, 0.65);
+      color: #A7F3D0;
+    }
+
+    .video-expand-btn:hover,
+    .video-sound-btn:hover {
       background: rgba(56, 189, 248, 0.25);
       border-color: var(--neon-cyan);
     }
@@ -998,9 +1013,12 @@
         padding: 24px 16px;
         border-radius: 22px;
       }
-      .video-expand-btn {
+      .video-controls-bar {
         bottom: 8px;
         right: 12px;
+      }
+      .video-expand-btn,
+      .video-sound-btn {
         font-size: 0.68rem;
         padding: 5px 9px;
       }
@@ -1128,19 +1146,31 @@
               loop
               muted
               playsinline
+              webkit-playsinline
               preload="metadata"
               poster="https://sandeepsingh-tech.github.io/whatsapp-preview.jpg"
             >
               <source src="https://sandeepsingh-tech.github.io/Demo.mp4" type="video/mp4" />
             </video>
-            <button
-              type="button"
-              class="video-expand-btn"
-              aria-label="Expand Video Fullscreen"
-              onclick="const v=document.getElementById('flagshipDemoVideo'); if(v.webkitEnterFullscreen){v.webkitEnterFullscreen();}else if(v.requestFullscreen){v.requestFullscreen();}"
-            >
-              ⛶ Expand
-            </button>
+            <div class="video-controls-bar">
+              <button
+                type="button"
+                id="flagshipSoundBtn"
+                class="video-sound-btn"
+                aria-label="Enable video sound"
+                aria-pressed="false"
+              >
+                🔇 Sound On
+              </button>
+              <button
+                type="button"
+                id="flagshipExpandBtn"
+                class="video-expand-btn"
+                aria-label="Expand Video Fullscreen"
+              >
+                ⛶ Expand
+              </button>
+            </div>
           </div>
 
           <div class="mini-stats">
@@ -1239,14 +1269,16 @@
           >
             <source src="Services.mp4" type="video/mp4" />
           </video>
-          <button
-            type="button"
-            class="video-expand-btn"
-            aria-label="Expand Services Video Fullscreen"
-            onclick="const v=document.getElementById('servicesLoopVideo'); if(v.webkitEnterFullscreen){v.webkitEnterFullscreen();}else if(v.requestFullscreen){v.requestFullscreen();}"
-          >
-            ⛶ Expand
-          </button>
+          <div class="video-controls-bar">
+            <button
+              type="button"
+              class="video-expand-btn"
+              aria-label="Expand Services Video Fullscreen"
+              onclick="const v=document.getElementById('servicesLoopVideo'); if(v.webkitEnterFullscreen){v.webkitEnterFullscreen();}else if(v.requestFullscreen){v.requestFullscreen();}"
+            >
+              ⛶ Expand
+            </button>
+          </div>
         </div>
       </div>
 
@@ -1343,6 +1375,57 @@
       servicesVideo.playbackRate = 0.72;
       servicesVideo.addEventListener('loadedmetadata', () => {
         servicesVideo.playbackRate = 0.72;
+      });
+    }
+
+    const demoVideo = document.getElementById('flagshipDemoVideo');
+    const soundBtn = document.getElementById('flagshipSoundBtn');
+    const expandBtn = document.getElementById('flagshipExpandBtn');
+
+    function syncSoundBtn() {
+      if (!demoVideo || !soundBtn) return;
+      const isMuted = demoVideo.muted || demoVideo.volume === 0;
+      soundBtn.classList.toggle('is-unmuted', !isMuted);
+      soundBtn.setAttribute('aria-pressed', String(!isMuted));
+      soundBtn.setAttribute('aria-label', isMuted ? 'Enable video sound' : 'Mute video sound');
+      soundBtn.textContent = isMuted ? '🔇 Sound On' : '🔊 Sound Off';
+    }
+
+    if (demoVideo && soundBtn) {
+      soundBtn.addEventListener('click', () => {
+        demoVideo.muted = !demoVideo.muted;
+        if (!demoVideo.muted) {
+          demoVideo.volume = 1;
+          demoVideo.play().catch(() => {});
+        }
+        syncSoundBtn();
+      });
+
+      demoVideo.addEventListener('volumechange', syncSoundBtn);
+      syncSoundBtn();
+    }
+
+    if (demoVideo && expandBtn) {
+      expandBtn.addEventListener('click', () => {
+        demoVideo.controls = true;
+        if (demoVideo.webkitEnterFullscreen) {
+          demoVideo.webkitEnterFullscreen();
+        } else if (demoVideo.requestFullscreen) {
+          demoVideo.requestFullscreen();
+        }
+      });
+
+      const onFullscreenChange = () => {
+        const isFs =
+          document.fullscreenElement === demoVideo ||
+          document.webkitFullscreenElement === demoVideo;
+        demoVideo.controls = isFs;
+      };
+
+      document.addEventListener('fullscreenchange', onFullscreenChange);
+      document.addEventListener('webkitfullscreenchange', onFullscreenChange);
+      demoVideo.addEventListener('webkitendfullscreen', () => {
+        demoVideo.controls = false;
       });
     }
   </script>
