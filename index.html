@@ -430,18 +430,23 @@
       font-size: 0.96rem;
     }
 
-    /* Flagship Card (Desktop Side-by-Side) */
+    /* Flagship Card (Stacked for Full-Width Video Clarity) */
     .flagship-card {
       background: linear-gradient(135deg, rgba(28, 20, 58, 0.85) 0%, rgba(12, 10, 26, 0.94) 100%);
       border: 1px solid rgba(232, 121, 249, 0.42);
       border-radius: 24px;
       padding: 34px;
-      display: grid;
-      grid-template-columns: 1fr 1.2fr;
+      display: flex;
+      flex-direction: column;
       gap: 28px;
       align-items: center;
       box-shadow: 0 22px 54px rgba(0, 0, 0, 0.55);
       backdrop-filter: blur(22px);
+    }
+
+    .flagship-copy {
+      max-width: 780px;
+      text-align: center;
     }
 
     .flagship-label {
@@ -476,6 +481,7 @@
     .feature-pills {
       display: flex;
       flex-wrap: wrap;
+      justify-content: center;
       gap: 8px;
       margin-bottom: 22px;
     }
@@ -495,6 +501,7 @@
 
     /* Looping Video Frame inside Flagship Card */
     .flagship-visual {
+      width: 100%;
       background: rgba(6, 5, 12, 0.85);
       border: 1px solid rgba(56, 189, 248, 0.34);
       border-radius: 18px;
@@ -842,9 +849,6 @@
       .contact-grid {
         grid-template-columns: 1fr;
       }
-      .flagship-card {
-        grid-template-columns: 1fr;
-      }
     }
 
     @media (max-width: 640px) {
@@ -1088,7 +1092,7 @@
             <span class="f-pill">📊 1–10 Tension Engine</span>
           </div>
 
-          <div class="cta-group" style="justify-content: flex-start;">
+          <div class="cta-group">
             <a href="https://sandeepsingh-tech.github.io/echomate.html#live-demo" class="btn btn-primary">
               Start Live Demo &rarr;
             </a>
