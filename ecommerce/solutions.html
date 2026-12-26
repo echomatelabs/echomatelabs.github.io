@@ -43,6 +43,8 @@
     html {
       scroll-behavior: smooth;
       scroll-padding-top: 76px;
+      max-width: 100%;
+      overflow-x: clip;
     }
 
     body {
@@ -58,8 +60,16 @@
       color: var(--text);
       font-family: 'Plus Jakarta Sans', sans-serif;
       line-height: 1.6;
-      overflow-x: hidden;
+      max-width: 100%;
+      overflow-x: clip;
       -webkit-tap-highlight-color: transparent;
+    }
+
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85em;
+      overflow-wrap: anywhere;
+      word-break: break-word;
     }
 
     .container {
@@ -74,6 +84,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
+      width: 100%;
       background: rgba(10, 8, 22, 0.92);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
@@ -106,6 +117,7 @@
       width: 32px;
       height: 32px;
       border-radius: 8px;
+      flex-shrink: 0;
     }
 
     .nav-actions {
@@ -140,6 +152,10 @@
       color: #fff;
     }
 
+    .show-mobile {
+      display: none;
+    }
+
     /* Hero */
     .hero {
       padding: 52px 0 32px;
@@ -158,13 +174,14 @@
       font-size: 0.78rem;
       font-weight: 700;
       margin-bottom: 16px;
+      max-width: 100%;
     }
 
     h1 {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(2rem, 4.6vw, 3.35rem);
+      font-size: clamp(1.85rem, 4.6vw, 3.35rem);
       font-weight: 800;
-      line-height: 1.12;
+      line-height: 1.14;
       margin-bottom: 16px;
       text-wrap: balance;
     }
@@ -177,9 +194,16 @@
 
     .hero p {
       color: var(--text-muted);
-      font-size: 1.02rem;
+      font-size: 1rem;
       max-width: 740px;
       margin: 0 auto 24px;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
     }
 
     .quick-nav {
@@ -273,9 +297,9 @@
 
     h2 {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(1.55rem, 3.2vw, 2.2rem);
+      font-size: clamp(1.45rem, 3.2vw, 2.2rem);
       margin-bottom: 8px;
-      line-height: 1.2;
+      line-height: 1.22;
     }
 
     .sec-sub {
@@ -291,17 +315,18 @@
       border-radius: 22px;
       padding: 28px 24px;
       backdrop-filter: blur(20px);
+      min-width: 0;
     }
 
     .grid-2 {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 18px;
     }
 
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
     }
 
@@ -313,6 +338,7 @@
       display: flex;
       flex-direction: column;
       gap: 8px;
+      min-width: 0;
       transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
@@ -361,9 +387,7 @@
     }
 
     .savings-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+      display: inline-block;
       margin-top: 12px;
       padding: 6px 12px;
       border-radius: 8px;
@@ -373,12 +397,14 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.74rem;
       font-weight: 600;
+      max-width: 100%;
     }
 
     /* Data Table (OS 2.0 UI Pack) */
     .table-wrap {
       width: 100%;
       overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
       border-radius: 16px;
       border: 1px solid rgba(255, 255, 255, 0.1);
       background: rgba(10, 8, 22, 0.65);
@@ -426,6 +452,7 @@
       font-size: 0.78rem;
       color: var(--neon-cyan);
       font-weight: 600;
+      overflow-wrap: anywhere;
     }
 
     .badge-tier {
@@ -453,7 +480,7 @@
     /* Engagement & Direct Quote Section */
     .engagement-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 18px;
       margin-bottom: 24px;
     }
@@ -467,6 +494,7 @@
       flex-direction: column;
       justify-content: space-between;
       position: relative;
+      min-width: 0;
     }
 
     .engage-card.featured {
@@ -526,7 +554,7 @@
 
     .contact-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 14px;
       margin-top: 24px;
       text-align: left;
@@ -541,6 +569,7 @@
       background: rgba(10, 8, 22, 0.72);
       border: 1px solid rgba(255, 255, 255, 0.14);
       text-decoration: none;
+      min-width: 0;
       transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
 
@@ -570,6 +599,7 @@
       color: var(--neon-cyan);
       font-weight: 600;
       margin-top: 2px;
+      word-break: break-word;
     }
 
     footer {
@@ -599,12 +629,49 @@
     @media (max-width: 640px) {
       body { background-attachment: scroll; }
       .hide-mobile { display: none; }
+      .show-mobile { display: inline; }
       .container { padding: 0 14px; }
-      .panel { padding: 20px 16px; }
-      .nav-link { font-size: 0.72rem; padding: 6px 8px; }
-      .brand { font-size: 0.95rem; }
-      .brand img { width: 26px; height: 26px; }
-      section { padding: 28px 0; }
+      .nav-wrap {
+        min-height: 54px;
+        padding: 8px 0;
+        gap: 6px;
+      }
+      .brand {
+        font-size: 0.9rem;
+        gap: 6px;
+      }
+      .brand img {
+        width: 24px;
+        height: 24px;
+      }
+      .nav-actions {
+        gap: 6px;
+      }
+      .nav-link {
+        font-size: 0.72rem;
+        padding: 6px 9px;
+      }
+      .hero {
+        padding: 28px 0 22px;
+      }
+      .hero-btns {
+        flex-direction: column;
+        width: 100%;
+      }
+      .hero-btns .btn {
+        width: 100%;
+      }
+      .panel,
+      .cta-banner {
+        padding: 20px 15px;
+      }
+      .module-card,
+      .engage-card {
+        padding: 16px 14px;
+      }
+      section {
+        padding: 26px 0;
+      }
     }
   </style>
 </head>
@@ -617,10 +684,10 @@
         <span>EchoMate Labs</span>
       </a>
       <div class="nav-actions">
-        <a href="/ecommerce/" class="nav-link">&larr; E-Commerce Overview</a>
+        <a href="/ecommerce/" class="nav-link">&larr; <span class="hide-mobile">E-Commerce Overview</span><span class="show-mobile">Back</span></a>
         <a href="#merchantpilot" class="nav-link hide-mobile">MerchantPilot</a>
         <a href="#ui-pack" class="nav-link hide-mobile">OS 2.0 UI</a>
-        <a href="#consult" class="nav-link nav-cta">Contact Us</a>
+        <a href="#consult" class="nav-link nav-cta"><span class="hide-mobile">Contact Us</span><span class="show-mobile">Contact</span></a>
       </div>
     </div>
   </header>
@@ -636,7 +703,7 @@
       <p>
         Every product below is engineered on native Shopify APIs, clean Online Store 2.0 Liquid, and owned local/serverless infrastructure—eliminating recurring monthly app bills for a one-time setup tailored to your store.
       </p>
-      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;">
+      <div class="hero-btns">
         <a href="#consult" class="btn">Request a Custom Quote &rarr;</a>
         <a href="#merchantpilot" class="btn btn-outline">Explore Solutions &darr;</a>
       </div>
