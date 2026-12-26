@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zero-SaaS Shopify Solutions &amp; Pricing — MerchantPilot Local, Store Credit &amp; Liquid UI | EchoMate Labs</title>
+  <title>Zero-SaaS Shopify Solutions — MerchantPilot Local, Store Credit &amp; Liquid UI | EchoMate Labs</title>
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="https://sandeepsingh-tech.github.io/Echomate_Transparent_1024.png" />
 
   <!-- Primary Meta Tags -->
-  <meta name="title" content="Zero-SaaS Shopify Solutions &amp; Pricing | EchoMate Labs" />
-  <meta name="description" content="Complete breakdown and one-time pricing for EchoMate Labs' zero-SaaS Shopify solutions: MerchantPilot Local, Native Store Credit automation, 9-section OS 2.0 Liquid UI Pack, India GST &amp; Zoho Books API bridge, and Multi-Vendor Seller Portal." />
+  <meta name="title" content="Zero-SaaS Shopify Solutions | EchoMate Labs" />
+  <meta name="description" content="Complete breakdown of EchoMate Labs' zero-SaaS Shopify solutions: MerchantPilot Local, Native Store Credit automation, 9-section OS 2.0 Liquid UI Pack, India GST &amp; Zoho Books API bridge, and Multi-Vendor Seller Portal." />
   <meta name="author" content="Sandeep Singh — EchoMate Labs" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://echomatelabs.github.io/ecommerce/solutions.html" />
@@ -375,7 +375,7 @@
       font-weight: 600;
     }
 
-    /* Data Table (OS 2.0 UI Pack & Pricing) */
+    /* Data Table (OS 2.0 UI Pack) */
     .table-wrap {
       width: 100%;
       overflow-x: auto;
@@ -450,42 +450,15 @@
       border: 1px solid rgba(52, 211, 153, 0.35);
     }
 
-    /* Pricing Toggle & Cards */
-    .currency-toggle {
-      display: inline-flex;
-      padding: 4px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      margin-bottom: 26px;
-    }
-
-    .curr-btn {
-      padding: 8px 18px;
-      border-radius: 999px;
-      border: none;
-      background: transparent;
-      color: var(--text-muted);
-      font-family: inherit;
-      font-size: 0.82rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .curr-btn.active {
-      background: linear-gradient(135deg, #059669, #0284C7);
-      color: #fff;
-      box-shadow: 0 4px 14px rgba(52, 211, 153, 0.3);
-    }
-
-    .pricing-grid {
+    /* Engagement & Direct Quote Section */
+    .engagement-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 18px;
+      margin-bottom: 24px;
     }
 
-    .price-card {
+    .engage-card {
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 20px;
@@ -496,13 +469,13 @@
       position: relative;
     }
 
-    .price-card.featured {
+    .engage-card.featured {
       border-color: rgba(52, 211, 153, 0.55);
       background: linear-gradient(155deg, rgba(16, 42, 42, 0.72) 0%, rgba(19, 15, 38, 0.92) 100%);
       box-shadow: 0 18px 46px rgba(52, 211, 153, 0.14);
     }
 
-    .price-badge {
+    .engage-badge {
       position: absolute;
       top: -11px;
       right: 18px;
@@ -515,38 +488,24 @@
       font-weight: 700;
     }
 
-    .price-title {
+    .engage-title {
       font-family: 'Space Grotesk', sans-serif;
       font-size: 1.18rem;
       margin-bottom: 6px;
     }
 
-    .price-desc {
-      font-size: 0.83rem;
+    .engage-desc {
+      font-size: 0.84rem;
       color: var(--text-dim);
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
-    .price-val {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.85rem;
-      font-weight: 800;
-      color: var(--emerald);
-      line-height: 1.15;
-    }
-
-    .price-note {
+    .engage-tag {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.7rem;
-      color: var(--text-dim);
-      margin-bottom: 16px;
-    }
-
-    .price-card .btn {
-      width: 100%;
-      margin-top: 20px;
-      padding: 11px 16px;
-      font-size: 0.85rem;
+      font-size: 0.74rem;
+      color: var(--emerald);
+      font-weight: 700;
+      margin-bottom: 12px;
     }
 
     /* CTA Banner & Contact */
@@ -560,7 +519,7 @@
 
     .cta-banner p {
       color: var(--text-muted);
-      max-width: 640px;
+      max-width: 680px;
       margin: 0 auto 22px;
       font-size: 0.94rem;
     }
@@ -577,17 +536,18 @@
       display: flex;
       flex-direction: column;
       gap: 5px;
-      padding: 16px 18px;
+      padding: 18px;
       border-radius: 14px;
-      background: rgba(10, 8, 22, 0.68);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(10, 8, 22, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       text-decoration: none;
-      transition: transform 0.2s ease, border-color 0.2s ease;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
 
     .contact-card:hover {
       transform: translateY(-2px);
       border-color: var(--emerald);
+      background: rgba(16, 13, 34, 0.9);
     }
 
     .contact-label {
@@ -599,7 +559,7 @@
 
     .contact-title {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.98rem;
+      font-size: 1rem;
       font-weight: 700;
       color: #fff;
       word-break: break-word;
@@ -609,6 +569,7 @@
       font-size: 0.78rem;
       color: var(--neon-cyan);
       font-weight: 600;
+      margin-top: 2px;
     }
 
     footer {
@@ -628,10 +589,8 @@
 
     @media (max-width: 900px) {
       .grid-3,
-      .pricing-grid,
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
+      .engagement-grid,
+      .contact-grid,
       .grid-2 {
         grid-template-columns: 1fr;
       }
@@ -661,7 +620,7 @@
         <a href="/ecommerce/" class="nav-link">&larr; E-Commerce Overview</a>
         <a href="#merchantpilot" class="nav-link hide-mobile">MerchantPilot</a>
         <a href="#ui-pack" class="nav-link hide-mobile">OS 2.0 UI</a>
-        <a href="#pricing" class="nav-link nav-cta">Pricing</a>
+        <a href="#consult" class="nav-link nav-cta">Contact Us</a>
       </div>
     </div>
   </header>
@@ -670,16 +629,16 @@
 
     <!-- Hero -->
     <section class="hero">
-      <div class="pill">⚡ Complete Zero-SaaS Shopify Portfolio &amp; One-Time Pricing</div>
+      <div class="pill">⚡ Complete Zero-SaaS Shopify Portfolio</div>
       <h1>
         Stop Renting Apps. <span class="gradient-eco">Own Your Shopify Stack.</span>
       </h1>
       <p>
-        Every product below is engineered on native Shopify APIs, clean Online Store 2.0 Liquid, and owned local/serverless infrastructure—eliminating ₹15,000–₹50,000+ in monthly recurring app bills.
+        Every product below is engineered on native Shopify APIs, clean Online Store 2.0 Liquid, and owned local/serverless infrastructure—eliminating recurring monthly app bills for a one-time setup tailored to your store.
       </p>
       <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;">
-        <a href="#pricing" class="btn">View One-Time Pricing &darr;</a>
-        <a href="#consult" class="btn btn-outline">Request Free App-Stack Audit</a>
+        <a href="#consult" class="btn">Request a Custom Quote &rarr;</a>
+        <a href="#merchantpilot" class="btn btn-outline">Explore Solutions &darr;</a>
       </div>
 
       <div class="quick-nav">
@@ -689,7 +648,7 @@
         <a href="#gst-zoho">04. India GST &amp; Zoho Bridge</a>
         <a href="#micro-setups">05. Micro-Setups</a>
         <a href="#marketplace">06. Multi-Vendor Portal</a>
-        <a href="#pricing">07. Pricing Tiers</a>
+        <a href="#consult">07. Get a Quote</a>
       </div>
     </section>
 
@@ -943,95 +902,80 @@
       </div>
     </section>
 
-    <!-- Pricing Tiers -->
-    <section id="pricing">
+    <!-- Custom Engagement & Direct Contact -->
+    <section id="consult">
       <div class="sec-head center">
-        <span class="sec-tag tag-emerald">One-Time Investment &bull; Zero Monthly Fees</span>
-        <h2>Transparent Commercial Pricing</h2>
-        <p class="sec-sub" style="margin: 0 auto 20px;">Switch currency below to view one-time setup pricing for India and Global deployments.</p>
-
-        <div class="currency-toggle" role="group" aria-label="Currency toggle">
-          <button type="button" class="curr-btn active" data-currency="inr">🇮🇳 India (INR ₹)</button>
-          <button type="button" class="curr-btn" data-currency="usd">🌎 Global (USD $)</button>
-        </div>
+        <span class="sec-tag tag-emerald">One-Time Setup &bull; Tailored to Your Store</span>
+        <h2>Custom Engagement &amp; Direct Inquiry</h2>
+        <p class="sec-sub" style="margin: 0 auto;">
+          Every store has a different catalog size, app stack, and workflow. Reach out directly for a tailored one-time quote—zero recurring SaaS fees, 100% code ownership.
+        </p>
       </div>
 
-      <div class="pricing-grid">
-        <!-- Tier 1 -->
-        <div class="price-card">
+      <div class="engagement-grid">
+        <div class="engage-card">
           <div>
-            <div class="price-title">MerchantPilot Standard / Core Ops</div>
-            <div class="price-desc">For high-SKU stores automating inventory, pricing, bulk edits &amp; VIP WhatsApp.</div>
-            <div class="price-val" data-inr="₹15,000 – ₹22,000" data-usd="$450 – $750">₹15,000 – ₹22,000</div>
-            <div class="price-note" data-inr="Standard starter from ₹8,000 – ₹12,000 • One-time" data-usd="Standard starter from $250 – $400 • One-time">Standard starter from ₹8,000 – ₹12,000 &bull; One-time</div>
+            <div class="engage-tag">DESKTOP OPS SUITE</div>
+            <div class="engage-title">MerchantPilot Local</div>
+            <div class="engage-desc">Core Ops (Tabs 1–4) or AI Pro Growth (with Gemini Enricher &amp; Merchandiser) packaged for your store.</div>
             <ul class="bullet-list">
-              <li>Windows localhost dashboard (Tabs 1–4)</li>
               <li>Pre-Import SKU/Tag Guard &amp; Volumetric Pricing</li>
               <li>100-SKU Batched Sync &amp; 7,000+ SKU Bulk Editor</li>
               <li>4-Tab VIP WhatsApp Outreach + Opt-Out Page</li>
+              <li>Standalone Windows <code>.exe</code> + domain license</li>
             </ul>
           </div>
-          <a href="#consult" class="btn btn-outline">Request Core Ops Setup</a>
         </div>
 
-        <!-- Tier 2 (Featured) -->
-        <div class="price-card featured">
-          <span class="price-badge">MOST POPULAR</span>
+        <div class="engage-card featured">
+          <span class="engage-badge">MODULAR QUICK WINS</span>
           <div>
-            <div class="price-title">MerchantPilot AI Pro Growth</div>
-            <div class="price-desc">Full desktop ops suite + Gemini AI Catalog Enricher &amp; Smart Collection Ranker.</div>
-            <div class="price-val" data-inr="₹25,000 – ₹35,000" data-usd="$750 – $1,200">₹25,000 – ₹35,000</div>
-            <div class="price-note" data-inr="Agency / Multi-store licenses up to ₹40,000 • One-time" data-usd="Agency / Multi-store licenses up to $1,200 • One-time">Agency / Multi-store licenses up to ₹40,000 &bull; One-time</div>
+            <div class="engage-tag">READY TO DEPLOY</div>
+            <div class="engage-title">Liquid UI, Store Credit &amp; GST</div>
+            <div class="engage-desc">Pick individual modules or bundle them to replace your monthly Shopify app stack immediately.</div>
             <ul class="bullet-list">
-              <li>Everything in Core Ops (Tabs 1–4)</li>
-              <li>Tab 5: Gemini AI Enricher &amp; Merchandiser (BYO Key)</li>
-              <li>Compiled standalone Windows <code>.exe</code> binary</li>
-              <li>HMAC store-domain license &amp; onboarding call</li>
+              <li>9-Section OS 2.0 UI Pack &amp; Micro-Setups</li>
+              <li>Native Shopify Store Credit &amp; Wallet Automation</li>
+              <li>India GST Templates &amp; Zoho Books API Bridge</li>
+              <li>Zero storefront bloat &amp; fast deployment</li>
             </ul>
           </div>
-          <a href="#consult" class="btn">Get AI Pro Growth &rarr;</a>
         </div>
 
-        <!-- Tier 3 -->
-        <div class="price-card">
+        <div class="engage-card">
           <div>
-            <div class="price-title">Modular Add-Ons &amp; Enterprise</div>
-            <div class="price-desc">Fixed-price modules or custom multi-vendor marketplace deployments.</div>
-            <div class="price-val" data-inr="Fixed / Custom" data-usd="Fixed / Custom">Fixed / Custom</div>
-            <div class="price-note">Zero recurring SaaS fees &bull; 100% code ownership</div>
+            <div class="engage-tag">ENTERPRISE / FULL STACK</div>
+            <div class="engage-title">Multi-Vendor &amp; Mobile Apps</div>
+            <div class="engage-desc">End-to-end marketplace architecture for brands scaling multi-seller operations and mobile commerce.</div>
             <ul class="bullet-list">
-              <li><strong>OS 2.0 UI Pack &amp; Micro-Setups:</strong> Fixed per-module</li>
-              <li><strong>Native Store Credit Automation:</strong> Fixed one-time setup</li>
-              <li><strong>India GST &amp; Zoho Books Bridge:</strong> Fixed one-time setup</li>
-              <li><strong>Multi-Vendor Seller Portal:</strong> Custom enterprise quote</li>
+              <li>Multi-Vendor Seller Portal &amp; 4-Step KYC Vault</li>
+              <li>1-Tap WhatsApp Confirmations &amp; Courier AWB</li>
+              <li>Native FlutterFlow Android &amp; iOS Storefront Apps</li>
+              <li>Dedicated architecture &amp; handoff support</li>
             </ul>
           </div>
-          <a href="#consult" class="btn btn-outline">Request Custom Quote</a>
         </div>
       </div>
-    </section>
 
-    <!-- CTA & Contact -->
-    <section id="consult">
       <div class="cta-banner">
-        <span class="sec-tag tag-emerald">Zero-SaaS Migration Plan</span>
-        <h2>Ready to Cut Your Monthly Shopify App Bill?</h2>
+        <span class="sec-tag tag-emerald">Direct Contact &bull; India &amp; Global</span>
+        <h2>Let's Scope Your Zero-SaaS Migration</h2>
         <p>
-          Send us your current Shopify app list and monthly spend—we will map out which apps you can replace immediately with owned, one-time-fee systems.
+          Message us directly with your store URL and current monthly app stack—we will share a tailored implementation plan and one-time quote.
         </p>
         <div class="contact-grid">
-          <a href="mailto:echomatelabs@gmail.com" class="contact-card">
+          <a href="mailto:echomatelabs@gmail.com?subject=Zero-SaaS%20Shopify%20Solutions%20Inquiry" class="contact-card">
             <span class="contact-label">Direct Email</span>
             <span class="contact-title">echomatelabs@gmail.com</span>
-            <span class="contact-sub">Book Your Free App-Stack Audit &rarr;</span>
+            <span class="contact-sub">Email for a Custom Quote &rarr;</span>
           </a>
           <a href="https://www.linkedin.com/company/echomate-labs/" target="_blank" rel="noopener" class="contact-card">
-            <span class="contact-label">Company Page</span>
-            <span class="contact-title">EchoMate Labs on LinkedIn</span>
-            <span class="contact-sub">Product Updates &amp; Releases &rarr;</span>
+            <span class="contact-label">Company LinkedIn</span>
+            <span class="contact-title">EchoMate Labs</span>
+            <span class="contact-sub">linkedin.com/company/echomate-labs &rarr;</span>
           </a>
           <a href="https://www.linkedin.com/in/sandeepsingh-vision/" target="_blank" rel="noopener" class="contact-card">
-            <span class="contact-label">Founder &amp; Architect</span>
+            <span class="contact-label">Founder &amp; Architect LinkedIn</span>
             <span class="contact-title">Sandeep Singh</span>
             <span class="contact-sub">linkedin.com/in/sandeepsingh-vision &rarr;</span>
           </a>
@@ -1043,7 +987,7 @@
 
   <footer>
     <div class="container">
-      <p><strong>EchoMate Labs</strong> &bull; Zero-SaaS Shopify Solutions &amp; Pricing &bull; Architected by <a href="https://www.linkedin.com/in/sandeepsingh-vision/" target="_blank" rel="noopener">Sandeep Singh</a></p>
+      <p><strong>EchoMate Labs</strong> &bull; Zero-SaaS Shopify Solutions &bull; Architected by <a href="https://www.linkedin.com/in/sandeepsingh-vision/" target="_blank" rel="noopener">Sandeep Singh</a></p>
       <p style="margin-top: 8px; font-size: 0.8rem; line-height: 1.8;">
         <a href="/">Home</a> &nbsp;|&nbsp;
         <a href="/ecommerce/">E-Commerce Overview</a> &nbsp;|&nbsp;
@@ -1052,29 +996,6 @@
       </p>
     </div>
   </footer>
-
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const currButtons = document.querySelectorAll(".curr-btn");
-      const priceVals = document.querySelectorAll(".price-val[data-inr]");
-      const priceNotes = document.querySelectorAll(".price-note[data-inr]");
-
-      currButtons.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          currButtons.forEach((b) => b.classList.remove("active"));
-          btn.classList.add("active");
-          const curr = btn.dataset.currency;
-
-          priceVals.forEach((el) => {
-            el.textContent = el.dataset[curr];
-          });
-          priceNotes.forEach((el) => {
-            el.textContent = el.dataset[curr];
-          });
-        });
-      });
-    });
-  </script>
 
 </body>
 </html>
