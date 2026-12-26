@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zero-SaaS Shopify Solutions &amp; Pricing — MerchantPilot Local, Store Credit &amp; Liquid UI | EchoMate Labs</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://sandeepsingh-tech.github.io/Echomate_Transparent_1024.png" />
+
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Zero-SaaS Shopify Solutions &amp; Pricing | EchoMate Labs" />
+  <meta name="description" content="Complete breakdown and one-time pricing for EchoMate Labs' zero-SaaS Shopify solutions: MerchantPilot Local, Native Store Credit automation, 9-section OS 2.0 Liquid UI Pack, India GST &amp; Zoho Books API bridge, and Multi-Vendor Seller Portal." />
+  <meta name="author" content="Sandeep Singh — EchoMate Labs" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://echomatelabs.github.io/ecommerce/solutions.html" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-deep: #06050C;
+      --card-bg: rgba(19, 15, 38, 0.76);
+      --card-border: rgba(255, 255, 255, 0.11);
+      --neon-cyan: #38BDF8;
+      --neon-magenta: #E879F9;
+      --emerald: #34D399;
+      --amber: #FBBF24;
+      --text: #F8FAFC;
+      --text-muted: #CBD5E1;
+      --text-dim: #94A3B8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(circle at 18% 10%, rgba(52, 211, 153, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 84% 16%, rgba(56, 189, 248, 0.12) 0%, transparent 44%),
+        linear-gradient(to bottom, rgba(6, 5, 12, 0.82) 0%, rgba(6, 5, 12, 0.97) 50%, var(--bg-deep) 100%),
+        url('https://sandeepsingh-tech.github.io/Echomate_backgorund.png');
+      background-size: cover;
+      background-position: top center;
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Sticky Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10, 8, 22, 0.92);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(52, 211, 153, 0.25);
+    }
+
+    .nav-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 64px;
+      padding: 10px 0;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+      color: #fff;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 800;
+      font-size: 1.12rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: #fff;
+      border-color: var(--emerald);
+      background: rgba(52, 211, 153, 0.12);
+    }
+
+    .nav-cta {
+      background: linear-gradient(135deg, rgba(5, 150, 105, 0.35), rgba(2, 132, 199, 0.35));
+      border-color: rgba(52, 211, 153, 0.48);
+      color: #fff;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 52px 0 32px;
+      text-align: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.38);
+      color: #A7F3D0;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2rem, 4.6vw, 3.35rem);
+      font-weight: 800;
+      line-height: 1.12;
+      margin-bottom: 16px;
+      text-wrap: balance;
+    }
+
+    .gradient-eco {
+      background: linear-gradient(135deg, #FFFFFF 10%, #34D399 55%, #38BDF8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 740px;
+      margin: 0 auto 24px;
+    }
+
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 22px;
+    }
+
+    .quick-nav a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      transition: all 0.2s ease;
+    }
+
+    .quick-nav a:hover {
+      color: #fff;
+      border-color: var(--emerald);
+      background: rgba(52, 211, 153, 0.14);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 13px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      background: linear-gradient(135deg, #059669, #0284C7);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(52, 211, 153, 0.28);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(52, 211, 153, 0.38);
+    }
+
+    .btn-outline {
+      background: rgba(22, 17, 43, 0.82);
+      border: 1px solid rgba(56, 189, 248, 0.42);
+      box-shadow: none;
+    }
+
+    /* Sections */
+    section {
+      padding: 40px 0;
+    }
+
+    .sec-head {
+      margin-bottom: 24px;
+    }
+
+    .sec-head.center {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 28px;
+    }
+
+    .sec-tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 11px;
+      border-radius: 99px;
+      margin-bottom: 10px;
+    }
+
+    .tag-emerald { background: rgba(52, 211, 153, 0.14); color: var(--emerald); border: 1px solid rgba(52, 211, 153, 0.35); }
+    .tag-cyan { background: rgba(56, 189, 248, 0.14); color: var(--neon-cyan); border: 1px solid rgba(56, 189, 248, 0.35); }
+    .tag-amber { background: rgba(251, 191, 36, 0.14); color: var(--amber); border: 1px solid rgba(251, 191, 36, 0.35); }
+    .tag-magenta { background: rgba(232, 121, 249, 0.14); color: var(--neon-magenta); border: 1px solid rgba(232, 121, 249, 0.35); }
+
+    h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.55rem, 3.2vw, 2.2rem);
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+
+    .sec-sub {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      max-width: 820px;
+    }
+
+    /* Glass Panels & Grids */
+    .panel {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      padding: 28px 24px;
+      backdrop-filter: blur(20px);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .module-card {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .module-card:hover {
+      border-color: rgba(52, 211, 153, 0.38);
+      transform: translateY(-2px);
+    }
+
+    .module-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--emerald);
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .module-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.08rem;
+      color: #fff;
+    }
+
+    .module-card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: 6px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .bullet-list li::before {
+      content: "▸ ";
+      color: var(--emerald);
+      font-weight: 800;
+    }
+
+    .bullet-list strong {
+      color: #fff;
+    }
+
+    .savings-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: rgba(251, 191, 36, 0.12);
+      border: 1px solid rgba(251, 191, 36, 0.32);
+      color: #FDE68A;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 600;
+    }
+
+    /* Data Table (OS 2.0 UI Pack & Pricing) */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(10, 8, 22, 0.65);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.86rem;
+    }
+
+    thead {
+      background: rgba(52, 211, 153, 0.1);
+      border-bottom: 1px solid rgba(52, 211, 153, 0.25);
+    }
+
+    th {
+      padding: 14px 16px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 13px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      color: var(--text-muted);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: rgba(255, 255, 255, 0.025);
+    }
+
+    .code-name {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--neon-cyan);
+      font-weight: 600;
+    }
+
+    .badge-tier {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 99px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .tier-premium {
+      background: rgba(232, 121, 249, 0.16);
+      color: var(--neon-magenta);
+      border: 1px solid rgba(232, 121, 249, 0.4);
+    }
+
+    .tier-standard {
+      background: rgba(52, 211, 153, 0.14);
+      color: var(--emerald);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+
+    /* Pricing Toggle & Cards */
+    .currency-toggle {
+      display: inline-flex;
+      padding: 4px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      margin-bottom: 26px;
+    }
+
+    .curr-btn {
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .curr-btn.active {
+      background: linear-gradient(135deg, #059669, #0284C7);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(52, 211, 153, 0.3);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .price-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .price-card.featured {
+      border-color: rgba(52, 211, 153, 0.55);
+      background: linear-gradient(155deg, rgba(16, 42, 42, 0.72) 0%, rgba(19, 15, 38, 0.92) 100%);
+      box-shadow: 0 18px 46px rgba(52, 211, 153, 0.14);
+    }
+
+    .price-badge {
+      position: absolute;
+      top: -11px;
+      right: 18px;
+      padding: 3px 10px;
+      border-radius: 99px;
+      background: linear-gradient(135deg, #059669, #0284C7);
+      color: #fff;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.66rem;
+      font-weight: 700;
+    }
+
+    .price-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.18rem;
+      margin-bottom: 6px;
+    }
+
+    .price-desc {
+      font-size: 0.83rem;
+      color: var(--text-dim);
+      margin-bottom: 16px;
+    }
+
+    .price-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--emerald);
+      line-height: 1.15;
+    }
+
+    .price-note {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--text-dim);
+      margin-bottom: 16px;
+    }
+
+    .price-card .btn {
+      width: 100%;
+      margin-top: 20px;
+      padding: 11px 16px;
+      font-size: 0.85rem;
+    }
+
+    /* CTA Banner & Contact */
+    .cta-banner {
+      background: linear-gradient(135deg, rgba(5, 150, 105, 0.18) 0%, rgba(2, 132, 199, 0.2) 50%, rgba(24, 18, 48, 0.92) 100%);
+      border: 1px solid rgba(52, 211, 153, 0.38);
+      border-radius: 22px;
+      padding: 34px 24px;
+      text-align: center;
+    }
+
+    .cta-banner p {
+      color: var(--text-muted);
+      max-width: 640px;
+      margin: 0 auto 22px;
+      font-size: 0.94rem;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 24px;
+      text-align: left;
+    }
+
+    .contact-card {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(10, 8, 22, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      text-decoration: none;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--emerald);
+    }
+
+    .contact-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.66rem;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    .contact-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #fff;
+      word-break: break-word;
+    }
+
+    .contact-sub {
+      font-size: 0.78rem;
+      color: var(--neon-cyan);
+      font-weight: 600;
+    }
+
+    footer {
+      border-top: 1px solid var(--card-border);
+      padding: 32px 20px;
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 0.84rem;
+      margin-top: 28px;
+    }
+
+    footer a {
+      color: var(--neon-cyan);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    @media (max-width: 900px) {
+      .grid-3,
+      .pricing-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      body { background-attachment: scroll; }
+      .hide-mobile { display: none; }
+      .container { padding: 0 14px; }
+      .panel { padding: 20px 16px; }
+      .nav-link { font-size: 0.72rem; padding: 6px 8px; }
+      .brand { font-size: 0.95rem; }
+      .brand img { width: 26px; height: 26px; }
+      section { padding: 28px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="/" class="brand">
+        <img src="https://sandeepsingh-tech.github.io/Echomate_Transparent_1024.png" alt="EchoMate Labs" />
+        <span>EchoMate Labs</span>
+      </a>
+      <div class="nav-actions">
+        <a href="/ecommerce/" class="nav-link">&larr; E-Commerce Overview</a>
+        <a href="#merchantpilot" class="nav-link hide-mobile">MerchantPilot</a>
+        <a href="#ui-pack" class="nav-link hide-mobile">OS 2.0 UI</a>
+        <a href="#pricing" class="nav-link nav-cta">Pricing</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="pill">⚡ Complete Zero-SaaS Shopify Portfolio &amp; One-Time Pricing</div>
+      <h1>
+        Stop Renting Apps. <span class="gradient-eco">Own Your Shopify Stack.</span>
+      </h1>
+      <p>
+        Every product below is engineered on native Shopify APIs, clean Online Store 2.0 Liquid, and owned local/serverless infrastructure—eliminating ₹15,000–₹50,000+ in monthly recurring app bills.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;">
+        <a href="#pricing" class="btn">View One-Time Pricing &darr;</a>
+        <a href="#consult" class="btn btn-outline">Request Free App-Stack Audit</a>
+      </div>
+
+      <div class="quick-nav">
+        <a href="#merchantpilot">01. MerchantPilot Local</a>
+        <a href="#store-credit">02. Native Store Credit</a>
+        <a href="#ui-pack">03. OS 2.0 UI Pack (9)</a>
+        <a href="#gst-zoho">04. India GST &amp; Zoho Bridge</a>
+        <a href="#micro-setups">05. Micro-Setups</a>
+        <a href="#marketplace">06. Multi-Vendor Portal</a>
+        <a href="#pricing">07. Pricing Tiers</a>
+      </div>
+    </section>
+
+    <!-- Product 01: MerchantPilot Local -->
+    <section id="merchantpilot">
+      <div class="panel">
+        <div class="sec-head">
+          <span class="sec-tag tag-amber">Product 01 &bull; Windows Desktop Ops Suite</span>
+          <h2>MerchantPilot Local — Ops, Inventory, Pricing &amp; VIP WhatsApp</h2>
+          <p class="sec-sub">
+            A private, localhost Windows desktop dashboard connected directly to Shopify Admin GraphQL. Built for high-SKU stores (7,000+ SKUs) and multi-supplier dropshipping teams.
+          </p>
+          <div class="savings-pill">💰 Replaces ₹3,000–₹15,000/month in inventory, bulk editor, AI catalog &amp; WhatsApp apps</div>
+        </div>
+
+        <div class="grid-3">
+          <div class="module-card">
+            <span class="module-num">Tab 01</span>
+            <h3>Pre-Import Guard &amp; Pricing Engine</h3>
+            <ul class="bullet-list">
+              <li><strong>SKU/Tag Shield:</strong> Filters existing SKUs out of supplier CSVs into <code>clean_new_products.csv</code> so imports never wipe custom tags.</li>
+              <li><strong>Vendor-Scoped Audit:</strong> Flags dropped/discontinued SKUs and exports unlisted in-stock items.</li>
+              <li><strong>301 Handle Migrator:</strong> Aligns URL handles with automatic 301 redirects.</li>
+              <li><strong>Volumetric Pricing:</strong> Flat-rate + L&times;B&times;H regex volumetric weight-slab pricing engine.</li>
+            </ul>
+          </div>
+
+          <div class="module-card">
+            <span class="module-num">Tab 02</span>
+            <h3>Batched Inventory &amp; Visibility Sync</h3>
+            <ul class="bullet-list">
+              <li><strong>100-SKU Batches:</strong> Maps supplier stock sheets to live <code>inventoryItemIds</code> across multiple locations.</li>
+              <li><strong>Two-Way Visibility:</strong> Auto-drafts 0-stock products and auto-activates restocked drafts.</li>
+              <li><strong>Dry-Run Toggle:</strong> Preview every stock and status change before writing to Shopify.</li>
+            </ul>
+          </div>
+
+          <div class="module-card">
+            <span class="module-num">Tab 03</span>
+            <h3>Bulk Ops Editor (7,000+ SKUs)</h3>
+            <ul class="bullet-list">
+              <li><strong>Smart Filtering:</strong> Filter by Vendor, Collection, Tag, Status, or custom SKU list.</li>
+              <li><strong>Mass Updates:</strong> Warehouse location migrations, shipping profiles, pricing rules, tags, and tracking flags.</li>
+              <li><strong>Rollback Safety:</strong> Automatic pre-run JSON/CSV backups before every batch.</li>
+            </ul>
+          </div>
+
+          <div class="module-card">
+            <span class="module-num">Tab 04</span>
+            <h3>4-Tab VIP WhatsApp Outreach</h3>
+            <ul class="bullet-list">
+              <li><strong>Behavioral Routing:</strong> Repeat VIPs, One-Time Buyers, Signed-Up Non-Buyers, and Returns/Recovery (priority-routed).</li>
+              <li><strong>Safe Desktop Queue:</strong> Opens directly in Windows WhatsApp Business Desktop with editable templates.</li>
+              <li><strong>1-Click Opt-Out:</strong> Branded Shopify unsubscribe page (<code>page.whatsapp-optout.liquid</code>) immune to link-preview bots.</li>
+            </ul>
+          </div>
+
+          <div class="module-card">
+            <span class="module-num">Tab 05 &bull; AI Pro</span>
+            <h3>Gemini AI Enricher &amp; Merchandiser</h3>
+            <ul class="bullet-list">
+              <li><strong>BYO Gemini Key:</strong> Zero markup—runs directly on your own Gemini API key.</li>
+              <li><strong>Taxonomy Cleanup:</strong> Cleans supplier titles, descriptions, and tags while preserving internal store tags.</li>
+              <li><strong>Smart Ranking:</strong> Reorders collections by Sales Velocity + Relevance.</li>
+            </ul>
+          </div>
+
+          <div class="module-card">
+            <span class="module-num">Tab 06 &bull; Packaging</span>
+            <h3>Multi-Store Config &amp; License Lock</h3>
+            <ul class="bullet-list">
+              <li><strong>Visual Settings:</strong> Manage credentials, vendor rules, and WhatsApp templates locally.</li>
+              <li><strong>Standalone Binary:</strong> Compiled native Windows executable (<code>.exe</code>) with zero Python setup needed.</li>
+              <li><strong>Domain License:</strong> HMAC store-domain lock (<code>license.key</code>) for secure commercial handoffs.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product 02: Native Shopify Store Credit -->
+    <section id="store-credit">
+      <div class="panel" style="border-color: rgba(56, 189, 248, 0.3);">
+        <div class="sec-head">
+          <span class="sec-tag tag-cyan">Product 02 &bull; Zero-App Loyalty &amp; Retention</span>
+          <h2>Native Shopify Store Credit &amp; Wallet Automation</h2>
+          <p class="sec-sub">
+            Keep revenue inside your store using Shopify's native Store Credit API (<code>storeCreditAccountCredit</code>) and New Customer Accounts—no third-party loyalty scripts slowing down checkout.
+          </p>
+          <div class="savings-pill">💰 Replaces $50–$200/month loyalty, cashback &amp; wallet apps</div>
+        </div>
+
+        <div class="grid-3">
+          <div class="module-card">
+            <span class="module-num">Retention Loop</span>
+            <h3>Automated Delivery Cashback</h3>
+            <p>Credit ₹50–₹100 (or 5%) automatically after an order is marked delivered. Unlike instant discounts, cashback drives guaranteed second orders.</p>
+          </div>
+
+          <div class="module-card">
+            <span class="module-num">Revenue Protection</span>
+            <h3>Retention Refunds &amp; Cancellations</h3>
+            <p>Convert eligible returns and cancellations into non-expiring Store Credit instead of losing cash out through payment gateway refunds.</p>
+          </div>
+
+          <div class="module-card">
+            <span class="module-num">Acquisition &amp; Gamification</span>
+            <h3>Expiring Signup, App &amp; Game Bonuses</h3>
+            <p>Issue 15–30 day expiring credits for mobile app signups, referrals, or storefront HTML5 mini-game wins to create reorder urgency.</p>
+          </div>
+
+          <div class="module-card">
+            <span class="module-num">CX Recovery</span>
+            <h3>VIP Apology Credit + WhatsApp Alert</h3>
+            <p>Drop instant apology credit into a customer's wallet on dispatch delays with an automated WhatsApp balance notification.</p>
+          </div>
+
+          <div class="module-card">
+            <span class="module-num">Marketplace Finance</span>
+            <h3>Seller Settlement Protection</h3>
+            <p>Separates platform-funded promo credits from seller-funded refund credits in your settlements ledger so vendor payouts stay accurate.</p>
+          </div>
+
+          <div class="module-card">
+            <span class="module-num">Native Architecture</span>
+            <h3>Serverless GraphQL Execution</h3>
+            <p>Automated via lightweight Edge Functions with native checkout redemption, expiry enforcement, and zero storefront JS overhead.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product 03: OS 2.0 UI Pack -->
+    <section id="ui-pack">
+      <div class="sec-head">
+        <span class="sec-tag tag-emerald">Product 03 &bull; Built &amp; Ready to Deploy</span>
+        <h2>Zero-Dependency Shopify OS 2.0 Sections &amp; Liquid UI Pack</h2>
+        <p class="sec-sub">9 high-converting, pure Liquid/CSS/JS theme sections that replace $20–$80/month in page builders, sliders, and gamification apps while keeping Core Web Vitals fast.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Section Component</th>
+              <th>Key Capability</th>
+              <th>Tier</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="code-name">shopify-festive-announcement-banner</span></td>
+              <td>Touch/arrow collection sliders, glowing electric border garlands, and SVG flight-path animations.</td>
+              <td><span class="badge-tier tier-premium">Private / Premium</span></td>
+            </tr>
+            <tr>
+              <td><span class="code-name">shopify-arcade-canvas-game</span></td>
+              <td>Playable HTML5 Canvas arcade mini-game with dynamic difficulty scaling &amp; local leaderboard (pairs with Store Credit rewards).</td>
+              <td><span class="badge-tier tier-premium">Private / Premium</span></td>
+            </tr>
+            <tr>
+              <td><span class="code-name">Shopify-Reel-With-Collection-Showcase</span></td>
+              <td>9:16 portrait shoppable reel video paired with a dynamic desktop/mobile product grid.</td>
+              <td><span class="badge-tier tier-standard">Standard</span></td>
+            </tr>
+            <tr>
+              <td><span class="code-name">shopify-animated-product-showcase</span></td>
+              <td>Animated card tilts, directional slide physics, and native mobile touch-swipe.</td>
+              <td><span class="badge-tier tier-standard">Standard</span></td>
+            </tr>
+            <tr>
+              <td><span class="code-name">shopify-grouped-category-showcase</span></td>
+              <td>Multi-department desktop carousels with an auto-centering mobile ScrollSpy bar.</td>
+              <td><span class="badge-tier tier-standard">Standard</span></td>
+            </tr>
+            <tr>
+              <td><span class="code-name">shopify-tabbed-collection-slider</span></td>
+              <td>Dual-collection tabs, custom promo cards, and smooth horizontal scroll.</td>
+              <td><span class="badge-tier tier-standard">Standard</span></td>
+            </tr>
+            <tr>
+              <td><span class="code-name">shopify-recently-viewed-slider</span></td>
+              <td>Client-side <code>localStorage</code> recently viewed carousel with dynamic OS 2.0 rendering.</td>
+              <td><span class="badge-tier tier-standard">Standard</span></td>
+            </tr>
+            <tr>
+              <td><span class="code-name">shopify-floating-glass-banner</span></td>
+              <td>Pure CSS3/JS glassmorphic floating announcement bar configurable via Theme Customizer.</td>
+              <td><span class="badge-tier tier-standard">Standard</span></td>
+            </tr>
+            <tr>
+              <td><span class="code-name">shopify-dynamic-featured-products</span></td>
+              <td>Metafield-driven featured products per collection without template bloat.</td>
+              <td><span class="badge-tier tier-standard">Standard</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Product 04 & 05: India GST & Micro-Setups -->
+    <section id="gst-zoho">
+      <div class="grid-2">
+        <div class="panel">
+          <span class="sec-tag tag-amber">Product 04 &bull; Built &amp; Ready to Deploy</span>
+          <h2>India GST Compliance &amp; Zoho Books API Bridge</h2>
+          <p class="sec-sub" style="margin-bottom: 16px;">End-to-end Indian tax invoicing and automated accounting without paid GST apps or upgrading to Zoho Books' Elite plan.</p>
+          <ul class="bullet-list">
+            <li><strong>Inverted Tax Fix (<code>shopify-india-gst-invoice-fix</code>):</strong> Dynamic Order Printer Liquid template correcting inverted CGST/SGST vs. IGST math for past and future orders.</li>
+            <li><strong>Multi-Slab GST (<code>shopify-india-multislab-gst</code>):</strong> Zero-app Order Printer logic handling 5%, 12%, and 18% slabs, including dynamic ₹1,000 apparel threshold rules.</li>
+            <li><strong>Direct Zoho Books API Sync:</strong> Pushes Shopify orders, exact tax splits, and invoices directly into Zoho Books Standard Plan without paid middleware.</li>
+          </ul>
+        </div>
+
+        <div class="panel" id="micro-setups">
+          <span class="sec-tag tag-emerald">Product 05 &bull; Fixed-Price Quick Wins</span>
+          <h2>Storefront Conversion &amp; Utility Micro-Setups</h2>
+          <p class="sec-sub" style="margin-bottom: 16px;">Targeted Liquid/JS add-ons that eliminate single-purpose $10–$30/month utility apps in days.</p>
+          <ul class="bullet-list">
+            <li><strong>Native WhatsApp Returns (<code>shopify-native-returns-whatsapp</code>):</strong> Zero-cost return verification via New Customer Accounts and pre-filled WhatsApp deep links.</li>
+            <li><strong>Headless Google Forms (<code>shopify-headless-google-forms</code>):</strong> Syncs custom Shopify Liquid forms straight to Google Sheets while keeping native admin emails intact.</li>
+            <li><strong>Mega Menu Enhancer:</strong> Vanilla JS/CSS adding status badges, typography hierarchy, and mobile drawer icons.</li>
+            <li><strong>Account / Shop Pay Auto-Trigger:</strong> Non-intrusive trigger for Shopify's native New Customer Accounts login modal.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product 06 & Future Roadmap -->
+    <section id="marketplace">
+      <div class="grid-2">
+        <div class="panel" style="border-color: rgba(52, 211, 153, 0.35);">
+          <span class="sec-tag tag-emerald">Product 06 &bull; Flagship Enterprise Offering</span>
+          <h2>Multi-Vendor Marketplace &amp; Seller Portal</h2>
+          <p class="sec-sub" style="margin-bottom: 16px;">A complete custom multi-vendor engine on Shopify—eliminating heavy monthly marketplace SaaS fees with a branded vendor workspace.</p>
+          <ul class="bullet-list">
+            <li><strong>Built &amp; Proven:</strong> Seller registration, 4-step KYC document vault, admin approval workflow, and HMAC-secured Seller Portal V2.</li>
+            <li><strong>Automated Fulfillment:</strong> Order webhooks with 1-tap WhatsApp stock confirmation and direct courier AWB booking &amp; shipping label dispatch inside the portal.</li>
+          </ul>
+        </div>
+
+        <div class="panel" style="border-color: rgba(232, 121, 249, 0.35);">
+          <span class="sec-tag tag-magenta">Phase 3 Roadmap &bull; Coming Soon</span>
+          <h2>Shopify Voice AI Shopping Assistant</h2>
+          <p class="sec-sub" style="margin-bottom: 16px;">Voice-first AI shopping and seller assistant powered by Project EchoMate's stateful memory engine.</p>
+          <ul class="bullet-list">
+            <li><strong>Customer Concierge:</strong> Conversational product discovery, fit guidance, and hands-free order lookup.</li>
+            <li><strong>Seller Voice Ops:</strong> Authenticated voice commands for live stock updates and dispatch status checks.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Tiers -->
+    <section id="pricing">
+      <div class="sec-head center">
+        <span class="sec-tag tag-emerald">One-Time Investment &bull; Zero Monthly Fees</span>
+        <h2>Transparent Commercial Pricing</h2>
+        <p class="sec-sub" style="margin: 0 auto 20px;">Switch currency below to view one-time setup pricing for India and Global deployments.</p>
+
+        <div class="currency-toggle" role="group" aria-label="Currency toggle">
+          <button type="button" class="curr-btn active" data-currency="inr">🇮🇳 India (INR ₹)</button>
+          <button type="button" class="curr-btn" data-currency="usd">🌎 Global (USD $)</button>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Tier 1 -->
+        <div class="price-card">
+          <div>
+            <div class="price-title">MerchantPilot Standard / Core Ops</div>
+            <div class="price-desc">For high-SKU stores automating inventory, pricing, bulk edits &amp; VIP WhatsApp.</div>
+            <div class="price-val" data-inr="₹15,000 – ₹22,000" data-usd="$450 – $750">₹15,000 – ₹22,000</div>
+            <div class="price-note" data-inr="Standard starter from ₹8,000 – ₹12,000 • One-time" data-usd="Standard starter from $250 – $400 • One-time">Standard starter from ₹8,000 – ₹12,000 &bull; One-time</div>
+            <ul class="bullet-list">
+              <li>Windows localhost dashboard (Tabs 1–4)</li>
+              <li>Pre-Import SKU/Tag Guard &amp; Volumetric Pricing</li>
+              <li>100-SKU Batched Sync &amp; 7,000+ SKU Bulk Editor</li>
+              <li>4-Tab VIP WhatsApp Outreach + Opt-Out Page</li>
+            </ul>
+          </div>
+          <a href="#consult" class="btn btn-outline">Request Core Ops Setup</a>
+        </div>
+
+        <!-- Tier 2 (Featured) -->
+        <div class="price-card featured">
+          <span class="price-badge">MOST POPULAR</span>
+          <div>
+            <div class="price-title">MerchantPilot AI Pro Growth</div>
+            <div class="price-desc">Full desktop ops suite + Gemini AI Catalog Enricher &amp; Smart Collection Ranker.</div>
+            <div class="price-val" data-inr="₹25,000 – ₹35,000" data-usd="$750 – $1,200">₹25,000 – ₹35,000</div>
+            <div class="price-note" data-inr="Agency / Multi-store licenses up to ₹40,000 • One-time" data-usd="Agency / Multi-store licenses up to $1,200 • One-time">Agency / Multi-store licenses up to ₹40,000 &bull; One-time</div>
+            <ul class="bullet-list">
+              <li>Everything in Core Ops (Tabs 1–4)</li>
+              <li>Tab 5: Gemini AI Enricher &amp; Merchandiser (BYO Key)</li>
+              <li>Compiled standalone Windows <code>.exe</code> binary</li>
+              <li>HMAC store-domain license &amp; onboarding call</li>
+            </ul>
+          </div>
+          <a href="#consult" class="btn">Get AI Pro Growth &rarr;</a>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="price-card">
+          <div>
+            <div class="price-title">Modular Add-Ons &amp; Enterprise</div>
+            <div class="price-desc">Fixed-price modules or custom multi-vendor marketplace deployments.</div>
+            <div class="price-val" data-inr="Fixed / Custom" data-usd="Fixed / Custom">Fixed / Custom</div>
+            <div class="price-note">Zero recurring SaaS fees &bull; 100% code ownership</div>
+            <ul class="bullet-list">
+              <li><strong>OS 2.0 UI Pack &amp; Micro-Setups:</strong> Fixed per-module</li>
+              <li><strong>Native Store Credit Automation:</strong> Fixed one-time setup</li>
+              <li><strong>India GST &amp; Zoho Books Bridge:</strong> Fixed one-time setup</li>
+              <li><strong>Multi-Vendor Seller Portal:</strong> Custom enterprise quote</li>
+            </ul>
+          </div>
+          <a href="#consult" class="btn btn-outline">Request Custom Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA & Contact -->
+    <section id="consult">
+      <div class="cta-banner">
+        <span class="sec-tag tag-emerald">Zero-SaaS Migration Plan</span>
+        <h2>Ready to Cut Your Monthly Shopify App Bill?</h2>
+        <p>
+          Send us your current Shopify app list and monthly spend—we will map out which apps you can replace immediately with owned, one-time-fee systems.
+        </p>
+        <div class="contact-grid">
+          <a href="mailto:echomatelabs@gmail.com" class="contact-card">
+            <span class="contact-label">Direct Email</span>
+            <span class="contact-title">echomatelabs@gmail.com</span>
+            <span class="contact-sub">Book Your Free App-Stack Audit &rarr;</span>
+          </a>
+          <a href="https://www.linkedin.com/company/echomate-labs/" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-label">Company Page</span>
+            <span class="contact-title">EchoMate Labs on LinkedIn</span>
+            <span class="contact-sub">Product Updates &amp; Releases &rarr;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/sandeepsingh-vision/" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-label">Founder &amp; Architect</span>
+            <span class="contact-title">Sandeep Singh</span>
+            <span class="contact-sub">linkedin.com/in/sandeepsingh-vision &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>EchoMate Labs</strong> &bull; Zero-SaaS Shopify Solutions &amp; Pricing &bull; Architected by <a href="https://www.linkedin.com/in/sandeepsingh-vision/" target="_blank" rel="noopener">Sandeep Singh</a></p>
+      <p style="margin-top: 8px; font-size: 0.8rem; line-height: 1.8;">
+        <a href="/">Home</a> &nbsp;|&nbsp;
+        <a href="/ecommerce/">E-Commerce Overview</a> &nbsp;|&nbsp;
+        <a href="https://sandeepsingh-tech.github.io/" target="_blank" rel="noopener">Portfolio &amp; Proof</a> &nbsp;|&nbsp;
+        <a href="mailto:echomatelabs@gmail.com">echomatelabs@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const currButtons = document.querySelectorAll(".curr-btn");
+      const priceVals = document.querySelectorAll(".price-val[data-inr]");
+      const priceNotes = document.querySelectorAll(".price-note[data-inr]");
+
+      currButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currButtons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const curr = btn.dataset.currency;
+
+          priceVals.forEach((el) => {
+            el.textContent = el.dataset[curr];
+          });
+          priceNotes.forEach((el) => {
+            el.textContent = el.dataset[curr];
+          });
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
