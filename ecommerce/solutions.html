@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zero-SaaS Shopify Solutions — MerchantPilot Local, Store Credit &amp; Liquid UI | EchoMate Labs</title>
+  <title>Zero-SaaS Shopify Solutions — MerchantPilot Local, Store Credit &amp; Custom UI | EchoMate Labs</title>
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="https://sandeepsingh-tech.github.io/Echomate_Transparent_1024.png" />
 
   <!-- Primary Meta Tags -->
   <meta name="title" content="Zero-SaaS Shopify Solutions | EchoMate Labs" />
-  <meta name="description" content="Complete breakdown of EchoMate Labs' zero-SaaS Shopify solutions: MerchantPilot Local, Native Store Credit automation, 9-section OS 2.0 Liquid UI Pack, India GST &amp; Zoho Books API bridge, and Multi-Vendor Seller Portal." />
+  <meta name="description" content="Complete breakdown of EchoMate Labs' zero-SaaS Shopify solutions: MerchantPilot Local, Native Store Credit automation, 16 Custom Shopify Storefront UI Sections, India GST &amp; Zoho Books API bridge, and Multi-Vendor Seller Portal." />
   <meta name="author" content="Sandeep Singh — EchoMate Labs" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://echomatelabs.github.io/ecommerce/solutions.html" />
@@ -400,58 +400,160 @@
       max-width: 100%;
     }
 
-    /* Data Table (OS 2.0 UI Pack) */
-    .table-wrap {
-      width: 100%;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-      border-radius: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      background: rgba(10, 8, 22, 0.65);
+    /* UI Pack Slideshow */
+    .ui-slider-shell {
+      background: rgba(10, 8, 22, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      border-radius: 20px;
+      overflow: hidden;
     }
 
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 0.86rem;
+    .ui-slider-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 20px;
+      background: rgba(52, 211, 153, 0.08);
+      border-bottom: 1px solid rgba(52, 211, 153, 0.22);
     }
 
-    thead {
-      background: rgba(52, 211, 153, 0.1);
-      border-bottom: 1px solid rgba(52, 211, 153, 0.25);
+    .ui-slider-status {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
     }
 
-    th {
-      padding: 14px 16px;
+    .ui-slide-category {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      font-size: 0.94rem;
+      font-weight: 700;
       color: #fff;
-      white-space: nowrap;
     }
 
-    td {
-      padding: 13px 16px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    .ui-slide-counter {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--emerald);
+      background: rgba(52, 211, 153, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.32);
+      padding: 3px 9px;
+      border-radius: 99px;
+    }
+
+    .ui-slider-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .slider-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .slider-btn:hover {
+      border-color: var(--emerald);
+      background: rgba(52, 211, 153, 0.16);
+    }
+
+    .slider-btn.is-paused {
+      border-color: rgba(251, 191, 36, 0.5);
+      background: rgba(251, 191, 36, 0.14);
+      color: #FDE68A;
+    }
+
+    .ui-progress-track {
+      width: 100%;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.07);
+      overflow: hidden;
+    }
+
+    .ui-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--emerald), var(--neon-cyan));
+      transition: width 0.1s linear;
+    }
+
+    .ui-slider-viewport {
+      overflow: hidden;
+      width: 100%;
+    }
+
+    .ui-slider-track {
+      display: flex;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .ui-slide {
+      min-width: 100%;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .ui-item-card {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 15px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .ui-item-card:hover {
+      border-color: rgba(56, 189, 248, 0.4);
+      background: rgba(255, 255, 255, 0.055);
+    }
+
+    .ui-item-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .ui-item-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.28;
+    }
+
+    .ui-item-desc {
+      font-size: 0.84rem;
       color: var(--text-muted);
-      vertical-align: top;
-    }
-
-    tbody tr:last-child td {
-      border-bottom: none;
-    }
-
-    tbody tr:hover {
-      background: rgba(255, 255, 255, 0.025);
+      line-height: 1.55;
     }
 
     .code-name {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
+      font-size: 0.72rem;
       color: var(--neon-cyan);
       font-weight: 600;
+      opacity: 0.88;
       overflow-wrap: anywhere;
     }
 
@@ -460,9 +562,10 @@
       padding: 3px 9px;
       border-radius: 99px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.68rem;
+      font-size: 0.66rem;
       font-weight: 700;
       white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .tier-premium {
@@ -475,6 +578,69 @@
       background: rgba(52, 211, 153, 0.14);
       color: var(--emerald);
       border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+
+    .ui-slider-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 20px 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .ui-dots {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ui-dot {
+      width: 28px;
+      height: 7px;
+      border-radius: 99px;
+      border: none;
+      background: rgba(255, 255, 255, 0.18);
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .ui-dot:hover {
+      background: rgba(255, 255, 255, 0.4);
+    }
+
+    .ui-dot.active {
+      width: 44px;
+      background: linear-gradient(90deg, var(--emerald), var(--neon-cyan));
+    }
+
+    .ui-slider-hint {
+      font-size: 0.76rem;
+      color: var(--text-dim);
+    }
+
+    .custom-ui-note {
+      margin-top: 16px;
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(52, 211, 153, 0.1), rgba(56, 189, 248, 0.1));
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .custom-ui-note p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      max-width: 780px;
+    }
+
+    .custom-ui-note strong {
+      color: #fff;
     }
 
     /* Engagement & Direct Quote Section */
@@ -621,7 +787,8 @@
       .grid-3,
       .engagement-grid,
       .contact-grid,
-      .grid-2 {
+      .grid-2,
+      .ui-slide {
         grid-template-columns: 1fr;
       }
     }
@@ -669,6 +836,23 @@
       .engage-card {
         padding: 16px 14px;
       }
+      .ui-slider-toolbar {
+        padding: 12px 14px;
+      }
+      .ui-slide {
+        padding: 14px;
+        gap: 12px;
+      }
+      .ui-item-card {
+        padding: 14px;
+      }
+      .ui-slider-footer {
+        padding: 12px 14px;
+        justify-content: center;
+      }
+      .custom-ui-note {
+        padding: 15px 14px;
+      }
       section {
         padding: 26px 0;
       }
@@ -686,7 +870,7 @@
       <div class="nav-actions">
         <a href="/ecommerce/" class="nav-link">&larr; <span class="hide-mobile">E-Commerce Overview</span><span class="show-mobile">Back</span></a>
         <a href="#merchantpilot" class="nav-link hide-mobile">MerchantPilot</a>
-        <a href="#ui-pack" class="nav-link hide-mobile">OS 2.0 UI</a>
+        <a href="#ui-pack" class="nav-link hide-mobile">Storefront UI</a>
         <a href="#consult" class="nav-link nav-cta"><span class="hide-mobile">Contact Us</span><span class="show-mobile">Contact</span></a>
       </div>
     </div>
@@ -711,7 +895,7 @@
       <div class="quick-nav">
         <a href="#merchantpilot">01. MerchantPilot Local</a>
         <a href="#store-credit">02. Native Store Credit</a>
-        <a href="#ui-pack">03. OS 2.0 UI Pack (9)</a>
+        <a href="#ui-pack">03. Storefront UI Pack (16+)</a>
         <a href="#gst-zoho">04. India GST &amp; Zoho Bridge</a>
         <a href="#micro-setups">05. Micro-Setups</a>
         <a href="#marketplace">06. Multi-Vendor Portal</a>
@@ -848,71 +1032,243 @@
       </div>
     </section>
 
-    <!-- Product 03: OS 2.0 UI Pack -->
+    <!-- Product 03: Custom Shopify Storefront UI Pack (Auto-Slideshow) -->
     <section id="ui-pack">
       <div class="sec-head">
-        <span class="sec-tag tag-emerald">Product 03 &bull; Built &amp; Ready to Deploy</span>
-        <h2>Zero-Dependency Shopify OS 2.0 Sections &amp; Liquid UI Pack</h2>
-        <p class="sec-sub">9 high-converting, pure Liquid/CSS/JS theme sections that replace $20–$80/month in page builders, sliders, and gamification apps while keeping Core Web Vitals fast.</p>
+        <span class="sec-tag tag-emerald">Product 03 &bull; 16+ Built &amp; Ready to Deploy</span>
+        <h2>Custom Shopify Storefront Sections — No Monthly App Fees</h2>
+        <p class="sec-sub">
+          16 ready-to-deploy, fast-loading storefront sections tailored to match your brand. Replace $20–$80/month in page builders, sliders, and popup apps with clean native theme code.
+        </p>
       </div>
 
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Section Component</th>
-              <th>Key Capability</th>
-              <th>Tier</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><span class="code-name">shopify-festive-announcement-banner</span></td>
-              <td>Touch/arrow collection sliders, glowing electric border garlands, and SVG flight-path animations.</td>
-              <td><span class="badge-tier tier-premium">Private / Premium</span></td>
-            </tr>
-            <tr>
-              <td><span class="code-name">shopify-arcade-canvas-game</span></td>
-              <td>Playable HTML5 Canvas arcade mini-game with dynamic difficulty scaling &amp; local leaderboard (pairs with Store Credit rewards).</td>
-              <td><span class="badge-tier tier-premium">Private / Premium</span></td>
-            </tr>
-            <tr>
-              <td><span class="code-name">Shopify-Reel-With-Collection-Showcase</span></td>
-              <td>9:16 portrait shoppable reel video paired with a dynamic desktop/mobile product grid.</td>
-              <td><span class="badge-tier tier-standard">Standard</span></td>
-            </tr>
-            <tr>
-              <td><span class="code-name">shopify-animated-product-showcase</span></td>
-              <td>Animated card tilts, directional slide physics, and native mobile touch-swipe.</td>
-              <td><span class="badge-tier tier-standard">Standard</span></td>
-            </tr>
-            <tr>
-              <td><span class="code-name">shopify-grouped-category-showcase</span></td>
-              <td>Multi-department desktop carousels with an auto-centering mobile ScrollSpy bar.</td>
-              <td><span class="badge-tier tier-standard">Standard</span></td>
-            </tr>
-            <tr>
-              <td><span class="code-name">shopify-tabbed-collection-slider</span></td>
-              <td>Dual-collection tabs, custom promo cards, and smooth horizontal scroll.</td>
-              <td><span class="badge-tier tier-standard">Standard</span></td>
-            </tr>
-            <tr>
-              <td><span class="code-name">shopify-recently-viewed-slider</span></td>
-              <td>Client-side <code>localStorage</code> recently viewed carousel with dynamic OS 2.0 rendering.</td>
-              <td><span class="badge-tier tier-standard">Standard</span></td>
-            </tr>
-            <tr>
-              <td><span class="code-name">shopify-floating-glass-banner</span></td>
-              <td>Pure CSS3/JS glassmorphic floating announcement bar configurable via Theme Customizer.</td>
-              <td><span class="badge-tier tier-standard">Standard</span></td>
-            </tr>
-            <tr>
-              <td><span class="code-name">shopify-dynamic-featured-products</span></td>
-              <td>Metafield-driven featured products per collection without template bloat.</td>
-              <td><span class="badge-tier tier-standard">Standard</span></td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="ui-slider-shell" id="uiSlider" aria-roledescription="carousel" aria-label="Custom Shopify Storefront Sections">
+        <div class="ui-slider-toolbar">
+          <div class="ui-slider-status">
+            <span class="ui-slide-category" id="uiSlideTitle">Premium Storefront &amp; Campaign Sections</span>
+            <span class="ui-slide-counter" id="uiSlideCounter">Slide 1 of 4 &bull; 16 Sections</span>
+          </div>
+          <div class="ui-slider-controls">
+            <button type="button" class="slider-btn" id="uiPrevBtn" aria-label="Previous slide">&larr; Prev</button>
+            <button type="button" class="slider-btn" id="uiToggleBtn" aria-label="Pause automatic slideshow">⏸ Pause</button>
+            <button type="button" class="slider-btn" id="uiNextBtn" aria-label="Next slide">Next &rarr;</button>
+          </div>
+        </div>
+
+        <div class="ui-progress-track">
+          <div class="ui-progress-bar" id="uiProgressBar"></div>
+        </div>
+
+        <div class="ui-slider-viewport">
+          <div class="ui-slider-track" id="uiSliderTrack">
+
+            <!-- Slide 1: Private / Premium Highlights -->
+            <div class="ui-slide" data-title="Premium Storefront & Campaign Sections">
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Multi-Vendor Seller Storefronts</div>
+                    <span class="badge-tier tier-premium">Private / Premium</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Dedicated vendor or brand pages powered by native Shopify Metaobjects, smart collections, and instant quick-add—no marketplace app required.</p>
+                </div>
+                <span class="code-name">shopify-metaobject-seller-storefront</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Dynamic Ad Campaign Landing Pages</div>
+                    <span class="badge-tier tier-premium">Private / Premium</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Spin up unlimited custom landing pages for Meta, Google, TikTok, and influencer campaigns from one reusable, fast-loading template.</p>
+                </div>
+                <span class="code-name">shopify-dynamic-ad-landing-page</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">3D Animated Product Showcase v2</div>
+                    <span class="badge-tier tier-premium">Private / Premium</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Interactive product cards featuring 3D depth shadows, smooth card tilt physics, mobile touch-swipe, and adaptive multi-ratio image framing.</p>
+                </div>
+                <span class="code-name">shopify-animated-product-showcase-v2</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Festive &amp; Sale Announcement Banner</div>
+                    <span class="badge-tier tier-premium">Private / Premium</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Interactive seasonal banner with touch/arrow collection sliders, glowing electric border garlands, and customizable flight-path SVG animations.</p>
+                </div>
+                <span class="code-name">shopify-festive-announcement-banner</span>
+              </div>
+            </div>
+
+            <!-- Slide 2: Engagement, Video & Seller/Return Flows -->
+            <div class="ui-slide" data-title="Interactive Engagement, Video &amp; Customer Flows">
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Playable Arcade Mini-Game</div>
+                    <span class="badge-tier tier-premium">Private / Premium</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Built-in HTML5 Canvas arcade game with scaling difficulty and local leaderboard tracking—pairs seamlessly with Store Credit rewards.</p>
+                </div>
+                <span class="code-name">shopify-arcade-canvas-game</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Shoppable Video Reel + Product Grid</div>
+                    <span class="badge-tier tier-standard">Standard</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Pairs a vertical 9:16 portrait reel video directly alongside a dynamic, shoppable product collection grid for both desktop and mobile.</p>
+                </div>
+                <span class="code-name">Shopify-Reel-With-Collection-Showcase</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Become a Seller Page &amp; Popup Modal</div>
+                    <span class="badge-tier tier-standard">Standard</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Complete vendor onboarding landing page, homepage CTA banner, and popup application modal synced directly to Google Sheets.</p>
+                </div>
+                <span class="code-name">shopify-become-a-seller-sections</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">WhatsApp Return Verification</div>
+                    <span class="badge-tier tier-standard">Standard</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Zero-cost self-service return verification using native New Customer Accounts, Liquid templates, and pre-filled WhatsApp deep links.</p>
+                </div>
+                <span class="code-name">shopify-native-returns-whatsapp</span>
+              </div>
+            </div>
+
+            <!-- Slide 3: Merchandising & Discovery Carousels -->
+            <div class="ui-slide" data-title="Merchandising &amp; Product Discovery Sections">
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Multi-Department Category Explorer</div>
+                    <span class="badge-tier tier-standard">Standard</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Organizes large catalogs into multi-department desktop carousels with an auto-centering mobile ScrollSpy navigation bar.</p>
+                </div>
+                <span class="code-name">shopify-grouped-category-showcase</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Tabbed Collection Slider</div>
+                    <span class="badge-tier tier-standard">Standard</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Let shoppers switch between multiple collections in one clean section with custom promo cards and smooth horizontal scrolling.</p>
+                </div>
+                <span class="code-name">shopify-tabbed-collection-slider</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Recently Viewed Products Slider</div>
+                    <span class="badge-tier tier-standard">Standard</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Automatically remembers and displays each shopper's browsing history in a fast native carousel to recover abandoned views.</p>
+                </div>
+                <span class="code-name">shopify-recently-viewed-slider</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Per-Collection Featured Products</div>
+                    <span class="badge-tier tier-standard">Standard</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Highlight different hero products at the top of each collection page using Metafields—no duplicate theme templates required.</p>
+                </div>
+                <span class="code-name">shopify-dynamic-featured-products</span>
+              </div>
+            </div>
+
+            <!-- Slide 4: Navigation, Forms & Conversion Utilities -->
+            <div class="ui-slide" data-title="Navigation, Forms &amp; Conversion Boosters">
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Floating Glass Announcement Bar</div>
+                    <span class="badge-tier tier-standard">Standard</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Modern frosted-glass floating promo bar built with pure CSS/JS and fully customizable inside your Shopify Theme Customizer.</p>
+                </div>
+                <span class="code-name">shopify-floating-glass-banner</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Mega Menu &amp; Mobile Drawer Enhancer</div>
+                    <span class="badge-tier tier-standard">Standard</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Upgrades your theme's navigation with eye-catching status badges ("New", "Hot"), cleaner typography hierarchy, and mobile drawer icons.</p>
+                </div>
+                <span class="code-name">shopify-mega-menu-enhancer</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Custom Google Sheets Forms</div>
+                    <span class="badge-tier tier-standard">Standard</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Branded inquiry, wholesale, or custom order forms that sync straight to Google Sheets while keeping Shopify's native admin email alerts.</p>
+                </div>
+                <span class="code-name">shopify-headless-google-forms</span>
+              </div>
+
+              <div class="ui-item-card">
+                <div>
+                  <div class="ui-item-top">
+                    <div class="ui-item-title">Smart Login / Shop Pay Auto-Prompt</div>
+                    <span class="badge-tier tier-standard">Standard</span>
+                  </div>
+                  <p class="ui-item-desc" style="margin-top: 8px;">Gently prompts unauthenticated visitors to sign in using Shopify's native New Customer Accounts / Shop Pay modal.</p>
+                </div>
+                <span class="code-name">shopify-account-modal-autotrigger</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="ui-slider-footer">
+          <div class="ui-dots" id="uiDots" role="tablist" aria-label="Choose slide">
+            <button type="button" class="ui-dot active" data-slide="0" aria-label="Slide 1"></button>
+            <button type="button" class="ui-dot" data-slide="1" aria-label="Slide 2"></button>
+            <button type="button" class="ui-dot" data-slide="2" aria-label="Slide 3"></button>
+            <button type="button" class="ui-dot" data-slide="3" aria-label="Slide 4"></button>
+          </div>
+          <span class="ui-slider-hint" id="uiSliderHint">Auto-playing &bull; Hover or tap Pause anytime to read</span>
+        </div>
+      </div>
+
+      <div class="custom-ui-note">
+        <p>
+          <strong>These are just a few ready-to-deploy examples.</strong> Any section above can be applied and styled to match your store's exact colors, fonts, and layout—and if you need a completely new custom UI section or interactive feature tailored to your business, we can design and build it directly inside your Shopify theme.
+        </p>
+        <a href="#consult" class="btn" style="padding: 10px 18px; font-size: 0.84rem;">Request Custom UI &rarr;</a>
       </div>
     </section>
 
@@ -998,10 +1354,10 @@
           <span class="engage-badge">MODULAR QUICK WINS</span>
           <div>
             <div class="engage-tag">READY TO DEPLOY</div>
-            <div class="engage-title">Liquid UI, Store Credit &amp; GST</div>
+            <div class="engage-title">Custom UI, Store Credit &amp; GST</div>
             <div class="engage-desc">Pick individual modules or bundle them to replace your monthly Shopify app stack immediately.</div>
             <ul class="bullet-list">
-              <li>9-Section OS 2.0 UI Pack &amp; Micro-Setups</li>
+              <li>16+ Custom Storefront UI Sections &amp; Bespoke Builds</li>
               <li>Native Shopify Store Credit &amp; Wallet Automation</li>
               <li>India GST Templates &amp; Zoho Books API Bridge</li>
               <li>Zero storefront bloat &amp; fast deployment</li>
@@ -1063,6 +1419,103 @@
       </p>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      const slider = document.getElementById('uiSlider');
+      const track = document.getElementById('uiSliderTrack');
+      const slides = Array.from(track.querySelectorAll('.ui-slide'));
+      const dots = Array.from(document.querySelectorAll('#uiDots .ui-dot'));
+      const titleEl = document.getElementById('uiSlideTitle');
+      const counterEl = document.getElementById('uiSlideCounter');
+      const hintEl = document.getElementById('uiSliderHint');
+      const progressBar = document.getElementById('uiProgressBar');
+      const prevBtn = document.getElementById('uiPrevBtn');
+      const nextBtn = document.getElementById('uiNextBtn');
+      const toggleBtn = document.getElementById('uiToggleBtn');
+
+      const DURATION = 6000;
+      const TICK = 50;
+      let current = 0;
+      let elapsed = 0;
+      let isManuallyPaused = false;
+      let isHoverPaused = false;
+      let touchStartX = 0;
+
+      function updateUI() {
+        track.style.transform = `translateX(-${current * 100}%)`;
+        titleEl.textContent = slides[current].dataset.title || 'Custom Storefront Sections';
+        counterEl.textContent = `Slide ${current + 1} of ${slides.length} • 16 Sections`;
+        dots.forEach((dot, idx) => dot.classList.toggle('active', idx === current));
+      }
+
+      function updateHint() {
+        if (isManuallyPaused) {
+          hintEl.textContent = 'Paused by you • Tap Play to resume auto-slide';
+        } else if (isHoverPaused) {
+          hintEl.textContent = 'Paused while reading';
+        } else {
+          hintEl.textContent = 'Auto-playing • Hover or tap Pause anytime to read';
+        }
+      }
+
+      function goToSlide(index) {
+        current = (index + slides.length) % slides.length;
+        elapsed = 0;
+        progressBar.style.width = '0%';
+        updateUI();
+      }
+
+      prevBtn.addEventListener('click', () => goToSlide(current - 1));
+      nextBtn.addEventListener('click', () => goToSlide(current + 1));
+
+      toggleBtn.addEventListener('click', () => {
+        isManuallyPaused = !isManuallyPaused;
+        toggleBtn.textContent = isManuallyPaused ? '▶ Play' : '⏸ Pause';
+        toggleBtn.setAttribute('aria-label', isManuallyPaused ? 'Resume automatic slideshow' : 'Pause automatic slideshow');
+        toggleBtn.classList.toggle('is-paused', isManuallyPaused);
+        updateHint();
+      });
+
+      dots.forEach((dot) => {
+        dot.addEventListener('click', () => goToSlide(Number(dot.dataset.slide)));
+      });
+
+      slider.addEventListener('mouseenter', () => {
+        isHoverPaused = true;
+        updateHint();
+      });
+
+      slider.addEventListener('mouseleave', () => {
+        isHoverPaused = false;
+        updateHint();
+      });
+
+      slider.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].clientX;
+      }, { passive: true });
+
+      slider.addEventListener('touchend', (e) => {
+        const diff = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(diff) > 45) {
+          goToSlide(diff < 0 ? current + 1 : current - 1);
+        }
+      }, { passive: true });
+
+      setInterval(() => {
+        if (isManuallyPaused || isHoverPaused) return;
+        elapsed += TICK;
+        const pct = Math.min((elapsed / DURATION) * 100, 100);
+        progressBar.style.width = `${pct}%`;
+        if (elapsed >= DURATION) {
+          goToSlide(current + 1);
+        }
+      }, TICK);
+
+      updateUI();
+      updateHint();
+    })();
+  </script>
 
 </body>
 </html>
