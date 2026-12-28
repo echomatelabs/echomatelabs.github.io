@@ -199,6 +199,31 @@
       margin: 0 auto 24px;
     }
 
+    /* Responsive hero artwork */
+    .hero-visual {
+      width: 100%;
+      max-width: 1220px;
+      margin: 30px auto 28px;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 22px;
+      background: rgba(7, 10, 25, 0.72);
+      box-shadow:
+        0 0 0 1px rgba(52, 211, 153, 0.08),
+        0 22px 70px rgba(0, 0, 0, 0.38),
+        0 0 42px rgba(56, 189, 248, 0.12);
+    }
+
+    .hero-visual img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1672 / 941;
+      object-fit: contain;
+      object-position: center;
+    }
+
     .hero-btns {
       display: flex;
       flex-wrap: wrap;
@@ -821,6 +846,20 @@
       .hero {
         padding: 28px 0 22px;
       }
+      .hero-visual {
+        width: 100%;
+        margin: 22px auto 22px;
+        border-radius: 14px;
+        border-width: 1px;
+        box-shadow: 0 12px 34px rgba(0, 0, 0, 0.34), 0 0 24px rgba(56, 189, 248, 0.10);
+      }
+
+      .hero-visual img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1672 / 941;
+        object-fit: contain;
+      }
       .hero-btns {
         flex-direction: column;
         width: 100%;
@@ -887,6 +926,19 @@
       <p>
         Every product below is engineered on native Shopify APIs, clean Online Store 2.0 Liquid, and owned local/serverless infrastructure—eliminating recurring monthly app bills for a one-time setup tailored to your store.
       </p>
+
+      <figure class="hero-visual">
+        <img
+          src="Solution_hero.png"
+          alt="EchoMate Labs zero-SaaS Shopify solutions: custom storefront UI, MerchantPilot Local desktop operations, store credit, multi-vendor portal, GST and Zoho integration, and WhatsApp CRM."
+          width="1672"
+          height="941"
+          fetchpriority="high"
+          loading="eager"
+          decoding="async"
+        />
+      </figure>
+
       <div class="hero-btns">
         <a href="#consult" class="btn">Request a Custom Quote &rarr;</a>
         <a href="#merchantpilot" class="btn btn-outline">Explore Solutions &darr;</a>
