@@ -1238,14 +1238,14 @@
 
         <div class="roadmap-stack">
 
-          <!-- Phase 1 -->
+        <!-- Phase 1 -->
           <div id="phase-1" class="phase-card phase-1">
             <div class="phase-header">
-              <span class="phase-badge"><span class="pulse-dot" style="width:6px;height:6px;"></span> Phase 1 &bull; Active Now</span>
+              <span class="phase-badge"><span class="pulse-dot" style="width:6px;height:6px;"></span> Phase 1 &bull; Active Development</span>
             </div>
-            <h3>Smart Foundation &amp; Self-Learning Speech Cleanup</h3>
+            <h3>Smart Foundation &amp; Global Tech-Term Cleanup</h3>
             <div class="phase-goal">
-              <strong>Goal:</strong> Deliver a fast, natural voice experience on lean cloud infrastructure that automatically adapts to how each person speaks.
+              <strong>Goal:</strong> Deliver a fast, natural voice experience on lean cloud infrastructure with instant, shared speech cleanup for common tech and complex terms.
             </div>
 
             <ul class="phase-list">
@@ -1253,20 +1253,27 @@
                 <strong>Core Setup:</strong> The web and mobile apps use your device's built-in voice recognition and speech playback—keeping conversations fast without heavy audio fees. Behind the scenes, our Supabase backend coordinates multiple AI providers (Google Gemini, Groq, and Cloudflare) with automatic backups so the app stays reliable.
               </li>
               <li>
-                <strong>Self-Learning Speech Cleanup (Two-Loop System):</strong> Standard phone and browser microphones often mishear tech terms, acronyms, and project names. EchoMate quietly fixes this in two loops:
-                <div class="sub-grid">
-                  <div class="sub-box">
-                    <span class="sub-box-title">Loop 1 — Live Fixer (Instant)</span>
-                    Before the AI reads what you said, our backend swaps known voice mistakes (<span class="code-chip">"super base" → Supabase</span>, <span class="code-chip">"post gress" → PostgreSQL</span>) in a split second so the conversation never breaks.
-                  </div>
-                  <div class="sub-box">
-                    <span class="sub-box-title">Loop 2 — Post-Session Learner</span>
-                    While reviewing your session for fluency feedback, the AI also spots any new technical terms or project names the microphone misheard and saves them for next time.
-                  </div>
-                </div>
+                <strong>Global Speech Cleanup (Static Supabase List):</strong> Standard phone and browser microphones frequently mishear technical jargon, frameworks, and complex words. Before the AI reads what you said, our backend checks a curated, static dictionary in Supabase (<span class="code-chip">"super base" → Supabase</span>, <span class="code-chip">"post gress" → PostgreSQL</span>, <span class="code-chip">"flutter glow" → FlutterFlow</span>) and fixes them in a split second. This shared list applies to <strong>all users</strong> out of the box while strictly leaving everyday English words untouched.
               </li>
               <li>
-                <strong>Built-In Safety Guardrails:</strong>
+                <strong>Smart Memory + Guided Personality:</strong> Your past progress and key facts are pulled from the database only when needed, while expressive modes like <em>Venting &amp; Friendly Banter</em> use carefully tuned examples to keep the tone warm and natural.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Phase 2 -->
+          <div id="phase-2" class="phase-card phase-2">
+            <div class="phase-header">
+              <span class="phase-badge">Phase 2 &bull; In Planning</span>
+            </div>
+            <h3>Self-Learning Speech, Private Dataset &amp; Open-Model Testing</h3>
+            <div class="phase-goal">
+              <strong>Goal:</strong> Upgrade from a static word list to a self-learning speech engine, and turn clean, privacy-scrubbed transcripts into a private dataset without buying expensive hardware.
+            </div>
+
+            <ul class="phase-list">
+              <li>
+                <strong>Self-Learning Speech Cleanup (Post-Session Learner):</strong> Expands the Phase 1 static list by having our post-session fluency analysis automatically spot new misheard project names or domain terms and save them for future chats—protected by three built-in safety guardrails:
                 <div class="guardrails-grid">
                   <div class="guard-card">
                     <span class="guard-num">Rule 01</span>
@@ -1276,7 +1283,7 @@
                   <div class="guard-card">
                     <span class="guard-num">Rule 02</span>
                     <strong>Personal vs. Shared</strong>
-                    Common industry words help everyone, while your personal project names stay strictly private to your account. If multiple users independently run into the same tech term, it can graduate to the shared list.
+                    Common industry words help everyone, while your personal project names stay strictly private to your account.
                   </div>
                   <div class="guard-card">
                     <span class="guard-num">Rule 03</span>
@@ -1286,28 +1293,11 @@
                 </div>
               </li>
               <li>
-                <strong>Smart Memory + Guided Personality:</strong> Your past progress and key facts are pulled from the database only when needed, while expressive modes like Venting &amp; Friendly Banter use carefully tuned examples to keep the tone warm and natural.
-              </li>
-            </ul>
-          </div>
-
-         <!-- Phase 2 -->
-          <div id="phase-2" class="phase-card phase-2">
-            <div class="phase-header">
-              <span class="phase-badge">Phase 2 &bull; Next</span>
-            </div>
-            <h3>Private Dataset &amp; Open-Model Testing</h3>
-            <div class="phase-goal">
-              <strong>Goal:</strong> Turn real-world platform usage and clean transcripts into a private, privacy-safe dataset without buying expensive hardware.
-            </div>
-
-            <ul class="phase-list">
-              <li>
-                <strong>Dual-Layer Transcript Storage (Raw vs. Clean):</strong> Every user turn is stored in two parallel layers—preserving both accuracy and future training value:
+                <strong>Dual-Layer Storage &amp; Monthly Graduation:</strong> Every user turn is preserved cleanly so the platform compounds in accuracy over time:
                 <div class="sub-grid">
                   <div class="sub-box">
                     <span class="sub-box-title">Raw vs. Normalized Pairs</span>
-                    We save <span class="code-chip">raw_transcript</span> (exact microphone output) alongside <span class="code-chip">normalized_transcript</span> (cleaned by Loop 1). Clean turns feed future LLM fine-tuning, while the raw-to-clean pairs build an automatic accent and tech-term dataset.
+                    We save <span class="code-chip">raw_transcript</span> (exact microphone output) alongside <span class="code-chip">normalized_transcript</span> (cleaned text). Clean turns feed future LLM fine-tuning, while raw-to-clean pairs build an automatic accent and tech-term dataset.
                   </div>
                   <div class="sub-box">
                     <span class="sub-box-title">Monthly Personal-to-Global Graduation</span>
@@ -1319,7 +1309,7 @@
                 <strong>Curating What Actually Works:</strong> As early users practice on EchoMate, we filter for high-signal turns where conversations flow naturally—especially in <em>Venting &amp; Friendly Banter</em> and <em>High-Stakes Roleplay</em>—while de-duplicating repetitive phrasing and balancing examples across modes and tension levels.
               </li>
               <li>
-                <strong>Automated Privacy Scrubbing:</strong> Before any conversation example is saved for future training, all names, locations, and personal details are automatically stripped out. Because <span class="code-chip">stt_corrections</span> already separates <strong>Personal</strong> terms (project or company names) from <strong>Global</strong> tech terms, our scrubbing pipeline automatically redacts personal entities into neutral placeholders like <span class="code-chip">[PROJECT_NAME]</span> and <span class="code-chip">[COMPANY_NAME]</span> so private user information is never memorized.
+                <strong>Automated Privacy Scrubbing:</strong> Before any conversation example is saved for future training, all names, locations, and personal details are automatically stripped out. Because <span class="code-chip">stt_corrections</span> separates <strong>Personal</strong> terms (project or company names) from <strong>Global</strong> tech terms, our scrubbing pipeline automatically redacts personal entities into neutral placeholders like <span class="code-chip">[PROJECT_NAME]</span> and <span class="code-chip">[COMPANY_NAME]</span> so private user information is never memorized.
               </li>
               <li>
                 <strong>Zero-Hardware Cloud Testing:</strong> Using our clean, anonymized transcripts as a fixed benchmark set, we evaluate compact, open-weight AI models (such as Qwen and Gemma) on low-cost cloud platforms to find the best engine for natural spoken rhythm, emotional mirroring, and realistic roleplay.
