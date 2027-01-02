@@ -1001,11 +1001,12 @@
 
           <div class="module-card">
             <span class="module-num">Tab 04</span>
-            <h3>4-Tab VIP WhatsApp Outreach</h3>
+            <h3>5-Tab Hybrid VIP &amp; Abandoned Checkout</h3>
             <ul class="bullet-list">
-              <li><strong>Behavioral Routing:</strong> Repeat VIPs, One-Time Buyers, Signed-Up Non-Buyers, and Returns/Recovery (priority-routed).</li>
-              <li><strong>Safe Desktop Queue:</strong> Opens directly in Windows WhatsApp Business Desktop with editable templates.</li>
-              <li><strong>1-Click Opt-Out:</strong> Branded Shopify unsubscribe page (<code>page.whatsapp-optout.liquid</code>) immune to link-preview bots.</li>
+              <li><strong>Priority Waterfall:</strong> Returns/Unsatisfied &rarr; Abandoned Checkout &rarr; Repeat VIPs &rarr; One-Time Buyers &rarr; Signed Up Only.</li>
+              <li><strong>Hybrid Abandoned Logic:</strong> 1st-time carts &ge; ₹299 are auto-credited by Flow; 2nd+ or smaller carts stay manual for owner discretion.</li>
+              <li><strong>Live Tracking &amp; Cooldowns:</strong> Matches <code>sent_log.csv</code> with Shopify transactions (Active / Redeemed / Expired) + History &amp; ROI tab.</li>
+              <li><strong>Privacy-First Opt-Out:</strong> HMAC-signed <code>?cid=</code> unsubscribe links (<code>page.whatsapp-optout.liquid</code>), phone fallback &amp; 1-click desktop opt-out.</li>
             </ul>
           </div>
 
@@ -1076,9 +1077,9 @@
           </div>
 
           <div class="module-card">
-            <span class="module-num">Native Architecture</span>
-            <h3>Serverless GraphQL Execution</h3>
-            <p>Automated via lightweight Edge Functions with native checkout redemption, expiry enforcement, and zero storefront JS overhead.</p>
+            <span class="module-num">Shopify Flow &bull; ₹0/month</span>
+            <h3>1st-Time Abandoned Checkout Auto-Credit</h3>
+            <p>Waits 1 hour, checks cart &ge; ₹299 and opt-out/lock tags, auto-issues ₹50 credit (72h expiry), and sends free email (Starter) or Meta WhatsApp (Pro). 2nd+ abandonments hand off to MerchantPilot Local.</p>
           </div>
         </div>
       </div>
@@ -1396,7 +1397,8 @@
             <ul class="bullet-list">
               <li>Pre-Import SKU/Tag Guard &amp; Volumetric Pricing</li>
               <li>100-SKU Batched Sync &amp; 7,000+ SKU Bulk Editor</li>
-              <li>4-Tab VIP WhatsApp Outreach + Opt-Out Page</li>
+              <li>5-Tab Hybrid VIP &amp; Abandoned Checkout + HMAC Opt-Out</li>
+              <li>Starter (₹0/mo Flow + Email) or Pro (Meta Cloud API) setup</li>
               <li>Standalone Windows <code>.exe</code> + domain lock</li>
             </ul>
           </div>
