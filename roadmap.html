@@ -1291,25 +1291,38 @@
             </ul>
           </div>
 
-          <!-- Phase 2 -->
+         <!-- Phase 2 -->
           <div id="phase-2" class="phase-card phase-2">
             <div class="phase-header">
               <span class="phase-badge">Phase 2 &bull; Next</span>
             </div>
             <h3>Private Dataset &amp; Open-Model Testing</h3>
             <div class="phase-goal">
-              <strong>Goal:</strong> Turn real-world platform usage into a private, privacy-safe asset without buying expensive hardware.
+              <strong>Goal:</strong> Turn real-world platform usage and clean transcripts into a private, privacy-safe dataset without buying expensive hardware.
             </div>
 
             <ul class="phase-list">
               <li>
-                <strong>Curating What Actually Works:</strong> As early users practice on EchoMate, we identify which AI replies keep conversations flowing naturally—especially in banter and high-stakes roleplays—and which feel stiff or robotic.
+                <strong>Dual-Layer Transcript Storage (Raw vs. Clean):</strong> Every user turn is stored in two parallel layers—preserving both accuracy and future training value:
+                <div class="sub-grid">
+                  <div class="sub-box">
+                    <span class="sub-box-title">Raw vs. Normalized Pairs</span>
+                    We save <span class="code-chip">raw_transcript</span> (exact microphone output) alongside <span class="code-chip">normalized_transcript</span> (cleaned by Loop 1). Clean turns feed future LLM fine-tuning, while the raw-to-clean pairs build an automatic accent and tech-term dataset.
+                  </div>
+                  <div class="sub-box">
+                    <span class="sub-box-title">Monthly Personal-to-Global Graduation</span>
+                    A monthly SQL routine checks <span class="code-chip">stt_corrections</span>: whenever 3 or more users independently trigger the same personal correction (like <span class="code-chip">"jeera" → Jira</span>), it automatically promotes to a Global rule (<span class="code-chip">user_id = NULL</span>) so every new user benefits immediately.
+                  </div>
+                </div>
               </li>
               <li>
-                <strong>Strict Privacy Scrubbing:</strong> Before any conversation example is saved for future training, all names, locations, company names, and personal details are automatically stripped out so private user information is never memorized.
+                <strong>Curating What Actually Works:</strong> As early users practice on EchoMate, we filter for high-signal turns where conversations flow naturally—especially in <em>Venting &amp; Friendly Banter</em> and <em>High-Stakes Roleplay</em>—while de-duplicating repetitive phrasing and balancing examples across modes and tension levels.
               </li>
               <li>
-                <strong>Zero-Hardware Cloud Testing:</strong> We benchmark compact, open-weight AI models (such as Qwen and Gemma) on low-cost cloud platforms to find the best engine for natural spoken rhythm and realistic roleplay.
+                <strong>Automated Privacy Scrubbing:</strong> Before any conversation example is saved for future training, all names, locations, and personal details are automatically stripped out. Because <span class="code-chip">stt_corrections</span> already separates <strong>Personal</strong> terms (project or company names) from <strong>Global</strong> tech terms, our scrubbing pipeline automatically redacts personal entities into neutral placeholders like <span class="code-chip">[PROJECT_NAME]</span> and <span class="code-chip">[COMPANY_NAME]</span> so private user information is never memorized.
+              </li>
+              <li>
+                <strong>Zero-Hardware Cloud Testing:</strong> Using our clean, anonymized transcripts as a fixed benchmark set, we evaluate compact, open-weight AI models (such as Qwen and Gemma) on low-cost cloud platforms to find the best engine for natural spoken rhythm, emotional mirroring, and realistic roleplay.
               </li>
             </ul>
           </div>
